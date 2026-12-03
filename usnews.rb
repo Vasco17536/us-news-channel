@@ -288,6 +288,47 @@ def send_html(text, markup: nil, preview_url: nil, silent: false)
   tg('sendMessage', params)
 end
 
+# ---------------------------------------------------------------- bluesky
+# Optional: set BSKY_HANDLE and BSKY_APP_PASSWORD (an app password, not the account password)
+# to mirror big stories and the evening digest to Bluesky with a link back to the channel.
+BSKY_HANDLE = ENV['BSKY_HANDLE'].to_s.strip.sub(/\A@/, '')
+BSKY_PASS = ENV['BSKY_APP_PASSWORD'].to_s.strip
+
+def bsky_call(method, body, jwt = nil)
+  uri = URI("https://bsky.social/xrpc/#{method}")
+  headers = { 'Content-Type' => 'application/json' }
+  headers['Authorization'] = "Bearer #{jwt}" if jwt
+  res = Net::HTTP.post(uri, body.to_json, headers)
+  j = JSON.parse(res.body)
+  raise "Bluesky #{method}: #{j['message'] || res.code}" unless res.is_a?(Net::HTTPSuccess)
+  j
+end
+
+def bsky_text(text, max = 300)
+  chars = text.each_grapheme_cluster.to_a rescue text.chars
+  chars.size <= max ? text : chars.first(max - 1).join.rstrip + '…'
+end
+
+# text must already contain url; the url becomes a clickable link and a preview card
+def bsky_post(state, text, url, card_title, card_desc)
+  return if BSKY_HANDLE.empty? || BSKY_PASS.empty?
+  return log("DRY-RUN bluesky:\n#{text}") if DRY
+  text = bsky_text(text)
+  s = bsky_call('com.atproto.server.createSession', identifier: BSKY_HANDLE, password: BSKY_PASS)
+  record = { '$type' => 'app.bsky.feed.post', text: text, createdAt: Time.now.utc.strftime('%Y-%m-%dT%H:%M:%S.%LZ'), langs: ['en'],
+             embed: { '$type' => 'app.bsky.embed.external',
+                      external: { uri: url, title: card_title.to_s[0, 300], description: card_desc.to_s[0, 300] } } }
+  if (start = text.b.index(url.b))
+    record[:facets] = [{ index: { byteStart: start, byteEnd: start + url.bytesize },
+                         features: [{ '$type' => 'app.bsky.richtext.facet#link', uri: url }] }]
+  end
+  bsky_call('com.atproto.repo.createRecord', { repo: s['did'], collection: 'app.bsky.feed.post', record: record }, s['accessJwt'])
+  state['bsky_last'] = Time.now.to_i
+  log 'mirrored to Bluesky'
+rescue StandardError => e
+  log "bluesky skipped: #{e.message}"
+end
+
 # ---------------------------------------------------------------- actions
 def post_top(state, groups = nil)
   groups ||= clusters(fetch_all)
@@ -301,6 +342,13 @@ def post_top(state, groups = nil)
                        'score' => g[:score].round(2), 'cat' => cat, 'sources' => g[:sources].size }
   state['seen_links'].concat(g[:items].map { |i| i[:link] })
   log "posted (#{g[:sources].size} sources, score #{g[:score].round(1)}): #{g[:lead][:title]}"
+  big = g[:breaking] || g[:sources].size >= 3
+  if big && Time.now.to_i - state['bsky_last'].to_i > 30 * 60
+    url = "https://t.me/#{HANDLE}/#{msg['message_id']}"
+    head = g[:breaking] ? '🚨 BREAKING: ' : '🇺🇸 '
+    bsky_post(state, "#{head}#{bsky_text(g[:lead][:title], 160)}\n\nReported by #{g[:sources].to_a.first(4).join(', ')}.\nLive US news feed 👉 #{url}",
+              url, g[:lead][:title], "US News Now on Telegram: key American stories every 5 minutes")
+  end
 end
 
 def roundup(state, title, since_h, n)
@@ -313,8 +361,17 @@ def roundup(state, title, since_h, n)
   end
   text = "#{title}\n<i>#{Time.now.strftime('%A, %B %-d')}</i>\n\n#{lines.join("\n\n")}\n\n" \
          "📤 Know someone who needs this? Forward this post.\n👉 @#{esc(HANDLE)}"
-  send_html(text, markup: { inline_keyboard: [[{ text: '📤 Share this digest', url: share_url("Today's top US stories in one post 🇺🇸") }]] })
+  msg = send_html(text, markup: { inline_keyboard: [[{ text: '📤 Share this digest', url: share_url("Today's top US stories in one post 🇺🇸") }]] })
   log 'sent roundup'
+  return unless title.include?('TODAY IN AMERICA')
+  url = "https://t.me/#{HANDLE}/#{msg['message_id']}"
+  items = top.first(3).each_with_index.map { |p, i| "#{i + 1}. #{p['title']}" }
+  intro = "🌆 Today in America — the stories that mattered:\n\n"
+  outro = "\n\nFull digest 👉 #{url}"
+  # drop the 3rd/2nd item if it doesn't fit in 300 characters instead of cutting the link off
+  items.pop while items.size > 1 && (intro + items.join("\n") + outro).size > 300
+  bsky_post(state, intro + items.join("\n") + outro, url, "Today in America — #{Time.now.strftime('%B %-d')}",
+            'The top US stories of the day in one post. US News Now on Telegram.')
 end
 
 def poll(state)
