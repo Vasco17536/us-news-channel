@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "*/5 * * * *"   # GitHub fires late or skips runs; the bot keeps ~15 min between stories itself
   workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["usnews.rb", "config.example.json", ".github/workflows/post.yml"]
 
 permissions:
   contents: write
