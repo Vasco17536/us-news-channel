@@ -462,6 +462,14 @@ begin
   when 'poll'   then poll(state)
   when 'setup'  then setup
   when 'check'  then check
+  when 'bsky-intro'
+    abort 'BSKY_HANDLE / BSKY_APP_PASSWORD not set' if BSKY_HANDLE.empty? || BSKY_PASS.empty?
+    url = "https://t.me/#{HANDLE}"
+    bsky_post(state, "🇺🇸 Too much news, too little time?\n\nUS News Now posts only the key American stories, every 5 minutes, " \
+                     "with links to NPR, ABC, CBS, Fox, NYT & more.\n🌅 7 AM briefing · 🌆 8 PM digest\n\nFollow here for the big ones, " \
+                     "or get the full feed on Telegram 👉 #{url}",
+              url, 'US News Now 🇺🇸 Breaking America', 'Key US news every 5 minutes on Telegram. Headlines + sources, zero spam.')
+    abort 'Bluesky post failed, see the log above' unless state['bsky_last'].to_i > Time.now.to_i - 60
   when 'top'
     n = (ARGV[1] || 15).to_i
     clusters(fetch_all).first(n).each do |g|
