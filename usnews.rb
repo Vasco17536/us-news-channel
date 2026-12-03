@@ -291,7 +291,8 @@ end
 # ---------------------------------------------------------------- bluesky
 # Optional: set BSKY_HANDLE and BSKY_APP_PASSWORD (an app password, not the account password)
 # to mirror big stories and the evening digest to Bluesky with a link back to the channel.
-BSKY_HANDLE = ENV['BSKY_HANDLE'].to_s.strip.sub(/\A@/, '')
+BSKY_HANDLE = ENV['BSKY_HANDLE'].to_s.strip.sub(/\A@/, '').sub(%r{\Ahttps?://bsky\.app/profile/}, '').downcase
+BSKY_HANDLE.replace("#{BSKY_HANDLE}.bsky.social") unless BSKY_HANDLE.empty? || BSKY_HANDLE.include?('.') || BSKY_HANDLE.start_with?('did:')
 BSKY_PASS = ENV['BSKY_APP_PASSWORD'].to_s.strip
 
 def bsky_call(method, body, jwt = nil)
@@ -314,7 +315,12 @@ def bsky_post(state, text, url, card_title, card_desc)
   return if BSKY_HANDLE.empty? || BSKY_PASS.empty?
   return log("DRY-RUN bluesky:\n#{text}") if DRY
   text = bsky_text(text)
-  s = bsky_call('com.atproto.server.createSession', identifier: BSKY_HANDLE, password: BSKY_PASS)
+  begin
+    s = bsky_call('com.atproto.server.createSession', identifier: BSKY_HANDLE, password: BSKY_PASS)
+  rescue StandardError => e
+    known = Net::HTTP.get_response(URI("https://bsky.social/xrpc/com.atproto.identity.resolveHandle?handle=#{URI.encode_www_form_component(BSKY_HANDLE)}")).is_a?(Net::HTTPSuccess)
+    raise "#{e.message} (account name #{known ? 'found, so the app password is wrong' : 'NOT found: check BSKY_HANDLE'}, password length #{BSKY_PASS.size})"
+  end
   record = { '$type' => 'app.bsky.feed.post', text: text, createdAt: Time.now.utc.strftime('%Y-%m-%dT%H:%M:%S.%LZ'), langs: ['en'],
              embed: { '$type' => 'app.bsky.embed.external',
                       external: { uri: url, title: card_title.to_s[0, 300], description: card_desc.to_s[0, 300] } } }
