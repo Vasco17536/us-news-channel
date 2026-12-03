@@ -19,9 +19,16 @@ require 'set'
 require 'rexml/document'
 
 DIR    = File.expand_path(__dir__)
-CONFIG = JSON.parse(File.read(File.join(DIR, File.exist?(File.join(DIR, 'config.json')) ? 'config.json' : 'config.example.json')))
 DRY = ARGV.include?('--dry-run')
-STATE_FILE = File.join(DIR, DRY ? 'state.dryrun.json' : 'state.json') # dry runs keep their own history
+# BOT_CONFIG=channels/games.json runs the same engine for another channel, with its own history file
+if (BOT_CONFIG = ENV['BOT_CONFIG'].to_s.strip) != ''
+  CONFIG = JSON.parse(File.read(File.expand_path(BOT_CONFIG, DIR)))
+  name = File.basename(BOT_CONFIG, '.json')
+  STATE_FILE = File.join(DIR, DRY ? "state-#{name}.dryrun.json" : "state-#{name}.json")
+else
+  CONFIG = JSON.parse(File.read(File.join(DIR, File.exist?(File.join(DIR, 'config.json')) ? 'config.json' : 'config.example.json')))
+  STATE_FILE = File.join(DIR, DRY ? 'state.dryrun.json' : 'state.json') # dry runs keep their own history
+end
 ENV['TZ'] = CONFIG['timezone'] || 'America/New_York'
 TOKEN = (ENV['TELEGRAM_BOT_TOKEN'].to_s.strip.empty? ? CONFIG['bot_token'] : ENV['TELEGRAM_BOT_TOKEN']).to_s.strip
 CHANNEL = CONFIG['channel']
@@ -126,14 +133,17 @@ US_TERMS = Regexp.union(
 )
 
 # evergreen / service / opinion pieces are not "key news"
-SOFT = words_re(['\d+ (\S+ ){0,3}(ways|things|mistakes|tips|questions|reasons|signs|habits|places|best)', 'why (you|a|an)',
+SOFT = CONFIG['soft_patterns'] ? words_re(CONFIG['soft_patterns']) : words_re(['\d+ (\S+ ){0,3}(ways|things|mistakes|tips|questions|reasons|signs|habits|places|best)', 'why (you|a|an)',
                  'how to', 'best \w+ (for|of)', 'horoscope\w*', 'recipe\w*', 'quiz', 'opinion', 'op-ed', 'review',
                  'makes sense for', 'deals?', 'gift guide', 'should you'])
-SOFT_LINK = %r{/(opinion|opinions|commentary|sponsored|select|shopping|essentials|deals|underscored|video|personal-finance|money)/}i
+SOFT_LINK = CONFIG['soft_link'] ? Regexp.new(CONFIG['soft_link'], Regexp::IGNORECASE) : %r{/(opinion|opinions|commentary|sponsored|select|shopping|essentials|deals|underscored|video|personal-finance|money)/}i
 COMMON_ENT = %w[Trump Senate House Congress White GOP Republicans Republican Democrats Democratic Democrat Supreme Court
                 Pentagon Federal America American Americans President Biden Vance Here What The New Day Year].to_set
 
-CATEGORIES = [
+US_FILTER = CONFIG.fetch('us_filter', true)
+COMMON_ENT.merge(CONFIG['common_entities']) if CONFIG['common_entities']
+
+US_CATEGORIES = [
   ['🏛', 'Politics',    /\b(trump|vance|congress|senate|senator|house|white house|election|vote|voter|gop|republican|democrat|governor|supreme court|justice|campaign|biden|lawmaker|bill|shutdown|cabinet|administration|redistricting)\b/i],
   ['💵', 'Economy',     /\b(fed|federal reserve|inflation|jobs|unemployment|stock|stocks|market|markets|dow|nasdaq|s&p|tariff|tariffs|economy|economic|prices|wall street|layoffs|recession|gdp|rates|mortgage)\b/i],
   ['🪖', 'Defense',     /\b(military|pentagon|troops|army|navy|national guard|veterans|hegseth|soldiers)\b/i],
@@ -143,7 +153,11 @@ CATEGORIES = [
   ['💻', 'Tech',        /\b(ai|tech|apple|google|meta|microsoft|openai|tesla|musk|tiktok|cyber|hack\w*|chip\w*|nvidia|amazon|encryption)\b/i],
   ['🩺', 'Health',      /\b(health|covid|flu|measles|vaccine\w*|cdc|fda|hospital|medicaid|medicare|outbreak|drug|cancer)\b/i]
 ].freeze
-BREAKING = /\b(breaking|dead|killed|shooting|explosion|crash|evacuat\w*|emergency|indicted|resigns?|dies|wins|verdict)\b/i
+CATEGORIES = CONFIG['categories'] ? CONFIG['categories'].map { |e, n, re| [e, n, Regexp.new(re, Regexp::IGNORECASE)] } : US_CATEGORIES
+DEFAULT_CATEGORY = CONFIG['default_category'] || ['🇺🇸', 'USA']
+BREAKING = CONFIG['breaking_regex'] ? Regexp.new(CONFIG['breaking_regex'], Regexp::IGNORECASE) :
+           /\b(breaking|dead|killed|shooting|explosion|crash|evacuat\w*|emergency|indicted|resigns?|dies|wins|verdict)\b/i
+TAGLINE = CONFIG['tagline'] || 'key US news every 5 min'
 
 def tokens(title)
   title.downcase.gsub(/[’']s\b/, '').scan(/[a-z0-9]+/).reject { |w| w.size < 3 || STOP.include?(w) }.to_set
@@ -161,18 +175,21 @@ def similar?(a, b)
   inter.to_f / (a | b).size >= 0.28 || inter >= 4
 end
 
+EXCLUDE = CONFIG['exclude_regex'] && Regexp.new(CONFIG['exclude_regex'], Regexp::IGNORECASE)
+
 def hard_news?(i)
-  i[:title] !~ SOFT && i[:link] !~ SOFT_LINK
+  i[:title] !~ SOFT && i[:link] !~ SOFT_LINK && !(EXCLUDE && i[:title] =~ EXCLUDE)
 end
 
 def us_story?(title, desc)
+  return true unless US_FILTER
   return true unless "#{title} #{desc}" =~ FOREIGN
   !!(title =~ US_TERMS)
 end
 
 def category(text)
   CATEGORIES.each { |emoji, name, re| return [emoji, name] if text =~ re }
-  ['🇺🇸', 'USA']
+  DEFAULT_CATEGORY
 end
 
 def clusters(items)
@@ -201,7 +218,7 @@ def clusters(items)
     g[:ents] = g[:items].map { |i| entities(i[:title]) }.reduce(Set.new, :|)
     g[:breaking] = srcs.size >= 3 && age_h < 1.5 && lead[:title] =~ BREAKING
     g[:score] = srcs.size * 3.0 + [3.0 - age_h * 0.5, 0].max + (g[:breaking] ? 2 : 0) +
-                ("#{lead[:title]} #{lead[:desc]}" =~ US_TERMS ? 0.5 : 0)
+                (US_FILTER && "#{lead[:title]} #{lead[:desc]}" =~ US_TERMS ? 0.5 : 0)
   end
   groups.sort_by { |g| -g[:score] }
 end
@@ -231,7 +248,11 @@ def summary(lead)
 end
 
 def hashtags(text, cat)
-  tags = ["##{cat.gsub(/\W/, '')}", '#USNews']
+  tags = ["##{cat.gsub(/\W/, '')}", CONFIG['base_tag'] || '#USNews']
+  if (rules = CONFIG['tag_rules'])
+    rules.each { |re, t| tags << t if text =~ Regexp.new(re, Regexp::IGNORECASE) }
+    return tags.uniq.first(4).join(' ')
+  end
   { /\btrump\b/i => '#Trump', /\bcongress\b/i => '#Congress', /\bsupreme court\b/i => '#SCOTUS',
     /\bfed\b|federal reserve/i => '#Fed', /\bcalifornia\b/i => '#California', /\btexas\b/i => '#Texas',
     /\bflorida\b/i => '#Florida', /new york/i => '#NewYork', /\bhurricane\b/i => '#Hurricane' }.each do |re, t|
@@ -253,10 +274,10 @@ def story_message(g)
   text = "#{head}\n\n<b>#{esc(lead[:title])}</b>\n"
   text += "\n#{esc(sum)}\n" unless sum.empty?
   text += "\n📰 #{links}\n#{hashtags("#{lead[:title]} #{lead[:desc]}", cat)}\n\n" \
-          "👉 <a href=\"https://t.me/#{HANDLE}\">@#{esc(HANDLE)}</a> — key US news every 5 min"
+          "👉 <a href=\"https://t.me/#{HANDLE}\">@#{esc(HANDLE)}</a> — #{esc(TAGLINE)}"
   markup = { inline_keyboard: [[
     { text: '📖 Full story', url: lead[:link] },
-    { text: '📤 Share', url: share_url("🇺🇸 #{lead[:title]}") }
+    { text: '📤 Share', url: share_url("#{CONFIG['share_prefix'] || '🇺🇸'} #{lead[:title]}") }
   ]] }
   [text, markup, cat]
 end
@@ -313,6 +334,7 @@ end
 # text must already contain url; the url becomes a clickable link and a preview card
 def bsky_post(state, text, url, card_title, card_desc)
   return if BSKY_HANDLE.empty? || BSKY_PASS.empty?
+  return unless CONFIG.fetch('bluesky', BOT_CONFIG.empty?) # the Bluesky account belongs to US News Now only
   return log("DRY-RUN bluesky:\n#{text}") if DRY
   text = bsky_text(text)
   begin
@@ -357,7 +379,7 @@ def post_top(state, groups = nil)
   end
 end
 
-def roundup(state, title, since_h, n)
+def roundup(state, title, since_h, n, mirror: false)
   recent = state['posted'].select { |p| Time.now.to_i - p['t'] < since_h * 3600 }
   return log("roundup skipped: no stories yet") if recent.empty?
   top = recent.sort_by { |p| -p['score'].to_f }.first(n)
@@ -367,9 +389,9 @@ def roundup(state, title, since_h, n)
   end
   text = "#{title}\n<i>#{Time.now.strftime('%A, %B %-d')}</i>\n\n#{lines.join("\n\n")}\n\n" \
          "📤 Know someone who needs this? Forward this post.\n👉 @#{esc(HANDLE)}"
-  msg = send_html(text, markup: { inline_keyboard: [[{ text: '📤 Share this digest', url: share_url("Today's top US stories in one post 🇺🇸") }]] })
+  msg = send_html(text, markup: { inline_keyboard: [[{ text: '📤 Share this digest', url: share_url(CONFIG['digest_share_text'] || "Today's top US stories in one post 🇺🇸") }]] })
   log 'sent roundup'
-  return unless title.include?('TODAY IN AMERICA')
+  return unless mirror
   url = "https://t.me/#{HANDLE}/#{msg['message_id']}"
   items = top.first(3).each_with_index.map { |p, i| "#{i + 1}. #{p['title']}" }
   intro = "🌆 Today in America — the stories that mattered:\n\n"
@@ -383,9 +405,10 @@ end
 def poll(state)
   p = state['posted'].select { |x| Time.now.to_i - x['t'] < 24 * 3600 }.max_by { |x| x['score'].to_f }
   title = p && p['title'].size <= 240 ? p['title'] : nil
-  question = title ? "How closely are you following this? — #{title}" : 'Which US news topic matters most to you this week?'
-  options = title ? ['🔥 Very closely', '👀 Somewhat', '🤷 Not really', '🆕 First I hear of it'] :
-                    ['🏛 Politics', '💵 Economy', '🛂 Immigration', '🌪 Weather & disasters']
+  pc = CONFIG['poll'] || {}
+  question = title ? "#{pc['ask'] || 'How closely are you following this?'} — #{title}" : (pc['fallback_question'] || 'Which US news topic matters most to you this week?')
+  options = title ? (pc['options'] || ['🔥 Very closely', '👀 Somewhat', '🤷 Not really', '🆕 First I hear of it']) :
+                    (pc['fallback_options'] || ['🏛 Politics', '💵 Economy', '🛂 Immigration', '🌪 Weather & disasters'])
   tg('sendPoll', chat_id: CHANNEL, question: question, options: options.map { |o| { text: o } }, is_anonymous: true)
   log 'sent poll'
 end
@@ -400,6 +423,7 @@ def due?(state, key, hour)
 end
 
 def welcome_text
+  return CONFIG['welcome'].join("\n").gsub('{handle}', HANDLE) if CONFIG['welcome']
   <<~TXT.strip
     🇺🇸 <b>Welcome to #{esc(CONFIG['channel_title'] || 'US News Now')}</b>
 
@@ -428,7 +452,7 @@ def setup
   rescue StandardError => e
     log "description: #{e.message}"
   end
-  msg = send_html(welcome_text, markup: { inline_keyboard: [[{ text: '📤 Share the channel', url: share_url('Key US news every 5 minutes, no spam 🇺🇸') }]] })
+  msg = send_html(welcome_text, markup: { inline_keyboard: [[{ text: '📤 Share the channel', url: share_url(CONFIG['channel_share_text'] || 'Key US news every 5 minutes, no spam 🇺🇸') }]] })
   tg('pinChatMessage', chat_id: CHANNEL, message_id: msg['message_id'], disable_notification: true)
   log 'setup done: title, description, pinned welcome post (set the avatar manually: assets/avatar.png)'
 end
@@ -441,8 +465,10 @@ def check
 end
 
 # ---------------------------------------------------------------- main
+BRIEF_TITLE = CONFIG['brief_title'] || '🌅 <b>MORNING BRIEFING</b> — what you missed overnight'
+DIGEST_TITLE = CONFIG['digest_title'] || '🌆 <b>TODAY IN AMERICA</b> — the stories that mattered'
 cmd = (ARGV - ['--dry-run']).first || 'tick'
-lock = File.open(File.join(DIR, '.lock'), File::CREAT | File::RDWR)
+lock = File.open(STATE_FILE.sub(/\.json\z/, '.lock'), File::CREAT | File::RDWR) # one lock per channel
 exit 0 unless lock.flock(File::LOCK_EX | File::LOCK_NB)
 state = load_state
 
@@ -459,12 +485,12 @@ begin
     else
       post_top(state)
     end
-    roundup(state, '🌅 <b>MORNING BRIEFING</b> — what you missed overnight', 12, 6) if due?(state, 'brief', CONFIG['morning_brief_hour'])
-    roundup(state, '🌆 <b>TODAY IN AMERICA</b> — the stories that mattered', 15, 7) if due?(state, 'digest', CONFIG['evening_digest_hour'])
+    roundup(state, BRIEF_TITLE, 12, 6) if due?(state, 'brief', CONFIG['morning_brief_hour'])
+    roundup(state, DIGEST_TITLE, 15, 7, mirror: true) if due?(state, 'digest', CONFIG['evening_digest_hour'])
     poll(state) if due?(state, 'poll', CONFIG['poll_hour'])
   when 'post'   then post_top(state)
-  when 'brief'  then roundup(state, '🌅 <b>MORNING BRIEFING</b> — what you missed overnight', 12, 6)
-  when 'digest' then roundup(state, '🌆 <b>TODAY IN AMERICA</b> — the stories that mattered', 15, 7)
+  when 'brief'  then roundup(state, BRIEF_TITLE, 12, 6)
+  when 'digest' then roundup(state, DIGEST_TITLE, 15, 7, mirror: true)
   when 'poll'   then poll(state)
   when 'setup'  then setup
   when 'check'  then check

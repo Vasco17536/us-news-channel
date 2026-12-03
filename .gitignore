@@ -4,3 +4,5 @@ state.dryrun.json
 logs/
 .lock
 .DS_Store
+*.lock
+state-*.json

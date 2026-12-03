@@ -1,0 +1,31 @@
+{
+  "channel": "@funnyvideosdaily",
+  "channel_title": "Funny Videos Daily 😂",
+  "channel_description": "😂 A fresh funny video every hour: fails, pets, pranks & viral moments from around the world. Watch right in Telegram. Every video credits its creator.",
+  "timezone": "America/New_York",
+  "min_gap_minutes": 58,
+  "max_age_days": 7,
+  "quiet_hours": [],
+  "tagline": "a laugh every hour",
+  "skip_regex": "\\b(live ?stream|livestream|24/7|full episode|podcast|premiere|merch|giveaway|q&a|behind the scenes|creator spotlight|trailer|sponsored|#ad|bodycam|police|arrest\\w*|shooting|died|dies|dead|death|killed|injur\\w*|hospital|ambulance|fatal|tragic)\\b",
+  "sources": [
+    {"name": "AFV", "id": "UC_zEzzq54Rm0iy7lmmZbCIg", "tag": "#AFV"},
+    {"name": "FailArmy", "id": "UCPDis9pjXuqyI7RYLJ-TTSA", "tag": "#Fails"},
+    {"name": "ViralHog", "id": "UC3339WgBDKIcxTfywuSmG8w", "tag": "#Viral"},
+    {"name": "Daily Dose Of Internet", "id": "UCdC0An4ZPNr_YiFiYoVbwaw", "tag": "#Viral"},
+    {"name": "People Are Awesome", "id": "UCIJ0lLcABPdYGp7pRMGccAQ", "tag": "#Awesome"},
+    {"name": "Ozzy Man Reviews", "id": "UCeE3lj6pLX_gCd0Yvns517Q", "tag": "#Commentary"}
+  ],
+  "welcome": [
+    "😂 <b>Welcome to Funny Videos Daily</b>",
+    "",
+    "One fresh funny video every hour, picked from the internet's best: fails, pets, pranks and viral moments from around the world.",
+    "",
+    "▶️ Videos play right here in Telegram",
+    "🎬 Every post credits the original creator",
+    "🔕 Posts are silent, so they never wake you up",
+    "",
+    "💬 Comments are open: tell us which one made you laugh.",
+    "📤 Share: https://t.me/{handle}"
+  ]
+}
