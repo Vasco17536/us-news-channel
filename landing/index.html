@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>US News Now</title>
-<meta name="description" content="Key US news on Telegram every 15 minutes. Headlines from NPR, ABC, CBS, NBC, Fox, PBS, NYT, The Hill and Politico in one feed. 7 AM briefing, 8 PM digest, alerts only for real breaking news.">
+<meta name="description" content="Key US news on Telegram every 5 minutes. Headlines from NPR, ABC, CBS, NBC, Fox, PBS, NYT, The Hill and Politico in one feed. 7 AM briefing, 8 PM digest, alerts only for real breaking news.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700;800;900&display=swap" rel="stylesheet">
@@ -107,7 +107,7 @@ p{margin:0}
 .day{background:var(--paper)}
 .day .head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
 .day .head p{color:var(--soft);max-width:30em}
-.strip{position:relative;display:grid;grid-template-columns:repeat(96,minmax(0,1fr));gap:2px;height:64px;align-items:end}
+.strip{position:relative;display:grid;grid-template-columns:repeat(288,minmax(0,1fr));gap:0;height:64px;align-items:end}
 .strip i{display:block;height:34%;background:var(--navy2);border-radius:2px;opacity:.55}
 .strip i.h{height:58%;opacity:.8}
 .strip i.ev{height:100%;background:var(--red);opacity:1}
@@ -195,7 +195,7 @@ footer a{color:#fff}
 <section class="plate band" id="top" style="padding-bottom:0">
   <div class="wrap">
     <div class="name">US News Now <small>on Telegram · @usnewsnow15</small></div>
-    <div class="dateline"><b id="today">Thursday, December 3, 2026</b><span>Every 15 minutes, around the clock</span><span>11 newsroom feeds, one channel</span><span>Free, no ads in the feed</span></div>
+    <div class="dateline"><b id="today">Thursday, December 3, 2026</b><span>Every 5 minutes, around the clock</span><span>11 newsroom feeds, one channel</span><span>Free, no ads in the feed</span></div>
   </div>
 </section>
 <div class="stripes" aria-hidden="true"></div>
@@ -210,7 +210,7 @@ footer a{color:#fff}
         <a class="btn ghost" href="#day">See a day of posts</a>
       </div>
       <div class="facts">
-        <div><b>15 min</b><span>between posts</span></div>
+        <div><b>5 min</b><span>between posts</span></div>
         <div><b>9</b><span>outlets, left to right</span></div>
         <div><b>3</b><span>daily editions</span></div>
       </div>
@@ -224,7 +224,7 @@ footer a{color:#fff}
       <div class="phone" role="img" aria-label="The US News Now channel in Telegram, showing recent posts">
         <div class="screen">
           <div class="bar"><svg viewBox="0 0 640 640" aria-hidden="true"><use href="#logo"/></svg><div><b>US News Now 🇺🇸 Breaking America</b><span>channel</span></div></div>
-          <div class="pin"><b>Pinned</b> · Welcome to US News Now: key American stories every 15 minutes</div>
+          <div class="pin"><b>Pinned</b> · Welcome to US News Now: key American stories every 5 minutes</div>
           <div class="feed" id="feed"></div>
         </div>
       </div>
@@ -237,9 +237,9 @@ footer a{color:#fff}
   <div class="wrap">
     <div class="head">
       <h2>A day on the channel</h2>
-      <p>96 slots a day, one every 15 minutes. Taller marks are the top of the hour. Red marks are the three daily editions. All times Eastern.</p>
+      <p>288 slots a day, one every 5 minutes. Taller marks are the top of the hour. Red marks are the three daily editions. All times Eastern.</p>
     </div>
-    <div class="strip" id="strip" aria-label="96 posting slots across 24 hours, with editions at 7 AM, 1 PM and 8 PM"></div>
+    <div class="strip" id="strip" aria-label="288 posting slots across 24 hours, with editions at 7 AM, 1 PM and 8 PM"></div>
     <div class="hours" aria-hidden="true"><span>12 AM</span><span>3 AM</span><span>6 AM</span><span>9 AM</span><span>12 PM</span><span>3 PM</span><span>6 PM</span><span>9 PM</span></div>
     <div class="events">
       <div class="ev-card"><div class="t r">7:00 AM</div><h3>Morning Briefing</h3><p>The six biggest stories you missed overnight, in one post.</p></div>
@@ -254,12 +254,12 @@ footer a{color:#fff}
   <div class="wrap">
     <div class="intro">
       <h2>How a story makes the cut</h2>
-      <p>Every 15 minutes the channel reads all eleven feeds, groups the headlines that describe the same event, and scores each group. Coverage counts most, then freshness. Opinion columns, shopping lists and "5 tips" pieces are dropped, and so are foreign stories with no American angle.</p>
+      <p>Every 5 minutes the channel reads all eleven feeds, groups the headlines that describe the same event, and scores each group. Coverage counts most, then freshness. Opinion columns, shopping lists and "5 tips" pieces are dropped, and so are foreign stories with no American angle.</p>
       <p>The same person or topic can't fill the feed twice in two hours unless it's a major story.</p>
     </div>
     <div>
       <div class="rank" id="rank"></div>
-      <p class="verdict">The real ranking at 12:12 PM ET on December 3, 2026. One story goes out per 15-minute slot.</p>
+      <p class="verdict">The real ranking at 12:12 PM ET on December 3, 2026. One story goes out per 5-minute slot.</p>
     </div>
   </div>
 </section>
@@ -279,7 +279,7 @@ footer a{color:#fff}
     <h2>Questions</h2>
     <div>
       <details open><summary>Is it free?</summary><p>Yes. Open the channel in Telegram and tap Join. No sign-up, no email, no paywall.</p></details>
-      <details><summary>Won't 96 posts a day flood my phone?</summary><p>Regular posts are sent silently, so they wait in the channel until you open it. Only breaking news and the two daily editions make a sound. You can also mute the channel and read the 8 PM digest alone.</p></details>
+      <details><summary>Won't 288 posts a day flood my phone?</summary><p>Regular posts are sent silently, so they wait in the channel until you open it. Only breaking news and the two daily editions make a sound. You can also mute the channel and read the 8 PM digest alone.</p></details>
       <details><summary>Who writes the posts?</summary><p>No one rewrites the news. Each post carries the original headline and the outlet's own summary, with links to every outlet covering the story. Selection is automatic and the same rules apply to every source.</p></details>
       <details><summary>Is it only US news?</summary><p>Yes. World stories appear only when they have a clear American angle: Congress, the White House, US forces, tariffs and so on.</p></details>
       <details><summary>I don't have Telegram</summary><p>Telegram is free on iPhone, Android and desktop. You can also read the channel in a browser at t.me/s/usnewsnow15 without an account.</p></details>
@@ -327,7 +327,7 @@ footer a{color:#fff}
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 const posts = [
-  {k:'🇺🇸 WELCOME', t:'Welcome to US News Now. The key American stories, and only the key ones, every 15 minutes.', s:'7 AM briefing · 8 PM digest · daily poll', time:'12:10'},
+  {k:'🇺🇸 WELCOME', t:'Welcome to US News Now. The key American stories, and only the key ones, every 5 minutes.', s:'7 AM briefing · 8 PM digest · daily poll', time:'12:10'},
   {k:'🏛 POLITICS', t:"Read Nvidia CEO Jensen Huang's opening statement to the Senate", s:'CBS News · Fox News · NBC News · NPR', time:'12:10'},
   {k:'🪖 DEFENSE', t:'Fort Hood shooter to be executed Saturday, Army says', s:'NYT · CBS News · ABC News', time:'12:10'}
 ];
@@ -342,16 +342,16 @@ feed.innerHTML = posts.map((p, i) => `
   </div>`).join('');
 
 const strip = document.getElementById('strip');
-const evSlots = {28:'7:00 AM Morning Briefing', 52:'1:00 PM Reader poll', 80:'8:00 PM Today in America'};
+const evSlots = {84:'7:00 AM Morning Briefing', 156:'1:00 PM Reader poll', 240:'8:00 PM Today in America'};
 const now = new Date();
 let nowSlot = -1;
 try {
   const et = new Date(now.toLocaleString('en-US', {timeZone:'America/New_York'}));
-  nowSlot = et.getHours() * 4 + Math.floor(et.getMinutes() / 15);
+  nowSlot = et.getHours() * 12 + Math.floor(et.getMinutes() / 5);
 } catch (e) {}
-const label = i => { const h = Math.floor(i / 4), m = (i % 4) * 15; return `${(h % 12) || 12}:${String(m).padStart(2,'0')} ${h < 12 ? 'AM' : 'PM'}`; };
-strip.innerHTML = Array.from({length:96}, (_, i) => {
-  const cls = [i % 4 === 0 ? 'h' : '', evSlots[i] ? 'ev' : '', i === nowSlot ? 'now' : ''].join(' ').trim();
+const label = i => { const h = Math.floor(i / 12), m = (i % 12) * 5; return `${(h % 12) || 12}:${String(m).padStart(2,'0')} ${h < 12 ? 'AM' : 'PM'}`; };
+strip.innerHTML = Array.from({length:288}, (_, i) => {
+  const cls = [i % 12 === 0 ? 'h' : '', evSlots[i] ? 'ev' : '', i === nowSlot ? 'now' : ''].join(' ').trim();
   return `<i class="${cls}" title="${esc(evSlots[i] || label(i) + ' story')}"></i>`;
 }).join('');
 

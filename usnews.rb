@@ -2,7 +2,7 @@
 # encoding: utf-8
 # US News Telegram channel bot — stdlib only (works with macOS system Ruby 2.6+).
 #
-#   ruby usnews.rb tick [--dry-run]   # run every 15 min: post 1 key story (+ brief/digest/poll when due)
+#   ruby usnews.rb tick [--dry-run]   # run every 5 min: post 1 key story (+ brief/digest/poll when due)
 #   ruby usnews.rb post [--dry-run]   # post the top unposted story now
 #   ruby usnews.rb top  [N]           # print the current ranking, posts nothing
 #   ruby usnews.rb brief|digest|poll [--dry-run]
@@ -253,7 +253,7 @@ def story_message(g)
   text = "#{head}\n\n<b>#{esc(lead[:title])}</b>\n"
   text += "\n#{esc(sum)}\n" unless sum.empty?
   text += "\n📰 #{links}\n#{hashtags("#{lead[:title]} #{lead[:desc]}", cat)}\n\n" \
-          "👉 <a href=\"https://t.me/#{HANDLE}\">@#{esc(HANDLE)}</a> — key US news every 15 min"
+          "👉 <a href=\"https://t.me/#{HANDLE}\">@#{esc(HANDLE)}</a> — key US news every 5 min"
   markup = { inline_keyboard: [[
     { text: '📖 Full story', url: lead[:link] },
     { text: '📤 Share', url: share_url("🇺🇸 #{lead[:title]}") }
@@ -340,7 +340,7 @@ def welcome_text
   <<~TXT.strip
     🇺🇸 <b>Welcome to #{esc(CONFIG['channel_title'] || 'US News Now')}</b>
 
-    The key American stories — and only the key ones — every 15 minutes.
+    The key American stories — and only the key ones — every 5 minutes.
 
     🚨 Breaking alerts when several major outlets report the same story
     🌅 <b>7 AM ET</b> — Morning Briefing
@@ -365,7 +365,7 @@ def setup
   rescue StandardError => e
     log "description: #{e.message}"
   end
-  msg = send_html(welcome_text, markup: { inline_keyboard: [[{ text: '📤 Share the channel', url: share_url('Key US news every 15 minutes, no spam 🇺🇸') }]] })
+  msg = send_html(welcome_text, markup: { inline_keyboard: [[{ text: '📤 Share the channel', url: share_url('Key US news every 5 minutes, no spam 🇺🇸') }]] })
   tg('pinChatMessage', chat_id: CHANNEL, message_id: msg['message_id'], disable_notification: true)
   log 'setup done: title, description, pinned welcome post (set the avatar manually: assets/avatar.png)'
 end
@@ -387,11 +387,11 @@ begin
   case cmd
   when 'tick'
     last = state['posted'].map { |p| p['t'] }.max.to_i
-    gap = (CONFIG['min_gap_minutes'] || 13) * 60
+    gap = (CONFIG['min_gap_minutes'] || 4) * 60
     if (CONFIG['quiet_hours'] || []).include?(Time.now.hour)
       log 'quiet hour, skipping story'
     elsif Time.now.to_i - last < gap
-      # schedulers like GitHub Actions fire early/late: keep ~15 min between stories
+      # schedulers like GitHub Actions fire early/late: keep ~5 min between stories
       log "last story #{(Time.now.to_i - last) / 60} min ago, waiting"
     else
       post_top(state)

@@ -2,12 +2,13 @@
   "bot_token": "",
   "channel": "@usnewsnow15",
   "channel_title": "US News Now 🇺🇸 Breaking America",
-  "channel_description": "🇺🇸 Key US news every 15 minutes: politics, economy, crime, weather, tech. Breaking alerts, 7AM briefing & 8PM digest (ET). Headlines + sources, zero spam.",
+  "channel_description": "🇺🇸 Key US news every 5 minutes: politics, economy, crime, weather, tech. Breaking alerts, 7AM briefing & 8PM digest (ET). Headlines + sources, zero spam.",
   "timezone": "America/New_York",
   "max_age_hours": 8,
   "morning_brief_hour": 7,
   "evening_digest_hour": 20,
   "poll_hour": 13,
+  "min_gap_minutes": 4,
   "quiet_hours": [
 
   ],
