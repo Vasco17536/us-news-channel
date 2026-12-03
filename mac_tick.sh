@@ -1,0 +1,29 @@
+#!/bin/bash
+# One tick from this Mac, sharing posting history with GitHub Actions through the `state` branch:
+# pull the latest history, post if due, push the history back. Whichever runner ticks first posts;
+# the other sees the fresh history and waits, so stories never go out twice.
+set -uo pipefail
+DIR="$(cd "$(dirname "$0")" && pwd)"
+cd "$DIR" || exit 1
+export GIT_SSH_COMMAND="ssh -i $HOME/.ssh/usnews_github -o IdentitiesOnly=yes -o ConnectTimeout=15"
+REMOTE=git@github.com:Vasco17536/us-news-channel.git
+
+if git fetch -q --depth=1 "$REMOTE" state 2>/dev/null; then
+  for f in $(git ls-tree --name-only FETCH_HEAD); do git show "FETCH_HEAD:$f" > "$f"; done
+else
+  echo "[$(date '+%F %T')] could not fetch history from GitHub, skipping this tick"
+  exit 0 # never post with stale history: that is how duplicates happen
+fi
+before=$(cat state*.json | shasum)
+
+/usr/bin/ruby usnews.rb tick
+[ -f "$DIR/channels/.enabled" ] && BOT_CONFIG=channels/games.json /usr/bin/ruby usnews.rb tick
+[ -f "$DIR/channels/.enabled" ] && BOT_CONFIG=channels/funny.json /usr/bin/ruby funnyvids.rb tick
+
+[ "$(cat state*.json | shasum)" = "$before" ] && exit 0
+TMP=$(mktemp -d)
+cp state*.json "$TMP/"
+(cd "$TMP" && git init -q -b state && git add -f state*.json &&
+  git -c user.name=usnews-bot -c user.email=usnews@users.noreply.github.com commit -qm "posting history (mac)" &&
+  git push -qf "$REMOTE" state) || echo "[$(date '+%F %T')] could not push history"
+rm -rf "$TMP"
