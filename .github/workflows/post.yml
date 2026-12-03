@@ -50,6 +50,6 @@ jobs:
           git checkout -q --orphan state-tmp
           git rm -rfq --cached .
           cp "$RUNNER_TEMP/state.json" state.json
-          git add state.json
+          git add -f state.json
           git commit -qm "posting history"
           git push -qf origin HEAD:state

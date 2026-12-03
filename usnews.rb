@@ -23,7 +23,7 @@ CONFIG = JSON.parse(File.read(File.join(DIR, File.exist?(File.join(DIR, 'config.
 DRY = ARGV.include?('--dry-run')
 STATE_FILE = File.join(DIR, DRY ? 'state.dryrun.json' : 'state.json') # dry runs keep their own history
 ENV['TZ'] = CONFIG['timezone'] || 'America/New_York'
-TOKEN = ENV['TELEGRAM_BOT_TOKEN'] || CONFIG['bot_token']
+TOKEN = (ENV['TELEGRAM_BOT_TOKEN'].to_s.strip.empty? ? CONFIG['bot_token'] : ENV['TELEGRAM_BOT_TOKEN']).to_s.strip
 CHANNEL = CONFIG['channel']
 HANDLE = CHANNEL.to_s.sub(/\A@/, '')
 
