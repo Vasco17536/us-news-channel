@@ -1,0 +1,6 @@
+config.json
+state.json
+state.dryrun.json
+logs/
+.lock
+.DS_Store

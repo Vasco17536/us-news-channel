@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>US News Now</title>
+<meta name="description" content="Key US news on Telegram every 15 minutes. Headlines from NPR, ABC, CBS, NBC, Fox, PBS, NYT, The Hill and Politico in one feed. 7 AM briefing, 8 PM digest, alerts only for real breaking news.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a landing page, confident and newsy, never shouty
+   IDEA a newspaper front page: nameplate rule, dateline, columns, the red "extra" for breaking
+   PICTURE the live channel on a phone, beside the front page; below it a 24-hour strip of the posting day
+   COLOUR flag navy as the field, white paper, one sharp flag red for breaking and the call to action
+   TYPE Libre Franklin 900 for the nameplate and heads, Libre Franklin 400/500 for text
+   LAYOUT laptop: nameplate band, then headline + join left, phone right; phone: nameplate, headline, phone, join */
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#08152e);
+  --paper:light-dark(#f4f6fb,#0e1f3f);
+  --ink:light-dark(#0b1f44,#eef2fb);
+  --soft:light-dark(#4a5a78,#a9b6d2);
+  --rule:light-dark(#d5dbe8,#243862);
+  --navy:#0b2a63;
+  --navy2:#13398a;
+  --red:#d0122d;
+  --redsoft:light-dark(#fde8eb,#3a1020);
+  --chat:light-dark(#dfe9d6,#17263f);
+  --bubble:light-dark(#ffffff,#1d3157);
+  --link:light-dark(#1c5fd1,#7fb2ff)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Libre Franklin",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--link)}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-weight:900;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.6vw,40px)}
+h3{font-size:19px;letter-spacing:-.01em;line-height:1.2}
+p{margin:0}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:800;font-size:17px;text-decoration:none;white-space:nowrap}
+.btn.red{background:var(--red);color:#fff}
+.btn.red:hover{background:#b00e26}
+.btn.ghost{color:var(--ink);border:2px solid var(--rule)}
+.btn.ghost:hover{border-color:var(--ink)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+
+/* top bar */
+.top{background:var(--navy);color:#fff;position:sticky;top:0;z-index:5}
+.top .wrap{display:flex;align-items:center;gap:16px;min-height:60px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:900;font-size:18px;letter-spacing:-.01em}
+.brand svg{width:34px;height:34px;border-radius:50%}
+.top nav{display:flex;gap:18px;margin-left:auto;flex-wrap:wrap}
+.top nav a{color:#cfdaf3;text-decoration:none;font-weight:500;font-size:15px}
+.top nav a:hover{color:#fff}
+.top .btn{min-height:40px;font-size:15px;padding:0 16px}
+
+/* nameplate */
+.plate{background:var(--navy);color:#fff;padding-top:8px;padding-bottom:0}
+.plate .wrap{border-top:1px solid #2f4d8f}
+.name{font-size:clamp(44px,9vw,112px);font-weight:900;letter-spacing:-.035em;line-height:.95;padding:18px 0 14px;display:flex;align-items:baseline;gap:.25em;flex-wrap:wrap}
+.name small{font-size:clamp(15px,1.6vw,19px);font-weight:500;letter-spacing:0;color:#cfdaf3}
+.dateline{display:flex;gap:10px 22px;flex-wrap:wrap;border-top:3px double #8ea7da;border-bottom:1px solid #8ea7da;padding:8px 0;font-size:14px;color:#dbe4f7}
+.dateline b{color:#fff}
+.stripes{height:18px;background:repeating-linear-gradient(180deg,var(--red) 0 6px,#fff 6px 12px)}
+
+/* hero */
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,72px);align-items:start}
+.lead h1{font-size:clamp(34px,4.6vw,52px);margin-bottom:18px}
+.lead .deck{font-size:clamp(17px,1.6vw,19px);color:var(--soft);max-width:34em;margin-bottom:26px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:30px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--ink)}
+.facts div{padding:14px 14px 0 0}
+.facts div+div{padding-left:14px;border-left:1px solid var(--rule)}
+.facts b{display:block;font-size:clamp(28px,3.4vw,40px);font-weight:900;letter-spacing:-.03em;line-height:1;white-space:nowrap}
+.facts span{font-size:14px;color:var(--soft)}
+.col{margin-top:30px;columns:2 16em;column-gap:28px;column-rule:1px solid var(--rule);font-size:16px}
+.col p{margin-bottom:12px}
+.col p:first-child::first-letter{float:left;font-size:52px;font-weight:900;line-height:.85;padding:4px 8px 0 0;color:var(--red)}
+
+/* phone */
+.phone{width:min(100%,380px);margin:0 auto;border-radius:44px;background:#0a0f1c;padding:12px;box-shadow:0 1px 0 #2a3550 inset,0 30px 60px -30px rgba(8,21,46,.55)}
+.screen{border-radius:34px;overflow:hidden;background:var(--chat);display:flex;flex-direction:column;height:640px}
+.bar{display:flex;align-items:center;gap:10px;padding:14px 14px 10px;background:var(--bubble);border-bottom:1px solid var(--rule)}
+.bar svg{width:38px;height:38px;border-radius:50%;flex:none}
+.bar b{display:block;font-size:15px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar span{font-size:12.5px;color:var(--soft)}
+.pin{font-size:13px;padding:7px 14px;background:var(--bubble);border-bottom:1px solid var(--rule);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pin b{color:var(--link)}
+.feed{flex:1;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;gap:10px;padding:12px}
+.post{background:var(--bubble);border-radius:16px 16px 16px 4px;padding:11px 13px 8px;font-size:13.5px;line-height:1.4;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+.post .k{font-weight:800;font-size:12.5px}
+.post .k.brk{color:var(--red)}
+.post h4{margin:6px 0 5px;font-size:14px;line-height:1.3}
+.post .src{color:var(--link);font-size:12.5px}
+.post .meta{text-align:right;font-size:11.5px;color:var(--soft);margin-top:2px}
+.post .keys{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:6px}
+.post .keys span{background:color-mix(in srgb,var(--link) 14%,transparent);color:var(--link);border-radius:8px;text-align:center;font-size:12.5px;font-weight:700;padding:5px}
+.post.new{animation:rise .6s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.post.new{animation:none}}
+.note{font-size:13px;color:var(--soft);text-align:center;margin-top:10px}
+
+/* day strip */
+.day{background:var(--paper)}
+.day .head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.day .head p{color:var(--soft);max-width:30em}
+.strip{position:relative;display:grid;grid-template-columns:repeat(96,minmax(0,1fr));gap:2px;height:64px;align-items:end}
+.strip i{display:block;height:34%;background:var(--navy2);border-radius:2px;opacity:.55}
+.strip i.h{height:58%;opacity:.8}
+.strip i.ev{height:100%;background:var(--red);opacity:1}
+.strip i.now{outline:2px solid var(--ink);outline-offset:1px}
+.hours{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));font-size:13px;color:var(--soft);margin-top:8px;font-variant-numeric:tabular-nums}
+.events{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+.ev-card{background:var(--bg);border:1px solid var(--rule);border-radius:14px;padding:16px}
+.ev-card .t{font-weight:900;font-size:24px;letter-spacing:-.02em;white-space:nowrap}
+.ev-card .t.r{color:var(--red)}
+.ev-card h3{margin:6px 0 4px}
+.ev-card p{font-size:15px;color:var(--soft)}
+
+/* how */
+.how .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:start}
+.how .intro p{color:var(--soft);margin-top:14px}
+.rank{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--rule)}
+.row h3{font-size:16px;line-height:1.3}
+.row .n{font-weight:900;font-size:20px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.meter{grid-column:1/-1;height:10px;background:var(--paper);border-radius:6px;overflow:hidden}
+.meter b{display:block;height:100%;background:var(--navy2);border-radius:6px}
+.row.top3 .meter b{background:var(--red)}
+.row .who{grid-column:1/-1;font-size:13px;color:var(--soft)}
+.verdict{font-size:14px;color:var(--soft);margin-top:12px}
+
+/* sources */
+.src-band{background:var(--navy);color:#fff}
+.src-band .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.src-band p{color:#cfdaf3;margin-top:14px}
+.logos{display:flex;flex-wrap:wrap;gap:10px}
+.logos span{border:1px solid #3c5a9b;border-radius:999px;padding:8px 16px;font-weight:700;font-size:16px;white-space:nowrap}
+
+/* faq */
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px)}
+details{border-bottom:1px solid var(--rule);padding:4px 0}
+summary{cursor:pointer;font-weight:800;font-size:18px;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";font-weight:400;font-size:24px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{padding:0 0 16px;color:var(--soft)}
+
+/* join */
+.join{background:var(--red);color:#fff}
+.join .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center}
+.join h2{font-size:clamp(32px,4.4vw,52px)}
+.join p{margin-top:12px;color:#ffe1e6;font-size:18px}
+.join .btn{background:#fff;color:var(--red);margin-top:22px}
+.join .btn.copy{background:transparent;color:#fff;border:2px solid #ff9aa9;margin-left:8px}
+.qr{background:#fff;padding:12px;border-radius:16px;width:172px;height:172px}
+.qr img,.qr canvas{width:148px!important;height:148px!important;display:block}
+.qr-cap{text-align:center;font-size:13px;margin-top:8px;color:#ffe1e6}
+footer{background:var(--navy);color:#cfdaf3;font-size:14px}
+footer .wrap{display:flex;gap:12px 28px;flex-wrap:wrap;justify-content:space-between}
+footer a{color:#fff}
+
+@media(max-width:900px){.events{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){
+  .hero .wrap,.how .wrap,.src-band .wrap,.faq .wrap,.join .wrap{grid-template-columns:minmax(0,1fr)}
+  .top nav{display:none}
+  .top .wrap{flex-wrap:nowrap}
+  .top .btn{margin-left:auto}
+  .screen{height:560px}
+  .qrbox{justify-self:start}
+}
+@media(max-width:600px){
+  .strip{gap:1px;height:52px}
+  .hours span:nth-child(even){visibility:hidden}
+  .facts b{font-size:26px}
+  .events{grid-template-columns:minmax(0,1fr)}
+  .join .btn.copy{margin-left:0}
+}
+</style>
+</head>
+<body>
+
+<header class="top band" style="padding-block:0">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="US News Now home">
+      <svg viewBox="0 0 640 640" aria-hidden="true"><use href="#logo"/></svg>US News Now
+    </a>
+    <nav aria-label="Sections"><a href="#day">Schedule</a><a href="#how">How it picks</a><a href="#sources">Sources</a><a href="#faq">FAQ</a></nav>
+    <a class="btn red" href="https://t.me/usnewsnow15">Join on Telegram</a>
+  </div>
+</header>
+
+<section class="plate band" id="top" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="name">US News Now <small>on Telegram · @usnewsnow15</small></div>
+    <div class="dateline"><b id="today">Thursday, December 3, 2026</b><span>Every 15 minutes, around the clock</span><span>11 newsroom feeds, one channel</span><span>Free, no ads in the feed</span></div>
+  </div>
+</section>
+<div class="stripes" aria-hidden="true"></div>
+
+<section class="hero band">
+  <div class="wrap">
+    <div class="lead">
+      <h1>The American stories that matter, and nothing else</h1>
+      <p class="deck">One Telegram channel reads NPR, ABC, CBS, NBC, Fox, PBS, The New York Times, The Hill and Politico, and posts only what several of them are reporting at once. A headline, two lines of context, links to every outlet.</p>
+      <div class="ctas">
+        <a class="btn red" href="https://t.me/usnewsnow15">Join @usnewsnow15</a>
+        <a class="btn ghost" href="#day">See a day of posts</a>
+      </div>
+      <div class="facts">
+        <div><b>15 min</b><span>between posts</span></div>
+        <div><b>9</b><span>outlets, left to right</span></div>
+        <div><b>3</b><span>daily editions</span></div>
+      </div>
+      <div class="col">
+        <p>Most news feeds are built to keep you scrolling. This one is built to let you stop. A story only reaches the channel when several major outlets are covering it, so you get the day's real headlines instead of whatever is trending.</p>
+        <p>Regular posts arrive silently. Your phone only buzzes for genuine breaking news, the morning briefing and the evening digest. Every post links straight to the original reporting, from outlets across the spectrum.</p>
+      </div>
+    </div>
+
+    <div>
+      <div class="phone" role="img" aria-label="The US News Now channel in Telegram, showing recent posts">
+        <div class="screen">
+          <div class="bar"><svg viewBox="0 0 640 640" aria-hidden="true"><use href="#logo"/></svg><div><b>US News Now 🇺🇸 Breaking America</b><span>channel</span></div></div>
+          <div class="pin"><b>Pinned</b> · Welcome to US News Now: key American stories every 15 minutes</div>
+          <div class="feed" id="feed"></div>
+        </div>
+      </div>
+      <p class="note">The channel's first posts, December 3, 2026</p>
+    </div>
+  </div>
+</section>
+
+<section class="day band" id="day">
+  <div class="wrap">
+    <div class="head">
+      <h2>A day on the channel</h2>
+      <p>96 slots a day, one every 15 minutes. Taller marks are the top of the hour. Red marks are the three daily editions. All times Eastern.</p>
+    </div>
+    <div class="strip" id="strip" aria-label="96 posting slots across 24 hours, with editions at 7 AM, 1 PM and 8 PM"></div>
+    <div class="hours" aria-hidden="true"><span>12 AM</span><span>3 AM</span><span>6 AM</span><span>9 AM</span><span>12 PM</span><span>3 PM</span><span>6 PM</span><span>9 PM</span></div>
+    <div class="events">
+      <div class="ev-card"><div class="t r">7:00 AM</div><h3>Morning Briefing</h3><p>The six biggest stories you missed overnight, in one post.</p></div>
+      <div class="ev-card"><div class="t r">1:00 PM</div><h3>Reader poll</h3><p>How closely are you following the day's top story? Results are live.</p></div>
+      <div class="ev-card"><div class="t r">8:00 PM</div><h3>Today in America</h3><p>The seven stories that mattered, linked to the full posts.</p></div>
+      <div class="ev-card"><div class="t">Any time</div><h3>🚨 Breaking</h3><p>Only when three or more outlets report a major event within about 90 minutes. The only alert that makes a sound.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="how band" id="how">
+  <div class="wrap">
+    <div class="intro">
+      <h2>How a story makes the cut</h2>
+      <p>Every 15 minutes the channel reads all eleven feeds, groups the headlines that describe the same event, and scores each group. Coverage counts most, then freshness. Opinion columns, shopping lists and "5 tips" pieces are dropped, and so are foreign stories with no American angle.</p>
+      <p>The same person or topic can't fill the feed twice in two hours unless it's a major story.</p>
+    </div>
+    <div>
+      <div class="rank" id="rank"></div>
+      <p class="verdict">The real ranking at 12:12 PM ET on December 3, 2026. One story goes out per 15-minute slot.</p>
+    </div>
+  </div>
+</section>
+
+<section class="src-band band" id="sources">
+  <div class="wrap">
+    <div>
+      <h2>Reporting from across the spectrum</h2>
+      <p>When outlets on the left, right and center report the same thing, it's probably the news. Each post lists every outlet covering the story, and the button opens the original article.</p>
+    </div>
+    <div class="logos" aria-label="Sources"><span>NPR</span><span>ABC News</span><span>CBS News</span><span>NBC News</span><span>Fox News</span><span>PBS NewsHour</span><span>The New York Times</span><span>The Hill</span><span>Politico</span></div>
+  </div>
+</section>
+
+<section class="faq band" id="faq">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <div>
+      <details open><summary>Is it free?</summary><p>Yes. Open the channel in Telegram and tap Join. No sign-up, no email, no paywall.</p></details>
+      <details><summary>Won't 96 posts a day flood my phone?</summary><p>Regular posts are sent silently, so they wait in the channel until you open it. Only breaking news and the two daily editions make a sound. You can also mute the channel and read the 8 PM digest alone.</p></details>
+      <details><summary>Who writes the posts?</summary><p>No one rewrites the news. Each post carries the original headline and the outlet's own summary, with links to every outlet covering the story. Selection is automatic and the same rules apply to every source.</p></details>
+      <details><summary>Is it only US news?</summary><p>Yes. World stories appear only when they have a clear American angle: Congress, the White House, US forces, tariffs and so on.</p></details>
+      <details><summary>I don't have Telegram</summary><p>Telegram is free on iPhone, Android and desktop. You can also read the channel in a browser at t.me/s/usnewsnow15 without an account.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="join band">
+  <div class="wrap">
+    <div>
+      <h2>Know what happened today in one minute</h2>
+      <p>Join free on Telegram. Leave any time.</p>
+      <a class="btn" href="https://t.me/usnewsnow15">Join @usnewsnow15</a><button class="btn copy" id="copy" type="button">Copy link</button>
+    </div>
+    <div class="qrbox"><div class="qr" id="qr" aria-label="QR code for t.me/usnewsnow15"></div><p class="qr-cap">Scan with your phone camera</p></div>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:24px">
+  <div class="wrap">
+    <span>US News Now · <a href="https://t.me/usnewsnow15">t.me/usnewsnow15</a></span>
+    <span>Headlines and short summaries link to the original publishers. Not affiliated with any outlet listed.</span>
+  </div>
+</footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="logo">
+      <rect width="640" height="640" fill="#0B1F4B"/>
+      <g fill="#B22234"><rect y="470" width="640" height="34"/><rect y="538" width="640" height="34"/><rect y="606" width="640" height="34"/></g>
+      <g fill="#fff"><rect y="504" width="640" height="34"/><rect y="572" width="640" height="34"/></g>
+      <g fill="#fff" font-family="Helvetica Neue,Arial,sans-serif" font-weight="800" text-anchor="middle">
+        <text x="320" y="315" font-size="200" letter-spacing="-6">US</text>
+        <text x="320" y="420" font-size="92" letter-spacing="10">NEWS</text>
+      </g>
+      <polygon fill="#fff" points="320,38 330,68 362,68 336,86 346,117 320,99 294,117 304,86 278,68 310,68"/>
+      <circle cx="482" cy="128" r="18" fill="#FF3B30"/>
+    </g>
+  </defs>
+</svg>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+{
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const posts = [
+  {k:'🇺🇸 WELCOME', t:'Welcome to US News Now. The key American stories, and only the key ones, every 15 minutes.', s:'7 AM briefing · 8 PM digest · daily poll', time:'12:10'},
+  {k:'🏛 POLITICS', t:"Read Nvidia CEO Jensen Huang's opening statement to the Senate", s:'CBS News · Fox News · NBC News · NPR', time:'12:10'},
+  {k:'🪖 DEFENSE', t:'Fort Hood shooter to be executed Saturday, Army says', s:'NYT · CBS News · ABC News', time:'12:10'}
+];
+const feed = document.getElementById('feed');
+feed.innerHTML = posts.map((p, i) => `
+  <div class="post${i === posts.length - 1 ? ' new' : ''}">
+    <div class="k${p.brk ? ' brk' : ''}">${esc(p.k)}</div>
+    <h4>${esc(p.t)}</h4>
+    <div class="src">📰 ${esc(p.s)}</div>
+    <div class="keys"><span>📖 Full story</span><span>📤 Share</span></div>
+    <div class="meta">${esc(p.time)}</div>
+  </div>`).join('');
+
+const strip = document.getElementById('strip');
+const evSlots = {28:'7:00 AM Morning Briefing', 52:'1:00 PM Reader poll', 80:'8:00 PM Today in America'};
+const now = new Date();
+let nowSlot = -1;
+try {
+  const et = new Date(now.toLocaleString('en-US', {timeZone:'America/New_York'}));
+  nowSlot = et.getHours() * 4 + Math.floor(et.getMinutes() / 15);
+} catch (e) {}
+const label = i => { const h = Math.floor(i / 4), m = (i % 4) * 15; return `${(h % 12) || 12}:${String(m).padStart(2,'0')} ${h < 12 ? 'AM' : 'PM'}`; };
+strip.innerHTML = Array.from({length:96}, (_, i) => {
+  const cls = [i % 4 === 0 ? 'h' : '', evSlots[i] ? 'ev' : '', i === nowSlot ? 'now' : ''].join(' ').trim();
+  return `<i class="${cls}" title="${esc(evSlots[i] || label(i) + ' story')}"></i>`;
+}).join('');
+
+const ranked = [
+  {t:"Read Nvidia CEO Jensen Huang's opening statement to the Senate", n:4, who:'CBS News, Fox News, NBC News, NPR · posted', score:15.4},
+  {t:'Fort Hood shooter to be executed Saturday, Army says', n:3, who:'NYT, CBS News, ABC News · posted', score:11.3},
+  {t:'California wildlife crossing, considered the largest in the world, officially opens', n:2, who:'next in line', score:8.9},
+  {t:"Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves", n:1, who:'held back: Nvidia was covered in the last two hours', score:6.4},
+  {t:'In AR-15 case, Justice Amy Coney Barrett emerges as pivotal figure', n:1, who:'waiting for its slot', score:6.4}
+];
+const max = Math.max(...ranked.map(r => r.score));
+document.getElementById('rank').innerHTML = ranked.map((r, i) => `
+  <div class="row${i < 2 ? ' top3' : ''}">
+    <h3>${esc(r.t)}</h3>
+    <span class="n">${r.n} ${r.n === 1 ? 'outlet' : 'outlets'}</span>
+    <div class="meter" aria-hidden="true"><b style="width:${(r.score / max * 100).toFixed(1)}%"></b></div>
+    <div class="who">Score ${r.score.toFixed(1)} · ${esc(r.who)}</div>
+  </div>`).join('');
+
+try {
+  document.getElementById('today').textContent = now.toLocaleDateString('en-US', {weekday:'long', month:'long', day:'numeric', year:'numeric', timeZone:'America/New_York'});
+} catch (e) {}
+
+const link = 'https://t.me/usnewsnow15';
+const copyBtn = document.getElementById('copy');
+copyBtn.addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText(link); copyBtn.textContent = 'Copied'; }
+  catch (e) { copyBtn.textContent = 't.me/usnewsnow15'; }
+  setTimeout(() => { copyBtn.textContent = 'Copy link'; }, 2000);
+});
+
+const qrEl = document.getElementById('qr');
+if (window.QRCode) {
+  new QRCode(qrEl, {text:link, width:148, height:148, colorDark:'#0b2a63', colorLight:'#ffffff', correctLevel:QRCode.CorrectLevel.M});
+} else {
+  qrEl.textContent = 't.me/usnewsnow15';
+}
+}
+</script>
+</body>
+</html>

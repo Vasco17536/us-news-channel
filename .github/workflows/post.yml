@@ -1,0 +1,52 @@
+name: Post US news
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"   # GitHub fires late or skips runs; the bot keeps ~15 min between stories itself
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: usnews-post
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+
+      - name: Restore posting history
+        run: |
+          if git fetch --depth=1 origin state 2>/dev/null; then
+            git show FETCH_HEAD:state.json > state.json
+            echo "restored $(wc -c < state.json) bytes"
+          else
+            echo "no history yet, starting fresh"
+          fi
+
+      - name: Post
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: ruby usnews.rb tick
+
+      - name: Save posting history
+        if: always()
+        run: |
+          [ -f state.json ] || exit 0
+          cp state.json "$RUNNER_TEMP/state.json"
+          git config user.name "usnews-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan state-tmp
+          git rm -rfq --cached .
+          cp "$RUNNER_TEMP/state.json" state.json
+          git add state.json
+          git commit -qm "posting history"
+          git push -qf origin HEAD:state

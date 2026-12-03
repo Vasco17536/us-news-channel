@@ -1,0 +1,60 @@
+{
+  "bot_token": "",
+  "channel": "@usnewsnow15",
+  "channel_title": "US News Now 🇺🇸 Breaking America",
+  "channel_description": "🇺🇸 Key US news every 15 minutes: politics, economy, crime, weather, tech. Breaking alerts, 7AM briefing & 8PM digest (ET). Headlines + sources, zero spam.",
+  "timezone": "America/New_York",
+  "max_age_hours": 8,
+  "morning_brief_hour": 7,
+  "evening_digest_hour": 20,
+  "poll_hour": 13,
+  "quiet_hours": [
+
+  ],
+  "feeds": [
+    {
+      "name": "NPR",
+      "url": "https://feeds.npr.org/1003/rss.xml"
+    },
+    {
+      "name": "NPR",
+      "url": "https://feeds.npr.org/1001/rss.xml"
+    },
+    {
+      "name": "ABC News",
+      "url": "https://abcnews.go.com/abcnews/usheadlines"
+    },
+    {
+      "name": "CBS News",
+      "url": "https://www.cbsnews.com/latest/rss/us"
+    },
+    {
+      "name": "CBS News",
+      "url": "https://www.cbsnews.com/latest/rss/main"
+    },
+    {
+      "name": "NBC News",
+      "url": "https://feeds.nbcnews.com/nbcnews/public/news"
+    },
+    {
+      "name": "Fox News",
+      "url": "https://moxie.foxnews.com/google-publisher/us.xml"
+    },
+    {
+      "name": "PBS",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines"
+    },
+    {
+      "name": "NYT",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml"
+    },
+    {
+      "name": "The Hill",
+      "url": "https://thehill.com/news/feed/"
+    },
+    {
+      "name": "Politico",
+      "url": "https://rss.politico.com/politics-news.xml"
+    }
+  ]
+}
