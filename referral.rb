@@ -23,7 +23,9 @@ ANNOUNCED_FILE = File.join(DIR, 'referrals.announced')
 CHANNELS = [
   { 'id' => '@usnewsnow15', 'title' => 'US News Now', 'emoji' => '🇺🇸', 'pitch' => 'top US news every 5 minutes' },
   { 'id' => '@gamingnewsfeed', 'title' => 'Gaming News Now', 'emoji' => '🎮', 'pitch' => 'the biggest gaming news every 30 minutes' },
-  { 'id' => '@funnyvideoshourly', 'title' => 'Funny Videos Daily', 'emoji' => '😂', 'pitch' => 'a funny video every hour' }
+  { 'id' => '@funnyvideoshourly', 'title' => 'Funny Videos Daily', 'emoji' => '😂', 'pitch' => 'a funny video every hour' },
+  { 'id' => '@defensetechwire', 'title' => 'Defense Tech Wire', 'emoji' => '🛡', 'pitch' => 'global defense tech & strategy every 30 minutes' },
+  { 'id' => '@voentech_news', 'title' => 'Военные технологии', 'emoji' => '🇷🇺', 'pitch' => 'мировая оборонка на русском каждые 30 минут' }
 ].freeze
 LEADERBOARD_WDAY = 0  # Sunday
 LEADERBOARD_HOUR = 12 # noon ET
@@ -103,7 +105,7 @@ def send_welcome(s, chat)
   text = "🎁 <b>Invite friends, climb the leaderboard</b>\n\n" \
          "Pick a channel and get your <b>personal invite link</b>. Every friend who joins through it counts for you.\n\n" \
          + CHANNELS.map { |c| "#{c['emoji']} <b>#{esc(c['title'])}</b> — #{esc(c['pitch'])}" }.join("\n") +
-         "\n\n🏆 Every Sunday the top inviters of the week get a shout-out in all three channels.\n" \
+         "\n\n🏆 Every Sunday the top inviters of the week get a shout-out in all our channels.\n" \
          'Only real joins count: if someone leaves, they come off your score.'
   tg('sendMessage', chat_id: chat, text: text, parse_mode: 'HTML', reply_markup: channel_picker)
 end
@@ -249,7 +251,7 @@ end
 def setup
   tg('setMyName', name: 'Invite & Win 🎁') rescue log("name: #{$!.message}")
   tg('setMyShortDescription', short_description: 'Get your personal invite link to US News Now, Gaming News Now and Funny Videos Daily.') rescue log("short: #{$!.message}")
-  tg('setMyDescription', description: "🎁 Invite friends to our channels and climb the weekly leaderboard.\n\n🇺🇸 US News Now\n🎮 Gaming News Now\n😂 Funny Videos Daily\n\nTap Start to get your personal link.") rescue log("desc: #{$!.message}")
+  tg('setMyDescription', description: "🎁 Invite friends to our channels and climb the weekly leaderboard.\n\n🇺🇸 US News Now\n🎮 Gaming News Now\n😂 Funny Videos Daily\n🛡 Defense Tech Wire\n🇷🇺 Военные технологии\n\nTap Start to get your personal link.") rescue log("desc: #{$!.message}")
   tg('setMyCommands', commands: [{ command: 'start', description: 'Get my invite links' }, { command: 'stats', description: 'My invites' }, { command: 'top', description: 'Top inviters' }])
   log "setup done for @#{bot_username}"
 end

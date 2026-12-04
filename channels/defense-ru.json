@@ -1,0 +1,358 @@
+{
+  "channel": "@voentech_news",
+  "channel_title": "Военные технологии 🛡",
+  "channel_description": "🛡 Мировая оборонка каждые 30 минут: новое оружие, технологии, стратегии, контракты и выставки. Источники: Defense News, Breaking Defense, The War Zone, Naval News и ещё 17. Итоги дня в 20:00 МСК.",
+  "timezone": "Europe/Moscow",
+  "us_filter": false,
+  "bluesky": false,
+  "max_age_hours": 24,
+  "min_gap_minutes": 28,
+  "morning_brief_hour": null,
+  "evening_digest_hour": 20,
+  "poll_hour": 15,
+  "quiet_hours": [],
+  "tagline": "оборонка каждые 30 минут",
+  "base_tag": "#ВоенныеТехнологии",
+  "share_prefix": "🛡",
+  "channel_share_text": "Мировые военные технологии и оборонка каждые 30 минут 🛡",
+  "digest_title": "🛡 <b>ОБОРОНКА ЗА ДЕНЬ</b> — главное",
+  "digest_share_text": "Главные новости оборонки за день в одном посте 🛡",
+  "default_category": [
+    "🛡",
+    "Оборона"
+  ],
+  "breaking_regex": "\\b(unveil\\w*|first flight|maiden flight|test[- ]fire\\w*|successful(ly)? test\\w*|shot down|intercept\\w*|crash\\w*|awarded|billion|declassified|revealed)\\b",
+  "soft_patterns": [
+    "podcast",
+    "webinar",
+    "sponsored",
+    "quiz",
+    "photos of the week",
+    "black friday",
+    "cyber monday",
+    "gift guide",
+    "\\bdeals?\\b on",
+    "job(s)? (fair|opening)",
+    "obituary"
+  ],
+  "common_entities": [
+    "Defense",
+    "Defence",
+    "Army",
+    "Navy",
+    "Air",
+    "Force",
+    "Forces",
+    "Military",
+    "Ministry",
+    "Pentagon",
+    "Department",
+    "Program",
+    "Contract",
+    "System",
+    "Systems",
+    "Missile",
+    "Aircraft"
+  ],
+  "categories": [
+    [
+      "🎪",
+      "Выставки",
+      "\\b(idex|navdex|dsei|eurosatory|ausa|sea-air-space|sof week|paris air show|le bourget|farnborough|aero india|avalon|laad|idef|mspo|adex|dubai airshow|world defense show|trade show|defen[cs]e (show|expo|exhibition)|airshow)\\b"
+    ],
+    [
+      "🛸",
+      "Дроны",
+      "\\b(drones?|uavs?|uas|unmanned|uncrewed|loitering munitions?|counter-drone|c-uas|ccas?|collaborative combat aircraft|loyal wingman|usvs?|uuvs?)\\b"
+    ],
+    [
+      "🚀",
+      "Ракеты и ПВО",
+      "\\b(missiles?|hypersonic|air defen[cs]e|patriot|thaad|iron dome|sm-[36]|icbm|ballistic|cruise missile|interceptors?|golden dome|himars|atacms|prsm|rockets?)\\b"
+    ],
+    [
+      "🛰",
+      "Космос",
+      "\\b(space force|satellites?|orbit\\w*|launch vehicle|space command|spacecom|starshield|anti-satellite)\\b"
+    ],
+    [
+      "📡",
+      "Кибер и РЭБ",
+      "\\b(cyber\\w*|electronic warfare|jamming|jammers?|ew|signals intelligence|sigint|hack\\w*|ai|artificial intelligence|autonomy|autonomous)\\b"
+    ],
+    [
+      "⚓",
+      "Флот",
+      "\\b(navy|naval|warships?|frigates?|destroyers?|submarines?|carriers?|corvettes?|shipbuild\\w*|maritime|fleet)\\b"
+    ],
+    [
+      "✈️",
+      "Авиация",
+      "\\b(air force|fighters?|f-35|f-47|f-16|f-15|b-21|bombers?|aircraft|jets?|helicopters?|tankers?|raf|luftwaffe|sixth-generation|gcap|fcas)\\b"
+    ],
+    [
+      "🪖",
+      "Сухопутные войска",
+      "\\b(army|tanks?|artillery|howitzers?|armou?red|infantry|ifv|apc|abrams|leopard|marines?|ammunition|155mm|soldiers?)\\b"
+    ],
+    [
+      "💼",
+      "Индустрия и контракты",
+      "\\b(contracts?|awarded|awards|deal|orders?|procure\\w*|acquisition|budget|spending|export|sales?|earnings|merger|acquires|production|factory)\\b"
+    ],
+    [
+      "♟",
+      "Стратегия",
+      "\\b(strategy|strategic|doctrine|deterrence|nato|alliance|posture|lessons|analysis|war game|wargam\\w*)\\b"
+    ]
+  ],
+  "tag_rules": {
+    "\\bdrones?|uav|unmanned\\b": "#Дроны",
+    "\\bhypersonic\\b": "#Гиперзвук",
+    "\\bnato\\b": "#НАТО",
+    "\\bf-35\\b": "#F35",
+    "\\bukrain\\w*": "#Украина",
+    "\\bchina|pla\\b": "#Китай",
+    "\\bnavy|naval\\b": "#ВМС",
+    "\\bspace\\b": "#Космос"
+  },
+  "poll": {
+    "ask": "Насколько это важно?",
+    "options": [
+      "🔥 Меняет правила игры",
+      "👀 Важно, но не прорыв",
+      "🤷 Не впечатляет",
+      "🆕 Впервые слышу"
+    ],
+    "fallback_question": "Какое направление оборонки вам интереснее всего?",
+    "fallback_options": [
+      "🛸 Дроны",
+      "🚀 Ракеты и ПВО",
+      "⚓ Флот",
+      "✈️ Авиация"
+    ]
+  },
+  "welcome": [
+    "🛡 <b>Добро пожаловать в «Военные технологии»</b>",
+    "",
+    "Главное из мировой оборонной индустрии каждые 30 минут:",
+    "",
+    "🚀 Новое вооружение и испытания",
+    "🛸 Дроны, ИИ, РЭБ и космос",
+    "♟ Стратегии и доктрины",
+    "💼 Контракты и оборонная промышленность",
+    "🎪 Выставки: по средам — календарь ближайших шоу и кто там будет",
+    "🌆 <b>20:00 МСК</b> — главное за день",
+    "📊 Ежедневный опрос",
+    "",
+    "Каждый пост — перевод с ссылкой на оригинал: Defense News, Breaking Defense, The War Zone, Naval News, War on the Rocks и ещё 16 источников из США, Европы и Азии.",
+    "",
+    "💬 Комментарии открыты.",
+    "📤 Поделиться: https://t.me/{handle}"
+  ],
+  "events": {
+    "weekday": 3,
+    "hour": 12,
+    "days_ahead": 75,
+    "title": "🎪 <b>КАЛЕНДАРЬ ОБОРОННЫХ ВЫСТАВОК</b> — ближайшие шоу",
+    "footer": "Новинки с выставок публикуем здесь в реальном времени.",
+    "share_text": "Календарь мировых оборонных выставок 🎪",
+    "list": [
+      {
+        "name": "IDEX & NAVDEX 2027",
+        "start": "2027-01-25",
+        "end": "2027-01-29",
+        "place": "Абу-Даби, ОАЭ",
+        "note": "Главная оборонная выставка Ближнего Востока: суша, море и воздух, плюс морская NAVDEX."
+      },
+      {
+        "name": "Aero India 2027",
+        "start": "2027-02-08",
+        "end": "2027-02-12",
+        "place": "Бангалор, Индия",
+        "note": "Крупнейший авиасалон Азии: индийские истребители, вертолёты, дроны и мировые авиагиганты."
+      },
+      {
+        "name": "WEST 2027",
+        "start": "2027-02-16",
+        "end": "2027-02-18",
+        "place": "Сан-Диего, США",
+        "note": "Крупная конференция ВМС США: планы флота, кораблестроение, морские технологии."
+      },
+      {
+        "name": "Avalon Airshow 2027",
+        "start": "2027-02-23",
+        "end": "2027-02-28",
+        "place": "Джилонг, Австралия",
+        "note": "Международный авиасалон Австралии: военная авиация, космос, технологии AUKUS."
+      },
+      {
+        "name": "Sea-Air-Space 2027",
+        "start": "2027-04-04",
+        "end": "2027-04-07",
+        "place": "Нэшнл-Харбор, США",
+        "note": "Крупнейшая морская выставка США: руководство ВМС, морской пехоты, береговой охраны и промышленность."
+      },
+      {
+        "name": "LAAD Defence & Security 2027",
+        "start": "2027-04-13",
+        "end": "2027-04-16",
+        "place": "Рио-де-Жанейро, Бразилия",
+        "note": "Главная оборонная выставка Латинской Америки."
+      },
+      {
+        "name": "SOF Week 2027",
+        "start": "2027-05-03",
+        "end": "2027-05-06",
+        "place": "Тампа, США",
+        "note": "Снаряжение, технологии и тактика сил специальных операций, совместно с SOCOM США."
+      },
+      {
+        "name": "IDEF 2027",
+        "start": "2027-05-03",
+        "end": "2027-05-09",
+        "place": "Стамбул, Турция",
+        "note": "Витрина оборонной промышленности Турции: дроны, бронетехника, ракеты, корабли."
+      },
+      {
+        "name": "Paris Air Show 2027",
+        "start": "2027-06-14",
+        "end": "2027-06-20",
+        "place": "Ле-Бурже, Франция",
+        "note": "Старейший и крупнейший авиасалон мира: истребители, дроны, космос и крупные контракты."
+      },
+      {
+        "name": "MSPO 2027",
+        "start": "2027-08-31",
+        "end": "2027-09-03",
+        "place": "Кельце, Польша",
+        "note": "Ведущая оборонная выставка Центральной Европы, фокус на восточном фланге НАТО."
+      },
+      {
+        "name": "DSEI 2027",
+        "start": "2027-09-07",
+        "end": "2027-09-10",
+        "place": "Лондон, Великобритания",
+        "note": "Одна из крупнейших оружейных выставок мира: суша, море, воздух, космос и кибер."
+      },
+      {
+        "name": "AUSA Annual Meeting 2027",
+        "start": "2027-10-11",
+        "end": "2027-10-13",
+        "place": "Вашингтон, США",
+        "note": "Главное событие армии США: новая техника, оружие и планы модернизации."
+      },
+      {
+        "name": "Seoul ADEX 2027",
+        "start": "2027-10-19",
+        "end": "2027-10-24",
+        "place": "Сеул, Южная Корея",
+        "note": "Аэрокосмическая и оборонная выставка Кореи: KF-21, танки K2, гаубицы K9 и другое."
+      },
+      {
+        "name": "Dubai Airshow 2027",
+        "start": "2027-11-15",
+        "end": "2027-11-19",
+        "place": "Дубай, ОАЭ",
+        "note": "Главный авиасалон Персидского залива: военная авиация, дроны и крупные сделки."
+      }
+    ]
+  },
+  "feeds": [
+    {
+      "name": "Defense News",
+      "url": "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml"
+    },
+    {
+      "name": "Breaking Defense",
+      "url": "https://breakingdefense.com/feed/"
+    },
+    {
+      "name": "The War Zone",
+      "url": "https://www.twz.com/feed"
+    },
+    {
+      "name": "Defense One",
+      "url": "https://www.defenseone.com/rss/all/"
+    },
+    {
+      "name": "C4ISRNET",
+      "url": "https://www.c4isrnet.com/arc/outboundfeeds/rss/?outputType=xml"
+    },
+    {
+      "name": "DefenseScoop",
+      "url": "https://defensescoop.com/feed/"
+    },
+    {
+      "name": "Army Technology",
+      "url": "https://www.army-technology.com/feed/"
+    },
+    {
+      "name": "Naval Technology",
+      "url": "https://www.naval-technology.com/feed/"
+    },
+    {
+      "name": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/feed/"
+    },
+    {
+      "name": "Naval News",
+      "url": "https://www.navalnews.com/feed/"
+    },
+    {
+      "name": "UK Defence Journal",
+      "url": "https://ukdefencejournal.org.uk/feed/"
+    },
+    {
+      "name": "Defence Blog",
+      "url": "https://defence-blog.com/feed/"
+    },
+    {
+      "name": "European Security & Defence",
+      "url": "https://euro-sd.com/feed/"
+    },
+    {
+      "name": "EDR Magazine",
+      "url": "https://www.edrmagazine.eu/feed"
+    },
+    {
+      "name": "Air & Space Forces",
+      "url": "https://www.airandspaceforces.com/feed/"
+    },
+    {
+      "name": "The Aviationist",
+      "url": "https://theaviationist.com/feed/"
+    },
+    {
+      "name": "Asian Military Review",
+      "url": "https://asianmilitaryreview.com/feed/"
+    },
+    {
+      "name": "Defence Security Asia",
+      "url": "https://defencesecurityasia.com/en/feed/"
+    },
+    {
+      "name": "Armada International",
+      "url": "https://www.armadainternational.com/feed/"
+    },
+    {
+      "name": "War on the Rocks",
+      "url": "https://warontherocks.com/feed/"
+    },
+    {
+      "name": "US DoD",
+      "url": "https://www.defense.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=945&max=10"
+    }
+  ],
+  "translate_to": "ru",
+  "labels": {
+    "breaking": "🚨 <b>СРОЧНО</b>",
+    "full_story": "📖 Оригинал",
+    "share": "📤 Поделиться",
+    "forward": "📤 Перешлите тому, кому это интересно.",
+    "share_digest": "📤 Поделиться подборкой",
+    "happening_now": "идёт сейчас",
+    "in_days": "через %d дн.",
+    "tomorrow": "завтра"
+  }
+}

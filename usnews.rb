@@ -8,6 +8,9 @@
 #   ruby usnews.rb brief|digest|poll [--dry-run]
 #   ruby usnews.rb setup [--dry-run]  # set channel title/description, post + pin welcome message
 #   ruby usnews.rb check              # verify token and admin rights in the channel
+#   ruby usnews.rb social [--dry-run] # X + Instagram mirrors only (also part of tick), see social.rb
+#   ruby usnews.rb x-check | ig-check # verify X / Instagram keys
+#   ruby usnews.rb card               # render a sample Instagram card into out/
 
 Encoding.default_external = Encoding::UTF_8
 require 'net/http'
@@ -38,6 +41,8 @@ def log(msg)
   puts "[#{Time.now.strftime('%Y-%m-%d %H:%M:%S %Z')}] #{msg}"
   $stdout.flush
 end
+
+require_relative 'social' # X and Instagram mirrors, switched on per channel in the config
 
 # ---------------------------------------------------------------- state
 def load_state
@@ -158,6 +163,31 @@ DEFAULT_CATEGORY = CONFIG['default_category'] || ['🇺🇸', 'USA']
 BREAKING = CONFIG['breaking_regex'] ? Regexp.new(CONFIG['breaking_regex'], Regexp::IGNORECASE) :
            /\b(breaking|dead|killed|shooting|explosion|crash|evacuat\w*|emergency|indicted|resigns?|dies|wins|verdict)\b/i
 TAGLINE = CONFIG['tagline'] || 'key US news every 5 min'
+# translated channels (e.g. a Russian twin of an English one): same feeds, posts machine-translated
+LANG = CONFIG['translate_to']
+LABELS = { 'breaking' => '🚨 <b>BREAKING</b>', 'full_story' => '📖 Full story', 'share' => '📤 Share',
+           'forward' => '📤 Know someone who needs this? Forward this post.', 'share_digest' => '📤 Share this digest',
+           'happening_now' => 'happening now', 'in_days' => 'in %d days', 'tomorrow' => 'tomorrow' }.merge(CONFIG['labels'] || {})
+RU_DAYS = %w[воскресенье понедельник вторник среда четверг пятница суббота].freeze
+RU_MONTHS = %w[января февраля марта апреля мая июня июля августа сентября октября ноября декабря].freeze
+
+def tr(text)
+  return text if LANG.nil? || text.to_s.strip.empty?
+  @tr_cache ||= {}
+  @tr_cache[text] ||= begin
+    uri = URI("https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=#{LANG}&dt=t")
+    res = Net::HTTP.post_form(uri, 'q' => text)
+    raise "translate HTTP #{res.code}" unless res.is_a?(Net::HTTPSuccess)
+    out = JSON.parse(res.body)[0].map { |seg| seg[0] }.join.strip
+    raise 'translate returned nothing' if out.empty?
+    out
+  end
+end
+
+def long_date(t = Time.now)
+  return "#{RU_DAYS[t.wday].capitalize}, #{t.day} #{RU_MONTHS[t.month - 1]}" if LANG == 'ru'
+  t.strftime('%A, %B %-d')
+end
 
 def tokens(title)
   title.downcase.gsub(/[’']s\b/, '').scan(/[a-z0-9]+/).reject { |w| w.size < 3 || STOP.include?(w) }.to_set
@@ -248,7 +278,7 @@ def summary(lead)
 end
 
 def hashtags(text, cat)
-  tags = ["##{cat.gsub(/\W/, '')}", CONFIG['base_tag'] || '#USNews']
+  tags = ["##{cat.gsub(/[^[:alnum:]]/, '')}", CONFIG['base_tag'] || '#USNews']
   if (rules = CONFIG['tag_rules'])
     rules.each { |re, t| tags << t if text =~ Regexp.new(re, Regexp::IGNORECASE) }
     return tags.uniq.first(4).join(' ')
@@ -268,18 +298,19 @@ end
 def story_message(g)
   lead = g[:lead]
   emoji, cat = category("#{lead[:title]} #{lead[:desc]}")
-  head = g[:breaking] ? '🚨 <b>BREAKING</b>' : "#{emoji} <b>#{cat.upcase}</b>"
+  head = g[:breaking] ? LABELS['breaking'] : "#{emoji} <b>#{cat.upcase}</b>"
   links = g[:items].uniq { |i| i[:source] }.first(4).map { |i| %(<a href="#{esc(i[:link])}">#{esc(i[:source])}</a>) }.join(' · ')
-  sum = summary(lead)
-  text = "#{head}\n\n<b>#{esc(lead[:title])}</b>\n"
+  sum = tr(summary(lead))
+  title = tr(lead[:title])
+  text = "#{head}\n\n<b>#{esc(title)}</b>\n"
   text += "\n#{esc(sum)}\n" unless sum.empty?
   text += "\n📰 #{links}\n#{hashtags("#{lead[:title]} #{lead[:desc]}", cat)}\n\n" \
           "👉 <a href=\"https://t.me/#{HANDLE}\">@#{esc(HANDLE)}</a> — #{esc(TAGLINE)}"
   markup = { inline_keyboard: [[
-    { text: '📖 Full story', url: lead[:link] },
-    { text: '📤 Share', url: share_url("#{CONFIG['share_prefix'] || '🇺🇸'} #{lead[:title]}") }
+    { text: LABELS['full_story'], url: lead[:link] },
+    { text: LABELS['share'], url: share_url("#{CONFIG['share_prefix'] || '🇺🇸'} #{title}") }
   ]] }
-  [text, markup, cat]
+  [text, markup, cat, title, sum]
 end
 
 # ---------------------------------------------------------------- telegram
@@ -362,12 +393,15 @@ def post_top(state, groups = nil)
   groups ||= clusters(fetch_all)
   g = groups.find { |c| !already_posted?(state, c) }
   return log('nothing new to post') unless g
-  text, markup, cat = story_message(g)
+  text, markup, cat, title, sum = story_message(g)
   # only BREAKING buzzes phones; 96 loud posts/day is the #1 reason people leave news channels
   msg = send_html(text, markup: markup, preview_url: g[:lead][:link], silent: !g[:breaking])
   state['posted'] << { 't' => Time.now.to_i, 'tokens' => g[:tokens].to_a, 'ents' => g[:ents].to_a,
-                       'title' => g[:lead][:title], 'link' => g[:lead][:link], 'msg_id' => msg['message_id'],
-                       'score' => g[:score].round(2), 'cat' => cat, 'sources' => g[:sources].size }
+                       'title' => title, 'link' => g[:lead][:link], 'msg_id' => msg['message_id'],
+                       'score' => g[:score].round(2), 'cat' => cat, 'sources' => g[:sources].size,
+                       # what the X / Instagram mirrors need to write their own posts later
+                       'breaking' => !!g[:breaking], 'srcs' => g[:sources].first(4), 'sum' => sum,
+                       'tags' => hashtags("#{g[:lead][:title]} #{g[:lead][:desc]}", cat) }
   state['seen_links'].concat(g[:items].map { |i| i[:link] })
   log "posted (#{g[:sources].size} sources, score #{g[:score].round(1)}): #{g[:lead][:title]}"
   big = g[:breaking] || g[:sources].size >= 3
@@ -387,9 +421,9 @@ def roundup(state, title, since_h, n, mirror: false)
     link = p['msg_id'].to_i > 0 ? "https://t.me/#{HANDLE}/#{p['msg_id']}" : p['link']
     %(#{i + 1}. <a href="#{esc(link)}">#{esc(p['title'])}</a>)
   end
-  text = "#{title}\n<i>#{Time.now.strftime('%A, %B %-d')}</i>\n\n#{lines.join("\n\n")}\n\n" \
-         "📤 Know someone who needs this? Forward this post.\n👉 @#{esc(HANDLE)}"
-  msg = send_html(text, markup: { inline_keyboard: [[{ text: '📤 Share this digest', url: share_url(CONFIG['digest_share_text'] || "Today's top US stories in one post 🇺🇸") }]] })
+  text = "#{title}\n<i>#{long_date}</i>\n\n#{lines.join("\n\n")}\n\n" \
+         "#{LABELS['forward']}\n👉 @#{esc(HANDLE)}"
+  msg = send_html(text, markup: { inline_keyboard: [[{ text: LABELS['share_digest'], url: share_url(CONFIG['digest_share_text'] || "Today's top US stories in one post 🇺🇸") }]] })
   log 'sent roundup'
   return unless mirror
   url = "https://t.me/#{HANDLE}/#{msg['message_id']}"
@@ -400,6 +434,7 @@ def roundup(state, title, since_h, n, mirror: false)
   items.pop while items.size > 1 && (intro + items.join("\n") + outro).size > 300
   bsky_post(state, intro + items.join("\n") + outro, url, "Today in America — #{Time.now.strftime('%B %-d')}",
             'The top US stories of the day in one post. US News Now on Telegram.')
+  x_digest(top, url, (CONFIG['x'] || {})['digest_intro'] || intro)
 end
 
 def poll(state)
@@ -411,6 +446,36 @@ def poll(state)
                     (pc['fallback_options'] || ['🏛 Politics', '💵 Economy', '🛂 Immigration', '🌪 Weather & disasters'])
   tg('sendPoll', chat_id: CHANNEL, question: question, options: options.map { |o| { text: o } }, is_anonymous: true)
   log 'sent poll'
+end
+
+# weekly calendar of upcoming shows from config 'events': {weekday, hour, title, footer, days_ahead, list: [{name, start, end, place, note}]}
+def events_post(state = nil)
+  ev = CONFIG['events'] or return
+  today = Date.today
+  ahead = today + (ev['days_ahead'] || 75)
+  rows = ev['list'].map { |e| e.merge('s' => Date.parse(e['start']), 'e' => Date.parse(e['end'])) }
+                   .select { |e| e['e'] >= today && e['s'] <= ahead }.sort_by { |e| e['s'] }
+  rows = ev['list'].map { |e| e.merge('s' => Date.parse(e['start']), 'e' => Date.parse(e['end'])) }
+                   .select { |e| e['e'] >= today }.sort_by { |e| e['s'] }.first(3) if rows.empty?
+  return log('events: nothing upcoming') if rows.empty?
+  fmt = lambda do |d|
+    LANG == 'ru' ? "#{d.day} #{RU_MONTHS[d.month - 1]}" : d.strftime('%b %-d')
+  end
+  lines = rows.map do |e|
+    days = (e['s'] - today).to_i
+    when_txt = if days <= 0 then "🟢 #{LABELS['happening_now']}"
+               elsif days == 1 then "⏳ #{LABELS['tomorrow']}"
+               else "⏳ #{format(LABELS['in_days'], days)}"
+               end
+    span = if e['s'].month != e['e'].month then "#{fmt.(e['s'])} – #{fmt.(e['e'])}"
+           elsif LANG == 'ru' then "#{e['s'].day}–#{fmt.(e['e'])}"
+           else "#{fmt.(e['s'])}–#{e['e'].day}"
+           end
+    "📍 <b>#{esc(e['name'])}</b>\n🗓 #{span} · #{esc(e['place'])} · #{when_txt}\n#{esc(e['note'])}"
+  end
+  text = "#{ev['title']}\n\n#{lines.join("\n\n")}\n\n#{ev['footer']}\n👉 @#{esc(HANDLE)}"
+  send_html(text, markup: { inline_keyboard: [[{ text: LABELS['share'], url: share_url(ev['share_text'] || 'Upcoming defense shows') }]] })
+  log "sent events calendar (#{rows.size} shows)"
 end
 
 def due?(state, key, hour)
@@ -488,10 +553,17 @@ begin
     roundup(state, BRIEF_TITLE, 12, 6) if due?(state, 'brief', CONFIG['morning_brief_hour'])
     roundup(state, DIGEST_TITLE, 15, 7, mirror: true) if due?(state, 'digest', CONFIG['evening_digest_hour'])
     poll(state) if due?(state, 'poll', CONFIG['poll_hour'])
+    events_post(state) if CONFIG['events'] && Time.now.wday == CONFIG['events']['weekday'] && due?(state, 'events', CONFIG['events']['hour'])
+    social_tick(state)
+  when 'social' then social_tick(state) # X + Instagram only
+  when 'x-check' then x_check
+  when 'ig-check' then ig_check
+  when 'card' then card_preview(state)
   when 'post'   then post_top(state)
   when 'brief'  then roundup(state, BRIEF_TITLE, 12, 6)
   when 'digest' then roundup(state, DIGEST_TITLE, 15, 7, mirror: true)
   when 'poll'   then poll(state)
+  when 'events' then events_post(state)
   when 'setup'  then setup
   when 'check'  then check
   when 'bsky-intro'
@@ -509,7 +581,7 @@ begin
       puts format('%s %5.1f  %d src  %4.1fh  %s', mark, g[:score], g[:sources].size, g[:age_h], g[:lead][:title])
     end
   else
-    abort 'usage: ruby usnews.rb tick|post|top|brief|digest|poll|setup|check [--dry-run]'
+    abort 'usage: ruby usnews.rb tick|post|top|brief|digest|poll|setup|check|social|x-check|ig-check|card [--dry-run]'
   end
 rescue StandardError => e
   log "ERROR #{e.class}: #{e.message}"

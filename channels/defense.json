@@ -1,0 +1,347 @@
+{
+  "channel": "@defensetechwire",
+  "channel_title": "Defense Tech Wire 🛡",
+  "channel_description": "🛡 Global defense news every 30 min: new weapons, tech, strategy, contracts and defense shows. Sources: Defense News, Breaking Defense, The War Zone, Naval News & 17 more. Daily top-7 at 8PM ET.",
+  "timezone": "America/New_York",
+  "us_filter": false,
+  "bluesky": false,
+  "max_age_hours": 24,
+  "min_gap_minutes": 28,
+  "morning_brief_hour": null,
+  "evening_digest_hour": 20,
+  "poll_hour": 15,
+  "quiet_hours": [],
+  "tagline": "defense news every 30 min",
+  "base_tag": "#DefenseNews",
+  "share_prefix": "🛡",
+  "channel_share_text": "Global defense tech & strategy news every 30 minutes 🛡",
+  "digest_title": "🛡 <b>TODAY IN DEFENSE</b> — the stories that mattered",
+  "digest_share_text": "Today's top defense stories in one post 🛡",
+  "default_category": [
+    "🛡",
+    "Defense"
+  ],
+  "breaking_regex": "\\b(unveil\\w*|first flight|maiden flight|test[- ]fire\\w*|successful(ly)? test\\w*|shot down|intercept\\w*|crash\\w*|awarded|billion|declassified|revealed)\\b",
+  "soft_patterns": [
+    "podcast",
+    "webinar",
+    "sponsored",
+    "quiz",
+    "photos of the week",
+    "black friday",
+    "cyber monday",
+    "gift guide",
+    "\\bdeals?\\b on",
+    "job(s)? (fair|opening)",
+    "obituary"
+  ],
+  "common_entities": [
+    "Defense",
+    "Defence",
+    "Army",
+    "Navy",
+    "Air",
+    "Force",
+    "Forces",
+    "Military",
+    "Ministry",
+    "Pentagon",
+    "Department",
+    "Program",
+    "Contract",
+    "System",
+    "Systems",
+    "Missile",
+    "Aircraft"
+  ],
+  "categories": [
+    [
+      "🎪",
+      "Expos",
+      "\\b(idex|navdex|dsei|eurosatory|ausa|sea-air-space|sof week|paris air show|le bourget|farnborough|aero india|avalon|laad|idef|mspo|adex|dubai airshow|world defense show|trade show|defen[cs]e (show|expo|exhibition)|airshow)\\b"
+    ],
+    [
+      "🛸",
+      "Drones",
+      "\\b(drones?|uavs?|uas|unmanned|uncrewed|loitering munitions?|counter-drone|c-uas|ccas?|collaborative combat aircraft|loyal wingman|usvs?|uuvs?)\\b"
+    ],
+    [
+      "🚀",
+      "Missiles & Air Defense",
+      "\\b(missiles?|hypersonic|air defen[cs]e|patriot|thaad|iron dome|sm-[36]|icbm|ballistic|cruise missile|interceptors?|golden dome|himars|atacms|prsm|rockets?)\\b"
+    ],
+    [
+      "🛰",
+      "Space",
+      "\\b(space force|satellites?|orbit\\w*|launch vehicle|space command|spacecom|starshield|anti-satellite)\\b"
+    ],
+    [
+      "📡",
+      "Cyber & EW",
+      "\\b(cyber\\w*|electronic warfare|jamming|jammers?|ew|signals intelligence|sigint|hack\\w*|ai|artificial intelligence|autonomy|autonomous)\\b"
+    ],
+    [
+      "⚓",
+      "Naval",
+      "\\b(navy|naval|warships?|frigates?|destroyers?|submarines?|carriers?|corvettes?|shipbuild\\w*|maritime|fleet)\\b"
+    ],
+    [
+      "✈️",
+      "Air",
+      "\\b(air force|fighters?|f-35|f-47|f-16|f-15|b-21|bombers?|aircraft|jets?|helicopters?|tankers?|raf|luftwaffe|sixth-generation|gcap|fcas)\\b"
+    ],
+    [
+      "🪖",
+      "Land",
+      "\\b(army|tanks?|artillery|howitzers?|armou?red|infantry|ifv|apc|abrams|leopard|marines?|ammunition|155mm|soldiers?)\\b"
+    ],
+    [
+      "💼",
+      "Industry & Contracts",
+      "\\b(contracts?|awarded|awards|deal|orders?|procure\\w*|acquisition|budget|spending|export|sales?|earnings|merger|acquires|production|factory)\\b"
+    ],
+    [
+      "♟",
+      "Strategy",
+      "\\b(strategy|strategic|doctrine|deterrence|nato|alliance|posture|lessons|analysis|war game|wargam\\w*)\\b"
+    ]
+  ],
+  "tag_rules": {
+    "\\bdrones?|uav|unmanned\\b": "#Drones",
+    "\\bhypersonic\\b": "#Hypersonic",
+    "\\bnato\\b": "#NATO",
+    "\\bf-35\\b": "#F35",
+    "\\bukrain\\w*": "#Ukraine",
+    "\\bchina|pla\\b": "#China",
+    "\\bnavy|naval\\b": "#Navy",
+    "\\bspace\\b": "#Space"
+  },
+  "poll": {
+    "ask": "How big a deal is this?",
+    "options": [
+      "🔥 Game changer",
+      "👀 Important, not a breakthrough",
+      "🤷 Overhyped",
+      "🆕 First I hear of it"
+    ],
+    "fallback_question": "Which defense area interests you most?",
+    "fallback_options": [
+      "🛸 Drones",
+      "🚀 Missiles & air defense",
+      "⚓ Naval",
+      "✈️ Air power"
+    ]
+  },
+  "welcome": [
+    "🛡 <b>Welcome to Defense Tech Wire</b>",
+    "",
+    "The most important stories from the global defense world, every 30 minutes:",
+    "",
+    "🚀 New weapons and tests",
+    "🛸 Drones, AI, electronic warfare and space",
+    "♟ Strategy and doctrine",
+    "💼 Contracts and the defense industry",
+    "🎪 Defense shows: every Wednesday, the upcoming expos and what to watch",
+    "🌆 <b>8 PM ET</b> — Today in Defense: top 7 stories",
+    "📊 Daily poll",
+    "",
+    "Every post links to the original reporting: Defense News, Breaking Defense, The War Zone, Naval News, War on the Rocks and 16 more sources from the US, Europe and Asia.",
+    "",
+    "💬 Comments are open.",
+    "📤 Share: https://t.me/{handle}"
+  ],
+  "events": {
+    "weekday": 3,
+    "hour": 12,
+    "days_ahead": 75,
+    "title": "🎪 <b>DEFENSE SHOW CALENDAR</b> — what's coming up",
+    "footer": "We cover the reveals from each show here as they happen.",
+    "share_text": "Upcoming global defense shows 🎪",
+    "list": [
+      {
+        "name": "IDEX & NAVDEX 2027",
+        "start": "2027-01-25",
+        "end": "2027-01-29",
+        "place": "Abu Dhabi, UAE",
+        "note": "The Middle East's flagship land, sea and air defence show, with the NAVDEX naval exhibition alongside."
+      },
+      {
+        "name": "Aero India 2027",
+        "start": "2027-02-08",
+        "end": "2027-02-12",
+        "place": "Bengaluru, India",
+        "note": "Asia's largest air show: Indian fighters, helicopters and drones plus global aerospace majors."
+      },
+      {
+        "name": "WEST 2027",
+        "start": "2027-02-16",
+        "end": "2027-02-18",
+        "place": "San Diego, USA",
+        "note": "The US Navy's big Pacific conference: fleet plans, shipbuilding and naval tech."
+      },
+      {
+        "name": "Avalon Airshow 2027",
+        "start": "2027-02-23",
+        "end": "2027-02-28",
+        "place": "Geelong, Australia",
+        "note": "Australia's international air show: military aviation, space and AUKUS-era tech."
+      },
+      {
+        "name": "Sea-Air-Space 2027",
+        "start": "2027-04-04",
+        "end": "2027-04-07",
+        "place": "National Harbor, USA",
+        "note": "The largest US maritime expo: Navy, Marine Corps and Coast Guard leaders and industry."
+      },
+      {
+        "name": "LAAD Defence & Security 2027",
+        "start": "2027-04-13",
+        "end": "2027-04-16",
+        "place": "Rio de Janeiro, Brazil",
+        "note": "Latin America's main defence and security exhibition."
+      },
+      {
+        "name": "SOF Week 2027",
+        "start": "2027-05-03",
+        "end": "2027-05-06",
+        "place": "Tampa, USA",
+        "note": "Special operations forces gear, tech and doctrine, hosted with US SOCOM."
+      },
+      {
+        "name": "IDEF 2027",
+        "start": "2027-05-03",
+        "end": "2027-05-09",
+        "place": "Istanbul, Türkiye",
+        "note": "Türkiye's defence industry showcase: drones, armour, missiles and warships."
+      },
+      {
+        "name": "Paris Air Show 2027",
+        "start": "2027-06-14",
+        "end": "2027-06-20",
+        "place": "Le Bourget, France",
+        "note": "The world's oldest and biggest air show: fighters, drones, space and big orders."
+      },
+      {
+        "name": "MSPO 2027",
+        "start": "2027-08-31",
+        "end": "2027-09-03",
+        "place": "Kielce, Poland",
+        "note": "Central Europe's leading defence fair, focused on NATO's eastern flank."
+      },
+      {
+        "name": "DSEI 2027",
+        "start": "2027-09-07",
+        "end": "2027-09-10",
+        "place": "London, UK",
+        "note": "One of the world's largest arms fairs: land, sea, air, space and cyber."
+      },
+      {
+        "name": "AUSA Annual Meeting 2027",
+        "start": "2027-10-11",
+        "end": "2027-10-13",
+        "place": "Washington, USA",
+        "note": "The US Army's biggest event: new vehicles, weapons and modernization plans."
+      },
+      {
+        "name": "Seoul ADEX 2027",
+        "start": "2027-10-19",
+        "end": "2027-10-24",
+        "place": "Seoul, South Korea",
+        "note": "Korea's aerospace and defence show: KF-21, K2 tanks, K9 howitzers and more."
+      },
+      {
+        "name": "Dubai Airshow 2027",
+        "start": "2027-11-15",
+        "end": "2027-11-19",
+        "place": "Dubai, UAE",
+        "note": "The Gulf's major air show: military aviation, drones and big-ticket deals."
+      }
+    ]
+  },
+  "feeds": [
+    {
+      "name": "Defense News",
+      "url": "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml"
+    },
+    {
+      "name": "Breaking Defense",
+      "url": "https://breakingdefense.com/feed/"
+    },
+    {
+      "name": "The War Zone",
+      "url": "https://www.twz.com/feed"
+    },
+    {
+      "name": "Defense One",
+      "url": "https://www.defenseone.com/rss/all/"
+    },
+    {
+      "name": "C4ISRNET",
+      "url": "https://www.c4isrnet.com/arc/outboundfeeds/rss/?outputType=xml"
+    },
+    {
+      "name": "DefenseScoop",
+      "url": "https://defensescoop.com/feed/"
+    },
+    {
+      "name": "Army Technology",
+      "url": "https://www.army-technology.com/feed/"
+    },
+    {
+      "name": "Naval Technology",
+      "url": "https://www.naval-technology.com/feed/"
+    },
+    {
+      "name": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/feed/"
+    },
+    {
+      "name": "Naval News",
+      "url": "https://www.navalnews.com/feed/"
+    },
+    {
+      "name": "UK Defence Journal",
+      "url": "https://ukdefencejournal.org.uk/feed/"
+    },
+    {
+      "name": "Defence Blog",
+      "url": "https://defence-blog.com/feed/"
+    },
+    {
+      "name": "European Security & Defence",
+      "url": "https://euro-sd.com/feed/"
+    },
+    {
+      "name": "EDR Magazine",
+      "url": "https://www.edrmagazine.eu/feed"
+    },
+    {
+      "name": "Air & Space Forces",
+      "url": "https://www.airandspaceforces.com/feed/"
+    },
+    {
+      "name": "The Aviationist",
+      "url": "https://theaviationist.com/feed/"
+    },
+    {
+      "name": "Asian Military Review",
+      "url": "https://asianmilitaryreview.com/feed/"
+    },
+    {
+      "name": "Defence Security Asia",
+      "url": "https://defencesecurityasia.com/en/feed/"
+    },
+    {
+      "name": "Armada International",
+      "url": "https://www.armadainternational.com/feed/"
+    },
+    {
+      "name": "War on the Rocks",
+      "url": "https://warontherocks.com/feed/"
+    },
+    {
+      "name": "US DoD",
+      "url": "https://www.defense.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=945&max=10"
+    }
+  ]
+}
