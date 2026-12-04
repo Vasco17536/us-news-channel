@@ -7,3 +7,6 @@ logs/
 *.lock
 state-*.json
 channels/.enabled
+referrals.json
+referrals.json.tmp
+referrals.announced
