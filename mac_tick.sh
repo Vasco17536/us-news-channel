@@ -7,6 +7,8 @@ DIR="$(cd "$(dirname "$0")" && pwd)"
 cd "$DIR" || exit 1
 export GIT_SSH_COMMAND="ssh -i $HOME/.ssh/usnews_github -o IdentitiesOnly=yes -o ConnectTimeout=15"
 REMOTE=git@github.com:Vasco17536/us-news-channel.git
+# the extra channels' configs carry no token: reuse the one in the local (gitignored) config.json
+[ -z "${TELEGRAM_BOT_TOKEN:-}" ] && export TELEGRAM_BOT_TOKEN=$(/usr/bin/ruby -rjson -e 'print JSON.parse(File.read("config.json"))["bot_token"].to_s')
 
 if git fetch -q --depth=1 "$REMOTE" state 2>/dev/null; then
   for f in $(git ls-tree --name-only FETCH_HEAD); do git show "FETCH_HEAD:$f" > "$f"; done
