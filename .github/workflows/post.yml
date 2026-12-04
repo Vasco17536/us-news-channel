@@ -49,14 +49,14 @@ jobs:
         run: ruby usnews.rb "$COMMAND"
       
       # the other channels: switched on with the repo variable EXTRA_CHANNELS=on; scheduled ticks only, each runs even if another failed
-      - name: "Gaming News Now (@gamingnewsnow)"
+      - name: "Gaming News Now (@gamingnewsfeed)"
         if: ${{ vars.EXTRA_CHANNELS == 'on' && !cancelled() && (inputs.command || 'tick') == 'tick' }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           BOT_CONFIG: channels/games.json
         run: ruby usnews.rb tick
       
-      - name: "Funny Videos Daily (@funnyvideosdaily)"
+      - name: "Funny Videos Daily (@funnyvideoshourly)"
         if: ${{ vars.EXTRA_CHANNELS == 'on' && !cancelled() && (inputs.command || 'tick') == 'tick' }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
