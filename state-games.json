@@ -1,0 +1,1831 @@
+{
+  "posted": [
+    {
+      "t": 1796370196,
+      "tokens": [
+        "ps5",
+        "stock",
+        "scarce",
+        "sony",
+        "now",
+        "taking",
+        "pre",
+        "orders",
+        "refurbished",
+        "units",
+        "opens",
+        "slim",
+        "model",
+        "bundles",
+        "order",
+        "console",
+        "demand",
+        "soars",
+        "ps5s",
+        "hard",
+        "get",
+        "making",
+        "people"
+      ],
+      "ents": [
+        "stock",
+        "scarce",
+        "sony",
+        "now",
+        "taking",
+        "pre",
+        "orders",
+        "refurbished",
+        "units",
+        "opens",
+        "ps5",
+        "slim",
+        "model",
+        "bundles",
+        "order",
+        "console",
+        "demand",
+        "soars",
+        "ps5s",
+        "hard",
+        "get",
+        "making",
+        "people"
+      ],
+      "title": "PS5 Stock Is So Scarce, Sony's Now Taking Pre-Orders for Refurbished Units",
+      "link": "https://www.pushsquare.com/news/2026/12/ps5-stock-is-so-scarce-sonys-now-taking-pre-orders-for-refurbished-units",
+      "msg_id": 4,
+      "score": 9.0,
+      "cat": "PlayStation",
+      "sources": 3
+    },
+    {
+      "t": 1796372044,
+      "tokens": [
+        "divinity",
+        "makes",
+        "baldur",
+        "gate",
+        "look",
+        "like",
+        "linear",
+        "game",
+        "larian",
+        "boss",
+        "swen",
+        "vincke",
+        "studios",
+        "share",
+        "details",
+        "promises",
+        "even",
+        "massive",
+        "interactive",
+        "making",
+        "big",
+        "improvements",
+        "mocap",
+        "lighting",
+        "crowd",
+        "tech",
+        "night",
+        "day"
+      ],
+      "ents": [
+        "baldur",
+        "gate",
+        "larian",
+        "swen",
+        "vincke",
+        "studios",
+        "share",
+        "divinity",
+        "details",
+        "promises",
+        "even",
+        "massive",
+        "interactive",
+        "it",
+        "gate'"
+      ],
+      "title": "Larian Studios Share New Divinity Details With Promises That It Will Be Even More Massive and Interactive Than Baldur's Gate 3",
+      "link": "https://www.ign.com/articles/larian-studios-share-new-divinity-details-with-promises-that-it-will-be-even-more-massive-and-interactive-than-baldurs-gate-3",
+      "msg_id": 6,
+      "score": 9.0,
+      "cat": "Gaming",
+      "sources": 3
+    },
+    {
+      "t": 1796373885,
+      "tokens": [
+        "dispatch",
+        "season",
+        "confirmed",
+        "adhoc",
+        "studio",
+        "teaser",
+        "announced"
+      ],
+      "ents": [
+        "confirmed",
+        "adhoc",
+        "studio",
+        "teaser"
+      ],
+      "title": "Dispatch Season 2 announced",
+      "link": "https://www.gematsu.com/2026/12/dispatch-season-2-announced",
+      "msg_id": 7,
+      "score": 8.19,
+      "cat": "Industry",
+      "sources": 2
+    },
+    {
+      "t": 1796375725,
+      "tokens": [
+        "thief",
+        "reign",
+        "ash",
+        "title",
+        "original",
+        "trilogy",
+        "creators",
+        "looks",
+        "revive",
+        "stealth",
+        "franchise",
+        "next",
+        "tactical",
+        "deckbuilding",
+        "spin",
+        "classic",
+        "series",
+        "some"
+      ],
+      "ents": [
+        "reign",
+        "ash"
+      ],
+      "title": "Thief: Reign of Ash, a new title from the original trilogy’s co-creators, looks to revive the stealth franchise next year",
+      "link": "https://www.destructoid.com/thief-reign-of-ash-original-trilogy-creators-revive-franchise-2027/",
+      "msg_id": 8,
+      "score": 6.0,
+      "cat": "Gaming",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Destructoid",
+        "PC Gamer"
+      ],
+      "sum": "Very, very sneaky. The post Thief: Reign of Ash, a new title from the original trilogy’s co-creators, looks to revive the stealth franchise next year appeared first on Destructoid .",
+      "tags": "#Gaming #GamingNews"
+    },
+    {
+      "t": 1796377557,
+      "tokens": [
+        "honking",
+        "geese",
+        "aren",
+        "only",
+        "danger",
+        "north",
+        "shore",
+        "atmospheric",
+        "coming",
+        "age",
+        "adventure",
+        "ice",
+        "skating",
+        "through",
+        "rural",
+        "canada",
+        "supernatural",
+        "game",
+        "published",
+        "devolver",
+        "digital",
+        "rhythmic",
+        "color",
+        "matching",
+        "roguelite",
+        "huedini"
+      ],
+      "ents": [
+        "north",
+        "shore",
+        "canada",
+        "devolver",
+        "digital",
+        "huedini",
+        "snailshock",
+        "grand",
+        "tournament",
+        "ghibli",
+        "soulslike",
+        "apomo",
+        "district",
+        "basalt",
+        "cursed",
+        "vein"
+      ],
+      "title": "Honking geese aren’t the only danger in North Shore, an \"atmospheric coming-of-age adventure\" about ice skating through rural Canada",
+      "link": "https://www.rockpapershotgun.com/honking-geese-arent-the-only-danger-in-north-shore-an-atmospheric-coming-of-age-adventure-about-ice-skating-through-rural-canada",
+      "msg_id": 9,
+      "score": 6.0,
+      "cat": "Gaming",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Rock Paper Shotgun",
+        "Gematsu"
+      ],
+      "sum": "My pick of this evening’s Devolver Direct showcase was North Shore, a chillily atmospheric, \"momentum-based\" ice skating game set amid the frozen rivers of a mystical Canadian wilderness.",
+      "tags": "#Gaming #GamingNews"
+    },
+    {
+      "t": 1796379404,
+      "tokens": [
+        "classic",
+        "ps1",
+        "shooter",
+        "alien",
+        "trilogy",
+        "getting",
+        "remaster",
+        "nightdive",
+        "studios",
+        "fps",
+        "revived",
+        "ps5"
+      ],
+      "ents": [
+        "ps1",
+        "alien",
+        "trilogy",
+        "nightdive",
+        "studios",
+        "fps",
+        "revived",
+        "ps5"
+      ],
+      "title": "PS1 FPS Alien Trilogy Revived by Nightdive for PS5",
+      "link": "https://www.pushsquare.com/news/2026/12/ps1-fps-alien-trilogy-revived-by-nightdive-for-ps5",
+      "msg_id": 10,
+      "score": 8.74,
+      "cat": "PlayStation",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "VGC",
+        "Push Square"
+      ],
+      "sum": "Let 'er Ripley. Hands up if you had Alien Trilogy on PS1. The 1996 Probe Entertainment FPS was always on the shelf at my local Woolworths (UK readers will remember) but I personally never picked it up. Read the full article on pushsquare.com",
+      "tags": "#PlayStation #GamingNews #PS5"
+    },
+    {
+      "t": 1796381245,
+      "tokens": [
+        "gaggles",
+        "geralts",
+        "can",
+        "grapple",
+        "pvp",
+        "arena",
+        "thanks",
+        "witcher",
+        "multiplayer",
+        "mod",
+        "latest",
+        "which",
+        "syncs",
+        "quests",
+        "parties"
+      ],
+      "ents": [
+        "geralts",
+        "pvp",
+        "witcher"
+      ],
+      "title": "Gaggles of Geralts can grapple in a PvP arena thanks to The Witcher 3 multiplayer mod's latest update, which also syncs quests for co-op parties",
+      "link": "https://www.rockpapershotgun.com/gaggles-of-geralts-can-grapple-in-a-pvp-arena-thanks-to-the-witcher-3-multiplayer-mods-latest-update-which-also-syncs-quests-for-co-op-parties",
+      "msg_id": 11,
+      "score": 5.89,
+      "cat": "Gaming",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Rock Paper Shotgun"
+      ],
+      "sum": "The Witcher 3 online multiplayer mod , which first emerged in January and was soon home to towers of stacked Gerries from the River, is finishing out the year strong.",
+      "tags": "#Gaming #GamingNews"
+    },
+    {
+      "t": 1796383090,
+      "tokens": [
+        "official",
+        "dispatch",
+        "getting",
+        "season",
+        "development",
+        "choices",
+        "matter",
+        "now",
+        "early",
+        "stages"
+      ],
+      "ents": [
+        "official",
+        "dispatch",
+        "getting",
+        "now",
+        "early",
+        "stages",
+        "development"
+      ],
+      "title": "Dispatch Season 2 Now Official, in the Early Stages of Development",
+      "link": "https://www.pushsquare.com/news/2026/12/dispatch-season-2-now-official-in-the-early-stages-of-development",
+      "msg_id": 12,
+      "score": 11.85,
+      "cat": "Industry",
+      "sources": 3,
+      "breaking": false,
+      "srcs": [
+        "Kotaku",
+        "PC Gamer",
+        "Push Square"
+      ],
+      "sum": "The story continues, and your choices carry over. AdHoc Studio has confirmed that a second season of Dispatch is officially happening, with development currently in the early stages.",
+      "tags": "#Industry #GamingNews"
+    },
+    {
+      "t": 1796384979,
+      "tokens": [
+        "unity",
+        "promises",
+        "vibecoding",
+        "tools",
+        "let",
+        "anyone",
+        "make",
+        "game",
+        "without",
+        "even",
+        "booting",
+        "engine"
+      ],
+      "ents": [
+        "promises",
+        "vibecoding",
+        "tools",
+        "let",
+        "anyone",
+        "make",
+        "without",
+        "even",
+        "booting",
+        "engine"
+      ],
+      "title": "Unity Promises AI Vibecoding Tools That Would Let Anyone Make A Game Without Even Booting Its Engine",
+      "link": "https://kotaku.com/unity-promises-ai-vibecoding-tools-that-would-let-anyone-make-a-game-without-even-booting-its-engine-2001003448",
+      "msg_id": 13,
+      "score": 5.84,
+      "cat": "Gaming",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Kotaku"
+      ],
+      "sum": "'In the age of AI game development, there’s a possibility developers may not ever have to actively launch Unity.'",
+      "tags": "#Gaming #GamingNews"
+    },
+    {
+      "t": 1796386829,
+      "tokens": [
+        "resident",
+        "evil",
+        "requiem",
+        "dlc",
+        "expansion",
+        "progressing",
+        "smoothly",
+        "producer",
+        "confirms",
+        "development",
+        "proceeding",
+        "upcoming",
+        "mystery"
+      ],
+      "ents": [
+        "evil",
+        "requiem",
+        "dlc",
+        "expansion",
+        "progressing",
+        "smoothly"
+      ],
+      "title": "Resident Evil Requiem's DLC Expansion Is \"Progressing Smoothly\"",
+      "link": "https://www.nintendolife.com/news/2026/12/resident-evil-requiems-dlc-expansion-is-progressing-smoothly",
+      "msg_id": 14,
+      "score": 8.7,
+      "cat": "Gaming",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Nintendo Life",
+        "PC Gamer"
+      ],
+      "sum": "Could it appear at The Game Awards? It's been such an exceptionally busy year, it's easy to forget that Resident Evil Requiem hit shelves back in February.",
+      "tags": "#Gaming #GamingNews"
+    },
+    {
+      "t": 1796388674,
+      "tokens": [
+        "being",
+        "handed",
+        "halo",
+        "xbox",
+        "mass",
+        "cuts",
+        "activision",
+        "acquire",
+        "relatively",
+        "studio",
+        "work",
+        "shooter",
+        "series",
+        "next",
+        "entry"
+      ],
+      "ents": [
+        "halo",
+        "xbox",
+        "activision"
+      ],
+      "title": "After being handed Halo amid Xbox's mass cuts, Activision acquire a relatively new studio to work on the shooter series' next entry",
+      "link": "https://www.rockpapershotgun.com/after-being-handed-halo-amid-xboxs-mass-cuts-activision-acquire-a-relatively-new-studio-to-work-on-the-shooter-series-next-entry",
+      "msg_id": 15,
+      "score": 5.93,
+      "cat": "Xbox",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Rock Paper Shotgun"
+      ],
+      "sum": "Activision have brought a new studio aboard to develop new Halo entries, after being handed the shooter series by corporate overlords Xbox amid mass cuts which saw Halo Studios reduced to a support studio for existing Halo games.",
+      "tags": "#Xbox #GamingNews"
+    },
+    {
+      "t": 1796390517,
+      "tokens": [
+        "genshin",
+        "impact",
+        "version",
+        "world",
+        "loves",
+        "launches",
+        "december"
+      ],
+      "ents": [
+        "impact",
+        "version",
+        "world",
+        "loves’",
+        "december"
+      ],
+      "title": "Genshin Impact Version version 7.3 update ‘The World She Loves’ launches December 16",
+      "link": "https://www.gematsu.com/2026/12/genshin-impact-version-version-7-3-update-the-world-she-loves-launches-december-16",
+      "msg_id": 16,
+      "score": 5.97,
+      "cat": "Gaming",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Gematsu"
+      ],
+      "sum": "The version 7.3 update for Genshin Impact, dubbed “The World She Loves,” will launch on …",
+      "tags": "#Gaming #GamingNews"
+    },
+    {
+      "t": 1796392369,
+      "tokens": [
+        "all",
+        "bazaar",
+        "peel",
+        "palooza",
+        "check",
+        "locations",
+        "petit",
+        "planet"
+      ],
+      "ents": [
+        "bazaar",
+        "peel",
+        "palooza",
+        "petit",
+        "planet"
+      ],
+      "title": "All Bazaar Peel Palooza check-in locations in Petit Planet",
+      "link": "https://www.destructoid.com/all-bazaar-peel-palooza-check-in-locations-in-petit-planet/",
+      "msg_id": 17,
+      "score": 5.86,
+      "cat": "Gaming",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Destructoid"
+      ],
+      "sum": "Visit them all to earn a prize! The post All Bazaar Peel Palooza check-in locations in Petit Planet appeared first on Destructoid .",
+      "tags": "#Gaming #GamingNews"
+    },
+    {
+      "t": 1796394215,
+      "tokens": [
+        "keen",
+        "ear",
+        "helped",
+        "save",
+        "thief",
+        "dark",
+        "project",
+        "remastered",
+        "potential",
+        "copyright",
+        "showdown",
+        "silent",
+        "hill"
+      ],
+      "ents": [
+        "thief",
+        "dark",
+        "project",
+        "remastered",
+        "silent",
+        "hill"
+      ],
+      "title": "How a \"keen ear\" helped save Thief: The Dark Project Remastered from a potential copyright showdown with Silent Hill",
+      "link": "https://www.rockpapershotgun.com/how-a-keen-ear-helped-save-thief-the-dark-project-remastered-from-a-potential-copyright-showdown-with-silent-hill",
+      "msg_id": 18,
+      "score": 5.98,
+      "cat": "Gaming",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Rock Paper Shotgun"
+      ],
+      "sum": "When I described the light gem as the \"heart\" of Thief: The Dark Project in our Tarnished Mirror campaign write-up , I was peddling half-truths.",
+      "tags": "#Gaming #GamingNews"
+    },
+    {
+      "t": 1796396060,
+      "tokens": [
+        "indicates",
+        "physical",
+        "switch",
+        "games",
+        "very",
+        "expensive",
+        "produce"
+      ],
+      "ents": [
+        "indicates",
+        "physical",
+        "switch",
+        "very",
+        "expensive",
+        "produce"
+      ],
+      "title": "Report Indicates That Physical Switch 2 Games Are Very Expensive To Produce",
+      "link": "https://www.nintendolife.com/news/2026/12/report-indicates-that-physical-switch-2-games-are-very-expensive-to-produce",
+      "msg_id": 19,
+      "score": 5.92,
+      "cat": "Nintendo",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Nintendo Life"
+      ],
+      "sum": "It ain't looking good, folks. Nintendo's confirmation that Kirby and the World Beyond is going to be a Game-Key Card went down like a lead balloon this week.",
+      "tags": "#Nintendo #GamingNews #Switch2"
+    },
+    {
+      "t": 1796397907,
+      "tokens": [
+        "greatest",
+        "marvel",
+        "games",
+        "history"
+      ],
+      "ents": [
+        "greatest",
+        "marvel",
+        "history"
+      ],
+      "title": "The 10 Greatest Marvel Video Games In History",
+      "link": "https://www.polygon.com/best-marvel-games/",
+      "msg_id": 20,
+      "score": 5.86,
+      "cat": "Gaming",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Polygon"
+      ],
+      "sum": "The best Marvel games of all time run the gamut across genres. Here are the best Marvel video games of all time.",
+      "tags": "#Gaming #GamingNews"
+    },
+    {
+      "t": 1796399755,
+      "tokens": [
+        "pubg",
+        "creator",
+        "brendan",
+        "greene",
+        "studio",
+        "playerunknown",
+        "productions",
+        "filed",
+        "bankruptcy"
+      ],
+      "ents": [
+        "brendan",
+        "greene",
+        "playerunknown",
+        "productions"
+      ],
+      "title": "PUBG creator Brendan Greene's studio PlayerUnknown Productions has filed for bankruptcy",
+      "link": "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy",
+      "msg_id": 21,
+      "score": 5.94,
+      "cat": "Industry",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Eurogamer"
+      ],
+      "sum": "The dream of remaking the internet appears to be over: PUBG creator Brendan Greene's studio PlayerUnknown Productions has declared bankruptcy. Read more",
+      "tags": "#Industry #GamingNews"
+    },
+    {
+      "t": 1796401617,
+      "tokens": [
+        "marvel",
+        "wolverine",
+        "now",
+        "available",
+        "adds",
+        "suit",
+        "expanded",
+        "combat",
+        "options",
+        "permadeath",
+        "mode"
+      ],
+      "ents": [
+        "wolverine",
+        "permadeath"
+      ],
+      "title": "Marvel’s Wolverine update now available, adds new suit, expanded combat options, Permadeath mode, and more",
+      "link": "https://www.gematsu.com/2026/12/marvels-wolverine-update-now-available-adds-new-suit-expanded-combat-options-permadeath-mode-and-more",
+      "msg_id": 22,
+      "score": 5.88,
+      "cat": "PlayStation",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Gematsu"
+      ],
+      "sum": "Publisher Sony Interactive Entertainment and developer Insomniac Games have released a free update for Marvel’s …",
+      "tags": "#PlayStation #GamingNews"
+    },
+    {
+      "t": 1796403523,
+      "tokens": [
+        "invention",
+        "makes",
+        "lego",
+        "playstation",
+        "sets",
+        "play",
+        "actual",
+        "games",
+        "reaches",
+        "goal",
+        "kickstarter"
+      ],
+      "ents": [
+        "lego",
+        "playstation",
+        "kickstarter"
+      ],
+      "title": "Invention that makes Lego PlayStation sets play actual PlayStation games reaches goal on Kickstarter",
+      "link": "https://www.eurogamer.net/play-games-on-lego-playstation-brickstation-kickstarter",
+      "msg_id": 23,
+      "score": 5.99,
+      "cat": "PlayStation",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Eurogamer"
+      ],
+      "sum": "The biggest drawback of the Lego PlayStation kit released earlier this year is that for all it looks like the real thing, it doesn't play games. But a new invention called BrickStation allows you to change that. Read more",
+      "tags": "#PlayStation #GamingNews #PS5"
+    },
+    {
+      "t": 1796405379,
+      "tokens": [
+        "batman",
+        "part",
+        "star",
+        "all",
+        "confirms",
+        "mystery",
+        "role"
+      ],
+      "ents": [
+        "batman",
+        "part",
+        "star",
+        "all",
+        "confirms",
+        "mystery",
+        "role"
+      ],
+      "title": "The Batman Part 2 Star All but Confirms His Mystery Role",
+      "link": "https://www.polygon.com/batman-part-2-sebastian-stan-victor-zsasz/",
+      "msg_id": 24,
+      "score": 5.99,
+      "cat": "Gaming",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Polygon"
+      ],
+      "sum": "Batman Part 2 actor Sebastian Stan continues to tease his role as Victor Zsasz without actually admitting it",
+      "tags": "#Gaming #GamingNews"
+    },
+    {
+      "t": 1796407229,
+      "tokens": [
+        "dawn",
+        "war",
+        "hankering",
+        "warhammer",
+        "40k",
+        "game",
+        "lop",
+        "sided",
+        "terrific",
+        "boardgame",
+        "root"
+      ],
+      "ents": [
+        "war",
+        "warhammer",
+        "root"
+      ],
+      "title": "Dawn of War 4 has me hankering for a Warhammer 40K game as lop-sided as terrific boardgame Root",
+      "link": "https://www.rockpapershotgun.com/dawn-of-war-4-has-me-hankering-for-a-warhammer-40k-game-as-lop-sided-as-terrific-boardgame-root",
+      "msg_id": 25,
+      "score": 6.0,
+      "cat": "Gaming",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Rock Paper Shotgun"
+      ],
+      "sum": "I find Warhammer 40,000: Dawn of War 4 most entertaining when its four major factions make least sense to one another - when each side's atrocious technologies and malignant cultural dynamics create the feeling of four different games, scrapping for…",
+      "tags": "#Gaming #GamingNews"
+    },
+    {
+      "t": 1796409079,
+      "tokens": [
+        "mass",
+        "effect",
+        "dragon",
+        "age",
+        "veteran",
+        "transition",
+        "tidal",
+        "wave",
+        "tsunami",
+        "through",
+        "industry",
+        "bioware",
+        "writer",
+        "reflects",
+        "series",
+        "spanning",
+        "choices",
+        "consequences",
+        "deal",
+        "devil"
+      ],
+      "ents": [
+        "effect",
+        "dragon",
+        "age",
+        "writer",
+        "reflects",
+        "mass",
+        "series",
+        "spanning",
+        "choices",
+        "consequences",
+        "it",
+        "deal",
+        "devil’"
+      ],
+      "title": "BioWare Writer Reflects On Mass Effect And Dragon Age’s Series-Spanning Choices And Consequences: ‘It’s A Deal With The Devil’",
+      "link": "https://kotaku.com/bioware-writer-reflects-on-mass-effect-and-dragon-ages-series-spanning-choices-and-consequences-its-a-deal-with-the-devil-2001003389",
+      "msg_id": 26,
+      "score": 8.74,
+      "cat": "Gaming",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "GamesRadar+",
+        "Kotaku"
+      ],
+      "sum": "Trick Weekes talks about the hurdles BioWare crossed and compromises it made in importing choices between games for over a decade",
+      "tags": "#Gaming #GamingNews"
+    },
+    {
+      "t": 1796410919,
+      "tokens": [
+        "wow",
+        "forever",
+        "gets",
+        "pirate",
+        "raid",
+        "teaser",
+        "check",
+        "look",
+        "unveils",
+        "surprise",
+        "man",
+        "blizzard",
+        "ready",
+        "fully",
+        "reveal"
+      ],
+      "ents": [
+        "forever",
+        "gets",
+        "pirate",
+        "raid",
+        "teaser",
+        "check",
+        "look",
+        "blizzard"
+      ],
+      "title": "WoW Forever Gets Pirate Raid Teaser — Check Out a First Look",
+      "link": "https://www.ign.com/articles/wow-forever-gets-pirate-raid-teaser-check-out-a-first-look",
+      "msg_id": 27,
+      "score": 7.95,
+      "cat": "Xbox",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "IGN",
+        "GamesRadar+"
+      ],
+      "sum": "WoW Forever's raids don't open until December 9, but Blizzard has already teased the first post-launch raid that'll be added to the game, and it seems to be all about pirates. Check out a first look.",
+      "tags": "#Xbox #GamingNews"
+    },
+    {
+      "t": 1796412760,
+      "tokens": [
+        "gta",
+        "players",
+        "manage",
+        "boundary",
+        "break",
+        "zombie",
+        "minigame",
+        "some",
+        "fans",
+        "reckon",
+        "looks",
+        "lot",
+        "like",
+        "liberty",
+        "city",
+        "modder",
+        "uncovers",
+        "map",
+        "hiding",
+        "building",
+        "dlc",
+        "hopes"
+      ],
+      "ents": [
+        "liberty",
+        "city",
+        "dlc"
+      ],
+      "title": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City",
+      "link": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
+      "msg_id": 28,
+      "score": 8.83,
+      "cat": "Gaming",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Eurogamer",
+        "GamesRadar+"
+      ],
+      "sum": "GTA 6 players have managed to break into a map housing the crime fest's playable zombie minigame, and what they've found is an area that seems almost too detailed and too similar to Liberty City for a simple, fleeting side activity. Read more",
+      "tags": "#Gaming #GamingNews #GTA6"
+    },
+    {
+      "t": 1796414603,
+      "tokens": [
+        "game",
+        "informer",
+        "approached",
+        "gamestop",
+        "get",
+        "priceless",
+        "vault",
+        "back",
+        "concept",
+        "selling",
+        "contents",
+        "sacrilege",
+        "veterans",
+        "respond",
+        "attempt",
+        "auction"
+      ],
+      "ents": [
+        "informer",
+        "approached",
+        "gamestop",
+        "get",
+        "priceless",
+        "vault",
+        "back",
+        "concept",
+        "selling",
+        "contents",
+        "sacrilege’",
+        "veterans",
+        "respond",
+        "attempt",
+        "auction"
+      ],
+      "title": "Game Informer Veterans Respond To GameStop’s Attempt To Auction Off Vault",
+      "link": "https://www.gamespot.com/articles/game-informer-veterans-respond-to-gamestops-attempt-to-auction-off-vault/",
+      "msg_id": 29,
+      "score": 7.22,
+      "cat": "Gaming",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Kotaku",
+        "GameSpot"
+      ],
+      "sum": "GameStop announced its plans to auction off items from the Game Informer Vault on eBay on December 2 and was met with immediate backlash.",
+      "tags": "#Gaming #GamingNews"
+    },
+    {
+      "t": 1796416454,
+      "tokens": [
+        "crusader",
+        "kings",
+        "game",
+        "director",
+        "admits",
+        "used",
+        "help",
+        "write",
+        "scenes",
+        "did",
+        "meet",
+        "quality",
+        "standards"
+      ],
+      "ents": [
+        "kings"
+      ],
+      "title": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
+      "link": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
+      "msg_id": 31,
+      "score": 5.79,
+      "cat": "Industry",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Eurogamer"
+      ],
+      "sum": "Crusader Kings 3 's Silk and Silver update recently went live with some events that were written using AI, which sparked backlash from the acclaimed strategy game's playerbase.",
+      "tags": "#Industry #GamingNews"
+    },
+    {
+      "t": 1796418304,
+      "tokens": [
+        "audacity",
+        "stock",
+        "mission",
+        "location",
+        "best",
+        "time",
+        "sell",
+        "gta",
+        "coin"
+      ],
+      "ents": [
+        "gta",
+        "audacity"
+      ],
+      "title": "Audacity stock mission location and best time to sell in GTA 6",
+      "link": "https://www.polygon.com/gta-6-audacity-papa-stock-location-how-to-start/",
+      "msg_id": 32,
+      "score": 8.92,
+      "cat": "Gaming",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Polygon",
+        "GamesRadar+"
+      ],
+      "sum": "Here's how to start the Papa Audacity quest line in GTA 6 and when you should sell your DacityCoins.",
+      "tags": "#Gaming #GamingNews #GTA6"
+    },
+    {
+      "t": 1796423163,
+      "tokens": [
+        "fortnite",
+        "officially",
+        "announces",
+        "boosted",
+        "treasure",
+        "hours",
+        "ahead",
+        "season",
+        "finale",
+        "final",
+        "schedule",
+        "chapter",
+        "mini",
+        "confirms",
+        "extended",
+        "fans",
+        "campaign",
+        "pirate",
+        "token",
+        "end"
+      ],
+      "ents": [
+        "officially",
+        "announces",
+        "boosted",
+        "treasure",
+        "hours",
+        "ahead",
+        "finale",
+        "fortnite",
+        "chapter",
+        "confirms",
+        "extended",
+        "fans",
+        "campaign",
+        "pirate",
+        "token",
+        "season",
+        "end"
+      ],
+      "title": "Fortnite Confirms Extended Treasure Hours After Fans Campaign for the Pirate Token at Season's End",
+      "link": "https://www.ign.com/articles/fortnite-confirms-extended-treasure-hours-after-fans-campaign-for-the-pirate-token-at-seasons-end",
+      "msg_id": 33,
+      "score": 8.78,
+      "cat": "PC",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Polygon",
+        "IGN"
+      ],
+      "sum": "Epic Games has officially confirmed Extended Treasure Hours after Fortnite players begged for higher drop rates for the elusive Pirate Token.",
+      "tags": "#PC #GamingNews"
+    },
+    {
+      "t": 1796426621,
+      "tokens": [
+        "marvel",
+        "iron",
+        "man",
+        "reportedly",
+        "removed",
+        "game",
+        "awards",
+        "following",
+        "gameplay",
+        "leak",
+        "trailer",
+        "supposed",
+        "until",
+        "leaked"
+      ],
+      "ents": [
+        "iron",
+        "man",
+        "reportedly",
+        "removed",
+        "awards",
+        "following",
+        "gameplay",
+        "leak",
+        "supposed",
+        "until",
+        "leaked"
+      ],
+      "title": "Marvel's Iron Man Was Reportedly Removed From The Game Awards Following Gameplay Leak",
+      "link": "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak",
+      "msg_id": 34,
+      "score": 8.09,
+      "cat": "Gaming",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "IGN",
+        "Kotaku"
+      ],
+      "sum": "A report from Bloomberg suggests the debut trailer for EA’s Iron Man was originally intended to air at The Game Awards next week but was removed from the event’s programming after a gameplay leak surfaced in August.",
+      "tags": "#Gaming #GamingNews #Trailer"
+    },
+    {
+      "t": 1796429154,
+      "tokens": [
+        "carly",
+        "rae",
+        "jepsen",
+        "plays",
+        "gta",
+        "featuring",
+        "one",
+        "game",
+        "best",
+        "missions",
+        "late",
+        "life",
+        "gamer",
+        "play",
+        "through",
+        "incredible",
+        "needle",
+        "drop"
+      ],
+      "ents": [
+        "rae",
+        "jepsen",
+        "plays",
+        "gta",
+        "featuring",
+        "one",
+        "game",
+        "best",
+        "missions",
+        "carly",
+        "late",
+        "life",
+        "gamer",
+        "play",
+        "through",
+        "incredible",
+        "needle",
+        "drop"
+      ],
+      "title": "Carly Rae Jepsen Plays GTA 6 in New Video Featuring One of the Game's Best Missions",
+      "link": "https://www.ign.com/articles/carly-rae-jepsen-plays-gta-6-in-new-video-featuring-one-of-the-games-best-missions",
+      "msg_id": 35,
+      "score": 7.58,
+      "cat": "Gaming",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "IGN",
+        "Kotaku"
+      ],
+      "sum": "Pop star Carly Rae Jepsen might be one of the biggest fans of GTA 6, and to prove it, she shared a video of her playing through one of Chapter 1's best missions.",
+      "tags": "#Gaming #GamingNews #GTA6"
+    },
+    {
+      "t": 1796435583,
+      "tokens": [
+        "arkham",
+        "horror",
+        "card",
+        "game",
+        "coming",
+        "mac",
+        "2027",
+        "acclaimed",
+        "tabletop",
+        "going",
+        "digital"
+      ],
+      "ents": [
+        "horror",
+        "card",
+        "coming",
+        "mac",
+        "tabletop",
+        "arkham",
+        "going",
+        "digital"
+      ],
+      "title": "Acclaimed Tabletop Co-Op Card Game Arkham Horror Is Going Digital",
+      "link": "https://www.gamespot.com/articles/acclaimed-tabletop-co-op-card-game-arkham-horror-is-going-digital/",
+      "msg_id": 37,
+      "score": 6.31,
+      "cat": "PC",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "IGN",
+        "GameSpot"
+      ],
+      "sum": "Since its release in 2016, Arkham Horror: The Card Game has brought eldritch horror to board game nights around the world.",
+      "tags": "#PC #GamingNews #Steam"
+    },
+    {
+      "t": 1796438953,
+      "tokens": [
+        "round",
+        "impressions",
+        "xenoblade",
+        "chronicles",
+        "switch",
+        "edition"
+      ],
+      "ents": [
+        "impressions",
+        "xenoblade",
+        "chronicles",
+        "switch"
+      ],
+      "title": "Round Up: The First Impressions Of Xenoblade Chronicles 3 - Switch 2 Edition Are In",
+      "link": "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in",
+      "msg_id": 39,
+      "score": 5.84,
+      "cat": "Nintendo",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Nintendo Life"
+      ],
+      "sum": "Here's what the critics had to say. Xenoblade Chronicles 3 officially arrived on the Switch 2 this week, and this paid upgrade comes loaded with a new mythical hero, new mode, improved resolution and performance, and additional voice dialogue.",
+      "tags": "#Nintendo #GamingNews #Switch2"
+    },
+    {
+      "t": 1796442411,
+      "tokens": [
+        "pok",
+        "mon",
+        "winds",
+        "waves",
+        "starter",
+        "plush",
+        "revealed",
+        "worldwide",
+        "release",
+        "confirmed"
+      ],
+      "ents": [
+        "winds",
+        "waves",
+        "starter",
+        "pok",
+        "plush",
+        "revealed",
+        "worldwide",
+        "release",
+        "confirmed"
+      ],
+      "title": "Pokémon Winds & Waves Starter Pokémon Plush Revealed, Worldwide Release Confirmed",
+      "link": "https://www.nintendolife.com/news/2026/12/pokemon-winds-and-waves-starter-pokemon-plush-revealed-worldwide-release-confirmed",
+      "msg_id": 40,
+      "score": 4.73,
+      "cat": "Nintendo",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Nintendo Life"
+      ],
+      "sum": "Available now at Pokémon Centers in Japan. Pokémon Winds & Waves will introduce a new generation of Pokémon, and as usual, you can expect all sorts of merchandise to follow.",
+      "tags": "#Nintendo #GamingNews"
+    },
+    {
+      "t": 1796445864,
+      "tokens": [
+        "marvel",
+        "digital",
+        "app",
+        "officially",
+        "shutting",
+        "2026"
+      ],
+      "ents": [
+        "digital",
+        "app",
+        "officially",
+        "shutting"
+      ],
+      "title": "Marvel's Digital App is Officially Shutting Down in 2026",
+      "link": "https://www.polygon.com/marvel-unlimited-shutting-down-end-date-november-2026/",
+      "msg_id": 41,
+      "score": 5.12,
+      "cat": "Industry",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Polygon"
+      ],
+      "sum": "Marvel's digital comics app Marvel Unlimited will shut down after 19 years as Webtoon takes over and launches the Marvel Comics app.",
+      "tags": "#Industry #GamingNews"
+    },
+    {
+      "t": 1796449292,
+      "tokens": [
+        "fantasy",
+        "books",
+        "most",
+        "expansive",
+        "worldbuilding"
+      ],
+      "ents": [
+        "books",
+        "most",
+        "expansive",
+        "worldbuilding"
+      ],
+      "title": "8 Fantasy Books With the Most Expansive Worldbuilding",
+      "link": "https://www.polygon.com/fantasy-books-with-the-most-expansive-worldbuilding/",
+      "msg_id": 42,
+      "score": 5.66,
+      "cat": "Gaming",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Polygon"
+      ],
+      "sum": "Explore eight fantasy books featuring rival djinn tribes, dragon-bone fleets, and deeply layered worlds built to get lost in.",
+      "tags": "#Gaming #GamingNews"
+    },
+    {
+      "t": 1796452507,
+      "tokens": [
+        "psa",
+        "power",
+        "rangers",
+        "battle",
+        "grid",
+        "getting",
+        "delisted",
+        "eshop",
+        "today"
+      ],
+      "ents": [
+        "power",
+        "rangers",
+        "battle",
+        "grid",
+        "getting",
+        "delisted",
+        "today"
+      ],
+      "title": "PSA: Power Rangers: Battle For The Grid Is Getting Delisted From The eShop Today",
+      "link": "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today",
+      "msg_id": 43,
+      "score": 5.75,
+      "cat": "Nintendo",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Nintendo Life"
+      ],
+      "sum": "Its online services shut down later this month. After more than seven years of battles, the fighting game Power Rangers: Battle for the Grid is getting delisted from the Switch eShop and every other digital storefront today.",
+      "tags": "#Nintendo #GamingNews"
+    },
+    {
+      "t": 1796457307,
+      "tokens": [
+        "square",
+        "enix",
+        "hears",
+        "demands",
+        "classic",
+        "jrpgs",
+        "see",
+        "many",
+        "expectations"
+      ],
+      "ents": [
+        "enix",
+        "jrpgs"
+      ],
+      "title": "Square Enix hears your demands for more classic JRPGs: \"I see the many expectations\"",
+      "link": "https://www.gamesradar.com/games/jrpg/square-enix-hears-your-demands-for-more-classic-jrpgs-i-see-the-many-expectations-that-people-have-been-voicing/",
+      "msg_id": 44,
+      "score": 3.0,
+      "cat": "Gaming",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "GamesRadar+"
+      ],
+      "sum": "",
+      "tags": "#Gaming #GamingNews"
+    },
+    {
+      "t": 1796460148,
+      "tokens": [
+        "game",
+        "saw",
+        "palworld",
+        "riff",
+        "pokemon",
+        "hold",
+        "beer",
+        "reveals",
+        "another",
+        "creature",
+        "clone"
+      ],
+      "ents": [
+        "palworld",
+        "pokemon"
+      ],
+      "title": "The game that saw Palworld's riff on Pokemon and said 'hold my beer' reveals another creature clone",
+      "link": "https://www.gamesradar.com/games/survival/the-game-that-saw-palworlds-pokemon-like-monsters-and-said-hold-my-beer-reveals-its-most-blatant-creature-clone-yet-literally-just-sekhmet/",
+      "msg_id": 45,
+      "score": 3.0,
+      "cat": "Nintendo",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "GamesRadar+"
+      ],
+      "sum": "",
+      "tags": "#Nintendo #GamingNews"
+    },
+    {
+      "t": 1796463416,
+      "tokens": [
+        "all",
+        "playing",
+        "weekend",
+        "talking",
+        "point",
+        "issue",
+        "661"
+      ],
+      "ents": [
+        "point",
+        "playing",
+        "weekend",
+        "issue"
+      ],
+      "title": "Talking Point: What Are You Playing This Weekend? - Issue 661",
+      "link": "https://www.pushsquare.com/news/2026/12/talking-point-what-are-you-playing-this-weekend-issue-661",
+      "msg_id": 46,
+      "score": 8.69,
+      "cat": "Gaming",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Rock Paper Shotgun",
+        "Push Square"
+      ],
+      "sum": "A legendary issue. How are we feeling about GTA 6 now it's been out a couple of weeks? Still enjoying it? Finished it? Maybe you're playing something new already, like Rayman Legends Retold . It'll be interesting to hear how you're getting on.",
+      "tags": "#Gaming #GamingNews #GTA6"
+    },
+    {
+      "t": 1796465099,
+      "tokens": [
+        "definitive",
+        "list",
+        "every",
+        "doctor",
+        "christmas",
+        "episode",
+        "ranked",
+        "worst",
+        "best"
+      ],
+      "ents": [
+        "list",
+        "every",
+        "doctor",
+        "who'",
+        "christmas",
+        "episode",
+        "ranked",
+        "worst",
+        "best"
+      ],
+      "title": "A Definitive List of Every 'Doctor Who' Christmas Episode, Ranked From Worst to Best",
+      "link": "https://www.polygon.com/the-best-doctor-who-christmas-specials-ranked/",
+      "msg_id": 47,
+      "score": 5.96,
+      "cat": "Gaming",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Polygon"
+      ],
+      "sum": "'Doctor Who' has had Christmas specials since 2005, but which one of them stands out as the best? Let our definitive ranking tell you.",
+      "tags": "#Gaming #GamingNews"
+    },
+    {
+      "t": 1796466904,
+      "tokens": [
+        "best",
+        "hugo",
+        "build",
+        "hunger"
+      ],
+      "ents": [
+        "hugo",
+        "hunger"
+      ],
+      "title": "Best Hugo build in HUNGER",
+      "link": "https://www.destructoid.com/best-hugo-build-in-hunger/",
+      "msg_id": 48,
+      "score": 5.88,
+      "cat": "Gaming",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Destructoid"
+      ],
+      "sum": "Chopping up! The post Best Hugo build in HUNGER appeared first on Destructoid .",
+      "tags": "#Gaming #GamingNews"
+    },
+    {
+      "t": 1796468793,
+      "tokens": [
+        "forget",
+        "blade",
+        "runner",
+        "2099",
+        "ridley",
+        "scott",
+        "canceled",
+        "sci",
+        "series",
+        "westworld",
+        "meets"
+      ],
+      "ents": [
+        "blade",
+        "runner",
+        "ridley",
+        "scott",
+        "canceled",
+        "sci",
+        "series",
+        "westworld",
+        "meets"
+      ],
+      "title": "Forget Blade Runner 2099, Ridley Scott’s Canceled Sci-Fi Series Is Westworld Meets Blade Runner",
+      "link": "https://www.polygon.com/ridley-scott-raised-by-wolves-hbo-peak-scifi/",
+      "msg_id": 49,
+      "score": 5.49,
+      "cat": "Gaming",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Polygon"
+      ],
+      "sum": "With Blade Runner 2099 out, revisit Raised by Wolves, the canceled HBO Max sci-fi series about two androids raising human children on an alien planet.",
+      "tags": "#Gaming #GamingNews"
+    },
+    {
+      "t": 1796470634,
+      "tokens": [
+        "kill",
+        "team",
+        "armageddon",
+        "review",
+        "essential",
+        "purchase"
+      ],
+      "ents": [
+        "team",
+        "armageddon"
+      ],
+      "title": "Kill Team: Armageddon review - \"An essential purchase\"",
+      "link": "https://www.gamesradar.com/tabletop-gaming/kill-team-armageddon-review/",
+      "msg_id": 50,
+      "score": 5.19,
+      "cat": "Gaming",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "GamesRadar+"
+      ],
+      "sum": "",
+      "tags": "#Gaming #GamingNews #Review"
+    },
+    {
+      "t": 1796472474,
+      "tokens": [
+        "joey",
+        "pants",
+        "reveals",
+        "originally",
+        "turned",
+        "violent",
+        "night"
+      ],
+      "ents": [
+        "pants",
+        "reveals",
+        "originally",
+        "turned",
+        "violent",
+        "night"
+      ],
+      "title": "Joey Pants Reveals Why He Originally Turned Down 'Violent Night 2'",
+      "link": "https://www.polygon.com/violent-night-2-joey-pants-interview/",
+      "msg_id": 51,
+      "score": 5.94,
+      "cat": "Gaming",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Polygon"
+      ],
+      "sum": "An interview with actor Joe Pantoliano about his role in Violent Night 2, including why he initially turned the movie down.",
+      "tags": "#Gaming #GamingNews"
+    },
+    {
+      "t": 1796474316,
+      "tokens": [
+        "thousand",
+        "hells",
+        "most",
+        "charming",
+        "storyteller",
+        "bottomless",
+        "bag",
+        "twists"
+      ],
+      "ents": [
+        "hells"
+      ],
+      "title": "Thousand Hells is this year's most charming storyteller, with a bottomless bag of twists",
+      "link": "https://www.rockpapershotgun.com/thousand-hells-is-this-years-most-charming-storyteller-with-a-bottomless-bag-of-twists",
+      "msg_id": 52,
+      "score": 5.68,
+      "cat": "PC",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Rock Paper Shotgun"
+      ],
+      "sum": "You're knocking back your third flagon of mead when the stranger slides onto the bench in front of you, a towering figure decked in scarlet fur, eyes glinting through a thicket of coarse white hair.",
+      "tags": "#PC #GamingNews"
+    },
+    {
+      "t": 1796476168,
+      "tokens": [
+        "these",
+        "games",
+        "coming",
+        "xbox",
+        "next",
+        "week",
+        "december"
+      ],
+      "ents": [
+        "coming",
+        "xbox",
+        "next",
+        "week",
+        "december"
+      ],
+      "title": "These 30+ Games Are Coming To Xbox Next Week (December 7-11)",
+      "link": "https://www.purexbox.com/news/2026/12/these-30plus-games-are-coming-to-xbox-next-week-december-7-11",
+      "msg_id": 53,
+      "score": 5.92,
+      "cat": "Xbox",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Pure Xbox"
+      ],
+      "sum": "Including seven more Game Pass titles! Welcome to your Xbox games roundup for December 7-11 ! We're nearing the end of the year, and the well of new games is beginning to dry up.",
+      "tags": "#Xbox #GamingNews"
+    },
+    {
+      "t": 1796478074,
+      "tokens": [
+        "divinity",
+        "builds",
+        "baldur",
+        "gate",
+        "customizability",
+        "expanded",
+        "character",
+        "creator"
+      ],
+      "ents": [
+        "baldur",
+        "gate"
+      ],
+      "title": "Divinity builds on Baldur's Gate 3's customizability with an expanded character creator",
+      "link": "https://www.gamesradar.com/games/baldur-s-gate/divinity-builds-on-baldurs-gate-3s-customizability-with-an-expanded-character-creator-if-you-want-to-customize-your-lizards-genitals-be-my-guest/",
+      "msg_id": 54,
+      "score": 5.89,
+      "cat": "Gaming",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "GamesRadar+"
+      ],
+      "sum": "",
+      "tags": "#Gaming #GamingNews"
+    }
+  ],
+  "seen_links": [
+    "https://www.pushsquare.com/news/2026/12/ps5-stock-is-so-scarce-sonys-now-taking-pre-orders-for-refurbished-units",
+    "https://www.ign.com/articles/sony-opens-refurbished-ps5-slim-model-bundles-for-pre-order-as-console-demand-soars",
+    "https://kotaku.com/refurbished-ps5s-are-so-hard-to-get-sony-is-making-people-pre-order-them-2001003422",
+    "https://www.gamesradar.com/games/rpg/divinity-makes-baldurs-gate-3-look-like-it-was-a-linear-game-larian-boss-swen-vincke-says-weve-never-done-something-like-this-before/",
+    "https://www.ign.com/articles/larian-studios-share-new-divinity-details-with-promises-that-it-will-be-even-more-massive-and-interactive-than-baldurs-gate-3",
+    "https://www.pcgamer.com/games/rpg/larians-making-big-improvements-to-divinitys-mocap-lighting-and-crowd-tech-its-night-and-day-from-what-we-had-on-baldurs-gate/",
+    "https://www.ign.com/articles/dispatch-season-2-confirmed-by-adhoc-studio-in-new-teaser-video",
+    "https://www.gematsu.com/2026/12/dispatch-season-2-announced",
+    "https://www.destructoid.com/thief-reign-of-ash-original-trilogy-creators-revive-franchise-2027/",
+    "https://www.pcgamer.com/games/strategy/thief-reign-of-ash-is-a-tactical-deckbuilding-spin-on-the-classic-stealth-series-from-some-of-its-original-creators/",
+    "https://www.rockpapershotgun.com/honking-geese-arent-the-only-danger-in-north-shore-an-atmospheric-coming-of-age-adventure-about-ice-skating-through-rural-canada",
+    "https://www.gematsu.com/2026/12/supernatural-ice-skating-adventure-game-north-shore-to-be-published-by-devolver-digital",
+    "https://www.gematsu.com/2026/12/rhythmic-color-matching-roguelite-game-huedini-to-be-published-by-devolver-digital",
+    "https://www.gematsu.com/2026/12/weird-physics-based-pool-game-snailshock-grand-supreme-tournament-to-be-published-by-devolver-digital",
+    "https://www.gematsu.com/2026/12/studio-ghibli-inspired-monster-hunting-cozy-soulslike-game-apomo-district-to-be-published-by-devolver-digital",
+    "https://www.gematsu.com/2026/12/match-3-mining-adventure-game-basalt-the-cursed-vein-to-be-published-by-devolver-digital",
+    "https://www.videogameschronicle.com/news/classic-ps1-shooter-alien-trilogy-is-getting-a-remaster-by-nightdive-studios/",
+    "https://www.pushsquare.com/news/2026/12/ps1-fps-alien-trilogy-revived-by-nightdive-for-ps5",
+    "https://www.rockpapershotgun.com/gaggles-of-geralts-can-grapple-in-a-pvp-arena-thanks-to-the-witcher-3-multiplayer-mods-latest-update-which-also-syncs-quests-for-co-op-parties",
+    "https://kotaku.com/dispatch-season-2-adhoc-confirmed-critical-role-steam-episodic-adventure-2001003451",
+    "https://www.pcgamer.com/games/adventure/dispatch-season-2-is-in-development-and-your-choices-from-season-1-will-matter/",
+    "https://www.pushsquare.com/news/2026/12/dispatch-season-2-now-official-in-the-early-stages-of-development",
+    "https://kotaku.com/unity-promises-ai-vibecoding-tools-that-would-let-anyone-make-a-game-without-even-booting-its-engine-2001003448",
+    "https://www.nintendolife.com/news/2026/12/resident-evil-requiems-dlc-expansion-is-progressing-smoothly",
+    "https://www.pcgamer.com/games/resident-evil/resident-evil-requiem-producer-confirms-that-development-is-proceeding-smoothly-for-its-upcoming-mystery-dlc/",
+    "https://www.rockpapershotgun.com/after-being-handed-halo-amid-xboxs-mass-cuts-activision-acquire-a-relatively-new-studio-to-work-on-the-shooter-series-next-entry",
+    "https://www.gematsu.com/2026/12/genshin-impact-version-version-7-3-update-the-world-she-loves-launches-december-16",
+    "https://www.destructoid.com/all-bazaar-peel-palooza-check-in-locations-in-petit-planet/",
+    "https://www.rockpapershotgun.com/how-a-keen-ear-helped-save-thief-the-dark-project-remastered-from-a-potential-copyright-showdown-with-silent-hill",
+    "https://www.nintendolife.com/news/2026/12/report-indicates-that-physical-switch-2-games-are-very-expensive-to-produce",
+    "https://www.polygon.com/best-marvel-games/",
+    "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy",
+    "https://www.gematsu.com/2026/12/marvels-wolverine-update-now-available-adds-new-suit-expanded-combat-options-permadeath-mode-and-more",
+    "https://www.eurogamer.net/play-games-on-lego-playstation-brickstation-kickstarter",
+    "https://www.polygon.com/batman-part-2-sebastian-stan-victor-zsasz/",
+    "https://www.rockpapershotgun.com/dawn-of-war-4-has-me-hankering-for-a-warhammer-40k-game-as-lop-sided-as-terrific-boardgame-root",
+    "https://www.gamesradar.com/games/mass-effect/quote-of-the-day-by-mass-effect-and-dragon-age-veteran-the-transition-from-2d-to-3d-was-a-tidal-wave-a-tsunami-through-the-industry/",
+    "https://kotaku.com/bioware-writer-reflects-on-mass-effect-and-dragon-ages-series-spanning-choices-and-consequences-its-a-deal-with-the-devil-2001003389",
+    "https://www.ign.com/articles/wow-forever-gets-pirate-raid-teaser-check-out-a-first-look",
+    "https://www.gamesradar.com/games/world-of-warcraft/world-of-warcraft-forever-unveils-surprise-new-pirate-raid-a-10-man-encounter-blizzards-keeping-quiet-about-for-now/",
+    "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-modder-uncovers-map-that-looks-just-like-liberty-city-hiding-in-a-minigame-building-up-dlc-hopes-thanks-to-the-absurd-level-of-detail-we-were-never-meant-to-see/",
+    "https://kotaku.com/game-informer-has-approached-gamestop-to-get-its-priceless-game-vault-back-the-concept-of-selling-its-contents-was-and-is-sacrilege-2001004207",
+    "https://www.gamespot.com/articles/game-informer-veterans-respond-to-gamestops-attempt-to-auction-off-vault/",
+    "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
+    "https://www.polygon.com/gta-6-audacity-papa-stock-location-how-to-start/",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-audacity-coin-dacity/",
+    "https://www.polygon.com/fortnite-new-treasure-hours-boosted-pirate-shop-token-dec-4/",
+    "https://www.polygon.com/fornite-treasure-hours-chapter-7-mini-season-c7ms/",
+    "https://www.ign.com/articles/fortnite-confirms-extended-treasure-hours-after-fans-campaign-for-the-pirate-token-at-seasons-end",
+    "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak",
+    "https://kotaku.com/eas-iron-man-trailer-was-supposed-to-be-in-the-game-awards-until-it-leaked-2001004231",
+    "https://www.ign.com/articles/carly-rae-jepsen-plays-gta-6-in-new-video-featuring-one-of-the-games-best-missions",
+    "https://kotaku.com/grand-theft-auto-6-gta-6-carly-rae-jepsen-run-away-with-me-video-playthrough-2001004238",
+    "https://www.ign.com/articles/arkham-horror-the-card-game-is-coming-to-pc-and-mac-in-2027",
+    "https://www.gamespot.com/articles/acclaimed-tabletop-co-op-card-game-arkham-horror-is-going-digital/",
+    "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in",
+    "https://www.nintendolife.com/news/2026/12/pokemon-winds-and-waves-starter-pokemon-plush-revealed-worldwide-release-confirmed",
+    "https://www.polygon.com/marvel-unlimited-shutting-down-end-date-november-2026/",
+    "https://www.polygon.com/fantasy-books-with-the-most-expansive-worldbuilding/",
+    "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today",
+    "https://www.gamesradar.com/games/jrpg/square-enix-hears-your-demands-for-more-classic-jrpgs-i-see-the-many-expectations-that-people-have-been-voicing/",
+    "https://www.gamesradar.com/games/survival/the-game-that-saw-palworlds-pokemon-like-monsters-and-said-hold-my-beer-reveals-its-most-blatant-creature-clone-yet-literally-just-sekhmet/",
+    "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-411",
+    "https://www.pushsquare.com/news/2026/12/talking-point-what-are-you-playing-this-weekend-issue-661",
+    "https://www.polygon.com/the-best-doctor-who-christmas-specials-ranked/",
+    "https://www.destructoid.com/best-hugo-build-in-hunger/",
+    "https://www.polygon.com/ridley-scott-raised-by-wolves-hbo-peak-scifi/",
+    "https://www.gamesradar.com/tabletop-gaming/kill-team-armageddon-review/",
+    "https://www.polygon.com/violent-night-2-joey-pants-interview/",
+    "https://www.rockpapershotgun.com/thousand-hells-is-this-years-most-charming-storyteller-with-a-bottomless-bag-of-twists",
+    "https://www.purexbox.com/news/2026/12/these-30plus-games-are-coming-to-xbox-next-week-december-7-11",
+    "https://www.gamesradar.com/games/baldur-s-gate/divinity-builds-on-baldurs-gate-3s-customizability-with-an-expanded-character-creator-if-you-want-to-customize-your-lizards-genitals-be-my-guest/"
+  ],
+  "done": {
+    "poll": "2026-12-04",
+    "digest": "2026-12-04"
+  }
+}

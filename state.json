@@ -1,0 +1,5765 @@
+{
+  "posted": [
+    {
+      "t": 1796317810,
+      "tokens": [
+        "nvidia",
+        "huang",
+        "testifies",
+        "senate",
+        "hearing",
+        "read",
+        "ceo",
+        "jensen",
+        "opening",
+        "statement",
+        "public",
+        "suspected",
+        "chinese",
+        "spy",
+        "top",
+        "headlines"
+      ],
+      "ents": [
+        "nvidia",
+        "huang",
+        "ceo",
+        "jensen",
+        "chinese"
+      ],
+      "title": "Read Nvidia CEO Jensen Huang's opening statement to the Senate",
+      "link": "https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/",
+      "msg_id": 5,
+      "score": 15.41,
+      "cat": "Politics",
+      "sources": 4
+    },
+    {
+      "t": 1796317829,
+      "tokens": [
+        "fort",
+        "hood",
+        "shooter",
+        "nidal",
+        "hasan",
+        "set",
+        "executed",
+        "saturday",
+        "firing",
+        "squad",
+        "army"
+      ],
+      "ents": [
+        "hood",
+        "shooter",
+        "nidal",
+        "hasan",
+        "set",
+        "executed",
+        "saturday",
+        "firing",
+        "squad",
+        "army"
+      ],
+      "title": "Fort Hood shooter to be executed Saturday, Army says",
+      "link": "https://www.cbsnews.com/news/fort-hood-shooter-nidal-hasan-execution-firing-squad-appeals-court/",
+      "msg_id": 6,
+      "score": 11.28,
+      "cat": "Defense",
+      "sources": 3
+    },
+    {
+      "t": 1796318104,
+      "tokens": [
+        "case",
+        "justice",
+        "amy",
+        "coney",
+        "barrett",
+        "emerges",
+        "pivotal",
+        "figure"
+      ],
+      "ents": [
+        "case",
+        "justice",
+        "amy",
+        "coney",
+        "barrett",
+        "emerges",
+        "pivotal",
+        "figure"
+      ],
+      "title": "In AR-15 Case, Justice Amy Coney Barrett Emerges as Pivotal Figure",
+      "link": "https://www.nytimes.com/2026/12/03/us/politics/the-docket-barrett-guns.html",
+      "msg_id": 7,
+      "score": 6.39,
+      "cat": "Politics",
+      "sources": 1
+    },
+    {
+      "t": 1796319005,
+      "tokens": [
+        "unemployment",
+        "claims",
+        "tumble",
+        "181",
+        "000",
+        "lowest",
+        "since",
+        "1969",
+        "layoffs",
+        "remain",
+        "scarce"
+      ],
+      "ents": [
+
+      ],
+      "title": "U.S. unemployment claims tumble to 181,000, lowest since 1969 as layoffs remain scarce",
+      "link": "https://www.pbs.org/newshour/economy/u-s-unemployment-claims-tumble-to-181000-lowest-since-1969-as-layoffs-remain-scarce",
+      "msg_id": 8,
+      "score": 9.4,
+      "cat": "Economy",
+      "sources": 2
+    },
+    {
+      "t": 1796319906,
+      "tokens": [
+        "nancy",
+        "guthrie",
+        "email",
+        "reportedly",
+        "promises",
+        "significant",
+        "information",
+        "michael",
+        "ruiz",
+        "tmz",
+        "calls",
+        "note",
+        "sender",
+        "claim",
+        "abduction"
+      ],
+      "ents": [
+        "nancy",
+        "guthrie",
+        "ruiz",
+        "tmz"
+      ],
+      "title": "MICHAEL RUIZ: TMZ calls out Nancy Guthrie note sender's new claim of 'significant information' on abduction",
+      "link": "https://www.foxnews.com/us/michael-ruiz-tmz-calls-out-nancy-guthrie-note-sender-new-claim-significant-information-abduction",
+      "msg_id": 9,
+      "score": 9.32,
+      "cat": "Crime",
+      "sources": 2
+    },
+    {
+      "t": 1796320807,
+      "tokens": [
+        "under",
+        "scrutiny",
+        "smithsonian",
+        "announces",
+        "director",
+        "african",
+        "american",
+        "museum",
+        "shanita",
+        "brackett",
+        "named"
+      ],
+      "ents": [
+        "smithsonian",
+        "african",
+        "brackett"
+      ],
+      "title": "Under scrutiny, Smithsonian announces new director of African American museum",
+      "link": "https://www.npr.org/2026/12/03/nx-s1-6063558/smithsonian-african-american-museum",
+      "msg_id": 10,
+      "score": 9.4,
+      "cat": "USA",
+      "sources": 2
+    },
+    {
+      "t": 1796321704,
+      "tokens": [
+        "trump",
+        "jeffries",
+        "talk",
+        "health",
+        "care",
+        "immigration",
+        "cordial",
+        "call"
+      ],
+      "ents": [
+        "jeffries",
+        "talk",
+        "health",
+        "care",
+        "immigration",
+        "cordial",
+        "call"
+      ],
+      "title": "Trump and Jeffries Talk Health Care and Immigration in Cordial Call",
+      "link": "https://www.nytimes.com/2026/12/03/us/politics/trump-jeffries-call.html",
+      "msg_id": 12,
+      "score": 6.45,
+      "cat": "Politics",
+      "sources": 1
+    },
+    {
+      "t": 1796322608,
+      "tokens": [
+        "trump",
+        "administration",
+        "wades",
+        "legal",
+        "fight",
+        "nyc",
+        "pied",
+        "terre",
+        "tax"
+      ],
+      "ents": [
+        "nyc"
+      ],
+      "title": "Trump administration wades into legal fight over NYC's pied-à-terre tax",
+      "link": "https://abcnews.com/US/wireStory/trump-administration-wades-legal-fight-nycs-pied-terre-138641566",
+      "msg_id": 13,
+      "score": 6.41,
+      "cat": "Politics",
+      "sources": 1
+    },
+    {
+      "t": 1796323619,
+      "tokens": [
+        "senate",
+        "banking",
+        "committee",
+        "authorizes",
+        "subpoena",
+        "howard",
+        "lutnick",
+        "panel",
+        "moves"
+      ],
+      "ents": [
+        "banking",
+        "committee",
+        "howard",
+        "lutnick"
+      ],
+      "title": "Senate Banking panel moves to subpoena Lutnick",
+      "link": "https://thehill.com/homenews/senate/6257476-senate-banking-subpoena-howard-lutnick/",
+      "msg_id": 14,
+      "score": 9.43,
+      "cat": "Politics",
+      "sources": 2
+    },
+    {
+      "t": 1796324598,
+      "tokens": [
+        "california",
+        "attorney",
+        "general",
+        "won",
+        "defend",
+        "state",
+        "death",
+        "penalty",
+        "law"
+      ],
+      "ents": [
+        "attorney",
+        "general",
+        "won’t",
+        "defend",
+        "state",
+        "death",
+        "penalty",
+        "law"
+      ],
+      "title": "California’s Attorney General Won’t Defend the State’s Death Penalty Law",
+      "link": "https://www.nytimes.com/2026/12/03/us/california-death-penalty-rob-bonta.html",
+      "msg_id": 15,
+      "score": 6.48,
+      "cat": "USA",
+      "sources": 1
+    },
+    {
+      "t": 1796324945,
+      "tokens": [
+        "oregon",
+        "supreme",
+        "court",
+        "upholds",
+        "limits",
+        "gun",
+        "magazine",
+        "capacity"
+      ],
+      "ents": [
+        "upholds",
+        "limits",
+        "gun",
+        "magazine",
+        "capacity"
+      ],
+      "title": "Oregon Supreme Court Upholds Limits on Gun Magazine Capacity",
+      "link": "https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html",
+      "msg_id": 16,
+      "score": 6.34,
+      "cat": "Politics",
+      "sources": 1
+    },
+    {
+      "t": 1796326018,
+      "tokens": [
+        "education",
+        "department",
+        "rescinds",
+        "118",
+        "outdated",
+        "memos",
+        "including",
+        "title",
+        "guidance"
+      ],
+      "ents": [
+        "department",
+        "title"
+      ],
+      "title": "Education Department rescinds 118 'outdated' memos, including Title IX guidance",
+      "link": "https://thehill.com/homenews/education/6257619-education-department-title-ix-dei/",
+      "msg_id": 17,
+      "score": 6.31,
+      "cat": "Politics",
+      "sources": 1
+    },
+    {
+      "t": 1796327292,
+      "tokens": [
+        "telegram",
+        "announcing",
+        "pearl",
+        "harbor",
+        "attack",
+        "recovered",
+        "later"
+      ],
+      "ents": [
+        "pearl",
+        "harbor"
+      ],
+      "title": "Telegram announcing Pearl Harbor attack recovered 85 years later",
+      "link": "https://www.cbsnews.com/news/pearl-harbor-telegram-alert-recovered-display-national-archives/",
+      "msg_id": 18,
+      "score": 6.47,
+      "cat": "USA",
+      "sources": 1
+    },
+    {
+      "t": 1796330068,
+      "tokens": [
+        "nsa",
+        "urges",
+        "tech",
+        "industry",
+        "prep",
+        "post",
+        "quantum",
+        "security",
+        "threats"
+      ],
+      "ents": [
+
+      ],
+      "title": "NSA urges tech industry to prep for \"post-quantum\" security threats",
+      "link": "https://www.cbsnews.com/news/nsa-post-quantum-security-ai-quantum-computing/",
+      "msg_id": 19,
+      "score": 6.5,
+      "cat": "Tech",
+      "sources": 1
+    },
+    {
+      "t": 1796330374,
+      "tokens": [
+        "trump",
+        "signs",
+        "bipartisan",
+        "bill",
+        "aimed",
+        "boosting",
+        "energy",
+        "projects"
+      ],
+      "ents": [
+
+      ],
+      "title": "Trump signs bipartisan bill aimed at boosting energy projects",
+      "link": "https://www.cbsnews.com/news/trump-signs-bipartisan-permitting-reform-bill-energy-projects-baaja/",
+      "msg_id": 20,
+      "score": 6.25,
+      "cat": "Politics",
+      "sources": 1
+    },
+    {
+      "t": 1796330680,
+      "tokens": [
+        "feel",
+        "betrayed",
+        "native",
+        "americans",
+        "see",
+        "permitting",
+        "bill",
+        "affront"
+      ],
+      "ents": [
+        "feel",
+        "betrayed’",
+        "native",
+        "see",
+        "permitting",
+        "bill",
+        "affront"
+      ],
+      "title": "‘We Feel Betrayed’: Native Americans See Permitting Bill as an Affront",
+      "link": "https://www.nytimes.com/2026/12/03/us/politics/native-americans-permitting-reform-law.html",
+      "msg_id": 21,
+      "score": 6.44,
+      "cat": "Politics",
+      "sources": 1
+    },
+    {
+      "t": 1796330985,
+      "tokens": [
+        "warren",
+        "declines",
+        "shake",
+        "hands",
+        "huang",
+        "hearing"
+      ],
+      "ents": [
+        "huang"
+      ],
+      "title": "Warren declines to shake hands with Huang after hearing",
+      "link": "https://thehill.com/homenews/senate/6257871-warren-nvidia-huang-handshake/",
+      "msg_id": 22,
+      "score": 6.27,
+      "cat": "Politics",
+      "sources": 1
+    },
+    {
+      "t": 1796331292,
+      "tokens": [
+        "trump",
+        "set",
+        "announce",
+        "pardons",
+        "sources",
+        "say"
+      ],
+      "ents": [
+
+      ],
+      "title": "Trump set to announce more than 60 pardons, sources say",
+      "link": "https://www.cbsnews.com/news/trump-to-announce-new-pardons/",
+      "msg_id": 23,
+      "score": 6.47,
+      "cat": "Politics",
+      "sources": 1
+    },
+    {
+      "t": 1796331599,
+      "tokens": [
+        "democrat",
+        "flips",
+        "york",
+        "state",
+        "senate",
+        "seat",
+        "recount",
+        "confirms"
+      ],
+      "ents": [
+        "york"
+      ],
+      "title": "Democrat flips New York state Senate seat, recount confirms",
+      "link": "https://thehill.com/homenews/campaign/6257877-democrat-unseats-republican-ny-senate/",
+      "msg_id": 24,
+      "score": 6.15,
+      "cat": "Politics",
+      "sources": 1
+    },
+    {
+      "t": 1796331905,
+      "tokens": [
+        "pennsylvania",
+        "drop",
+        "state",
+        "charges",
+        "against",
+        "alleged",
+        "penn",
+        "fraternity",
+        "cocaine",
+        "ringleader",
+        "drops",
+        "suspect",
+        "federal",
+        "prosecutors",
+        "take"
+      ],
+      "ents": [
+        "penn",
+        "state"
+      ],
+      "title": "Pennsylvania to drop state charges against alleged Penn State fraternity cocaine ringleader",
+      "link": "https://thehill.com/homenews/state-watch/6257057-pennsylvania-charges-withdrawal-agostino-abbatiello-penn-state-frat-cocaine-ring/",
+      "msg_id": 25,
+      "score": 8.56,
+      "cat": "USA",
+      "sources": 2
+    },
+    {
+      "t": 1796333266,
+      "tokens": [
+        "nevada",
+        "governor",
+        "elect",
+        "pay",
+        "000",
+        "fine",
+        "ethics",
+        "violations"
+      ],
+      "ents": [
+
+      ],
+      "title": "Nevada governor-elect to pay $10,000 fine for ethics violations",
+      "link": "https://thehill.com/homenews/state-watch/6258112-nevada-gov-aaron-ford-fine/",
+      "msg_id": 26,
+      "score": 6.42,
+      "cat": "Politics",
+      "sources": 1
+    },
+    {
+      "t": 1796339460,
+      "tokens": [
+        "mississippi",
+        "republicans",
+        "approve",
+        "redrawn",
+        "state",
+        "supreme",
+        "court",
+        "map",
+        "gop",
+        "friendly",
+        "heads",
+        "governor",
+        "desk",
+        "signature"
+      ],
+      "ents": [
+        "approve",
+        "redrawn",
+        "state",
+        "map",
+        "mississippi"
+      ],
+      "title": "GOP-friendly state Supreme Court map in Mississippi heads to governor's desk for signature ",
+      "link": "https://thehill.com/homenews/state-watch/6258292-mississippi-legislature-approves-new-map/",
+      "msg_id": 28,
+      "score": 9.42,
+      "cat": "Politics",
+      "sources": 2
+    },
+    {
+      "t": 1796347345,
+      "tokens": [
+        "minnesota",
+        "jake",
+        "johnson",
+        "becomes",
+        "260th",
+        "house",
+        "democrat",
+        "recount",
+        "confirms",
+        "victory",
+        "democrats",
+        "reach",
+        "260",
+        "seats",
+        "wins",
+        "pushing",
+        "party",
+        "majority"
+      ],
+      "ents": [
+        "jake",
+        "johnson",
+        "reach",
+        "seats",
+        "wins",
+        "minnesota",
+        "recount"
+      ],
+      "title": "Minnesota’s Jake Johnson becomes the 260th House Democrat after recount confirms his victory",
+      "link": "https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813",
+      "msg_id": 29,
+      "score": 12.37,
+      "cat": "Politics",
+      "sources": 3
+    },
+    {
+      "t": 1796353934,
+      "tokens": [
+        "washington",
+        "judge",
+        "pauses",
+        "state",
+        "ban",
+        "transgender",
+        "athletes",
+        "girls",
+        "sports",
+        "minute",
+        "blocks",
+        "now"
+      ],
+      "ents": [
+        "blocks",
+        "washington",
+        "state",
+        "transgender",
+        "sports",
+        "ban",
+        "now"
+      ],
+      "title": "Washington judge halts new ban on transgender girls from girls school sports",
+      "link": "https://www.pbs.org/newshour/politics/washington-judge-halts-new-ban-on-transgender-girls-from-girls-school-sports",
+      "msg_id": 31,
+      "score": 11.64,
+      "cat": "Politics",
+      "sources": 3
+    },
+    {
+      "t": 1796356355,
+      "tokens": [
+        "judge",
+        "orders",
+        "ice",
+        "release",
+        "princeton",
+        "student",
+        "pending",
+        "asylum",
+        "claim",
+        "immediate",
+        "detained"
+      ],
+      "ents": [
+        "ice",
+        "princeton"
+      ],
+      "title": "Judge orders immediate release of Princeton student detained by ICE",
+      "link": "https://www.cbsnews.com/news/eva-yi-xie-release-princeton-student-detained-ice/",
+      "msg_id": 32,
+      "score": 8.9,
+      "cat": "Immigration",
+      "sources": 2
+    },
+    {
+      "t": 1796358579,
+      "tokens": [
+        "three",
+        "north",
+        "carolina",
+        "men",
+        "charged",
+        "abusing",
+        "killing",
+        "bears",
+        "father",
+        "sons",
+        "accused",
+        "luring",
+        "illegally",
+        "dozens"
+      ],
+      "ents": [
+        "north",
+        "carolina",
+        "men",
+        "charged",
+        "abusing",
+        "killing",
+        "bears"
+      ],
+      "title": "North Carolina father and sons accused of luring and illegally killing dozens of bears",
+      "link": "https://www.nbcnews.com/news/us-news/north-carolina-father-sons-accused-luring-illegally-killing-dozens-bla-rcna612735",
+      "msg_id": 33,
+      "score": 9.24,
+      "cat": "Crime",
+      "sources": 2
+    },
+    {
+      "t": 1796362773,
+      "tokens": [
+        "trump",
+        "east",
+        "potomac",
+        "park",
+        "golf",
+        "course",
+        "plan",
+        "approved",
+        "despite",
+        "overwhelming",
+        "public",
+        "opposition",
+        "panel",
+        "advances",
+        "sculpture",
+        "garden",
+        "site",
+        "parks"
+      ],
+      "ents": [
+        "east",
+        "potomac",
+        "park",
+        "advances",
+        "golf",
+        "course",
+        "sculpture",
+        "garden",
+        "site",
+        "parks"
+      ],
+      "title": "Panel Advances Trump Golf Course and Sculpture Garden Site for Potomac Parks",
+      "link": "https://www.nytimes.com/2026/12/03/us/politics/trump-golf-course-sculpture-garden-potomac-parks.html",
+      "msg_id": 34,
+      "score": 8.82,
+      "cat": "Politics",
+      "sources": 2
+    },
+    {
+      "t": 1796366367,
+      "tokens": [
+        "ice",
+        "arrests",
+        "canadian",
+        "man",
+        "rafted",
+        "river",
+        "during",
+        "storm"
+      ],
+      "ents": [
+        "arrests",
+        "canadian",
+        "man",
+        "rafted",
+        "river",
+        "during",
+        "storm"
+      ],
+      "title": "ICE Arrests Canadian Man Who Rafted Down L.A. River During Storm",
+      "link": "https://www.nytimes.com/2026/12/04/us/la-river-rafter-storm-ice.html",
+      "msg_id": 35,
+      "score": 5.8,
+      "cat": "Immigration",
+      "sources": 1
+    },
+    {
+      "t": 1796369907,
+      "tokens": [
+        "moscow",
+        "demands",
+        "journalist",
+        "release",
+        "ice",
+        "custody",
+        "dhs",
+        "shouldn",
+        "admitted"
+      ],
+      "ents": [
+        "ice",
+        "dhs"
+      ],
+      "title": "Moscow demands journalist’s release from ICE custody. DHS says he shouldn’t have been admitted to U.S.",
+      "link": "https://www.nbcnews.com/world/russia/moscow-demands-journalists-release-ice-custody-dhs-says-shouldnt-admit-rcna612744",
+      "msg_id": 36,
+      "score": 9.37,
+      "cat": "Immigration",
+      "sources": 2
+    },
+    {
+      "t": 1796370194,
+      "tokens": [
+        "judge",
+        "extends",
+        "block",
+        "arch",
+        "siding",
+        "veterans",
+        "kennedy",
+        "family"
+      ],
+      "ents": [
+        "kennedy"
+      ],
+      "title": "Judge extends block on arch, siding with veterans and Kennedy family",
+      "link": "https://www.cbsnews.com/news/judge-extends-block-trump-triumphal-arch-veterans-kennedy-family/",
+      "msg_id": 37,
+      "score": 6.46,
+      "cat": "Politics",
+      "sources": 1
+    },
+    {
+      "t": 1796370515,
+      "tokens": [
+        "trump",
+        "promenade",
+        "may",
+        "agenda",
+        "dec",
+        "meeting",
+        "official"
+      ],
+      "ents": [
+        "dec"
+      ],
+      "title": "'Trump promenade' may be on agenda for Dec. 31 meeting, official says",
+      "link": "https://abcnews.com/US/wireStory/trump-promenade-agenda-dec-31-meeting-official-138649708",
+      "msg_id": 38,
+      "score": 6.31,
+      "cat": "Politics",
+      "sources": 1
+    },
+    {
+      "t": 1796370822,
+      "tokens": [
+        "trump",
+        "administration",
+        "investigating",
+        "colleges",
+        "affinity",
+        "housing",
+        "based",
+        "race"
+      ],
+      "ents": [
+
+      ],
+      "title": "Trump administration is investigating 28 US colleges over 'affinity' housing based on race",
+      "link": "https://abcnews.com/US/wireStory/trump-administration-investigating-28-us-colleges-affinity-housing-138651283",
+      "msg_id": 39,
+      "score": 6.26,
+      "cat": "Politics",
+      "sources": 1
+    },
+    {
+      "t": 1796371128,
+      "tokens": [
+        "second",
+        "federal",
+        "judge",
+        "blocks",
+        "trump",
+        "proposed",
+        "arch"
+      ],
+      "ents": [
+        "trump"
+      ],
+      "title": "Second federal judge blocks Trump's proposed arch",
+      "link": "https://abcnews.com/US/wireStory/federal-judge-blocks-trumps-proposed-arch-adding-barrier-138657549",
+      "msg_id": 40,
+      "score": 6.46,
+      "cat": "Politics",
+      "sources": 1
+    },
+    {
+      "t": 1796371434,
+      "tokens": [
+        "soldiers",
+        "accounts",
+        "contradict",
+        "army",
+        "finding",
+        "made",
+        "every",
+        "effort",
+        "deter",
+        "iranian",
+        "strike"
+      ],
+      "ents": [
+        "army",
+        "iranian"
+      ],
+      "title": "US soldiers' accounts contradict Army's finding that it made 'every effort' to deter Iranian strike",
+      "link": "https://abcnews.com/US/wireStory/us-soldiers-accounts-contradict-armys-finding-made-effort-138651613",
+      "msg_id": 42,
+      "score": 6.17,
+      "cat": "Defense",
+      "sources": 1
+    },
+    {
+      "t": 1796371685,
+      "tokens": [
+        "trump",
+        "heads",
+        "arizona",
+        "highlight",
+        "jobs",
+        "tied",
+        "boom",
+        "week",
+        "bruising",
+        "nvidia",
+        "headlines"
+      ],
+      "ents": [
+        "arizona",
+        "nvidia"
+      ],
+      "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines",
+      "link": "https://abcnews.com/US/wireStory/trump-heads-arizona-highlight-jobs-tied-ai-boom-138656587",
+      "msg_id": 43,
+      "score": 6.08,
+      "cat": "Politics",
+      "sources": 1
+    },
+    {
+      "t": 1796372042,
+      "tokens": [
+        "head",
+        "nobel",
+        "peace",
+        "prize",
+        "committee",
+        "won",
+        "get",
+        "second",
+        "term",
+        "rare",
+        "move"
+      ],
+      "ents": [
+        "nobel",
+        "peace",
+        "prize"
+      ],
+      "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
+      "msg_id": 44,
+      "score": 5.99,
+      "cat": "Politics",
+      "sources": 1
+    },
+    {
+      "t": 1796372350,
+      "tokens": [
+        "husband",
+        "former",
+        "laws",
+        "hong",
+        "kong",
+        "socialite",
+        "abby",
+        "choi",
+        "found",
+        "guilty",
+        "murder"
+      ],
+      "ents": [
+        "hong",
+        "kong",
+        "abby",
+        "choi"
+      ],
+      "title": "Ex-husband and former in-laws of Hong Kong socialite Abby Choi found guilty of murder",
+      "link": "https://abcnews.com/US/wireStory/husband-former-laws-hong-kong-socialite-abby-choi-138655459",
+      "msg_id": 45,
+      "score": 5.85,
+      "cat": "Crime",
+      "sources": 1
+    },
+    {
+      "t": 1796372656,
+      "tokens": [
+        "growing",
+        "hoc",
+        "bike",
+        "movement",
+        "giving",
+        "bikes",
+        "reshaping",
+        "america",
+        "culture"
+      ],
+      "ents": [
+        "america"
+      ],
+      "title": "A growing ad hoc bike movement is giving out bikes and reshaping America's bike culture",
+      "link": "https://abcnews.com/US/wireStory/growing-ad-hoc-bike-movement-giving-bikes-reshaping-138655997",
+      "msg_id": 46,
+      "score": 5.78,
+      "cat": "USA",
+      "sources": 1
+    },
+    {
+      "t": 1796372964,
+      "tokens": [
+        "warren",
+        "huang",
+        "answers",
+        "hearing",
+        "don",
+        "let",
+        "him",
+        "hook"
+      ],
+      "ents": [
+        "huang"
+      ],
+      "title": "Warren: Huang's answers in hearing don’t let him 'off the hook'",
+      "link": "https://thehill.com/homenews/senate/6258788-jensen-huang-warren-banking-hearing/",
+      "msg_id": 47,
+      "score": 4.23,
+      "cat": "Politics",
+      "sources": 1
+    },
+    {
+      "t": 1796373269,
+      "tokens": [
+        "trump",
+        "super",
+        "pac",
+        "spent",
+        "nearly",
+        "all",
+        "cash",
+        "471",
+        "million",
+        "midterm",
+        "losses"
+      ],
+      "ents": [
+        "super",
+        "pac",
+        "spent",
+        "nearly",
+        "all",
+        "cash",
+        "million",
+        "midterm",
+        "losses"
+      ],
+      "title": "Trump’s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses",
+      "link": "https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html",
+      "msg_id": 48,
+      "score": 4.11,
+      "cat": "Politics",
+      "sources": 1
+    },
+    {
+      "t": 1796373576,
+      "tokens": [
+        "huang",
+        "security",
+        "clearance",
+        "did",
+        "affair"
+      ],
+      "ents": [
+        "security",
+        "clearance",
+        "did",
+        "affair"
+      ],
+      "title": "Huang Says He Had Security Clearance but Did Not Report His Affair",
+      "link": "https://www.nytimes.com/2026/12/03/us/politics/jensen-huang-security-clearance-testimony.html",
+      "msg_id": 49,
+      "score": 3.66,
+      "cat": "Tech",
+      "sources": 1
+    },
+    {
+      "t": 1796373883,
+      "tokens": [
+        "250",
+        "later",
+        "dedicated",
+        "reenactors",
+        "all",
+        "corners",
+        "face",
+        "american",
+        "revolution"
+      ],
+      "ents": [
+        "revolution"
+      ],
+      "title": "250 years later, dedicated reenactors from all corners are the face of the American Revolution",
+      "link": "https://abcnews.com/US/wireStory/250-years-dedicated-reenactors-corners-face-american-revolution-138632025",
+      "msg_id": 50,
+      "score": 3.5,
+      "cat": "USA",
+      "sources": 1
+    },
+    {
+      "t": 1796374192,
+      "tokens": [
+        "democrats",
+        "flipped",
+        "house",
+        "seats",
+        "here",
+        "breakdown"
+      ],
+      "ents": [
+        "here"
+      ],
+      "title": "Democrats have flipped 49 House seats. Here's the breakdown.",
+      "link": "https://www.cbsnews.com/news/house-districts-flipped-2026-midterm-elections/",
+      "msg_id": 51,
+      "score": 3.5,
+      "cat": "Politics",
+      "sources": 1
+    },
+    {
+      "t": 1796374498,
+      "tokens": [
+        "justice",
+        "dept",
+        "seeks",
+        "revise",
+        "rule",
+        "shielding",
+        "reporters",
+        "leak",
+        "cases"
+      ],
+      "ents": [
+        "dept",
+        "seeks",
+        "revise",
+        "rule",
+        "shielding",
+        "reporters",
+        "leak",
+        "cases"
+      ],
+      "title": "Justice Dept. Seeks to Revise Rule Shielding Reporters in Leak Cases",
+      "link": "https://www.nytimes.com/2026/12/03/us/reporters-leaks-law-trump-doj.html",
+      "msg_id": 52,
+      "score": 3.5,
+      "cat": "Politics",
+      "sources": 1
+    },
+    {
+      "t": 1796374804,
+      "tokens": [
+        "military",
+        "leaders",
+        "press",
+        "congress",
+        "pass",
+        "ndaa"
+      ],
+      "ents": [
+        "ndaa"
+      ],
+      "title": "US military leaders press Congress to pass NDAA ",
+      "link": "https://thehill.com/newsletters/defense-national-security/6258668-us-military-leaders-press-congress-to-pass-ndaa/",
+      "msg_id": 53,
+      "score": 3.5,
+      "cat": "Politics",
+      "sources": 1
+    },
+    {
+      "t": 1796375110,
+      "tokens": [
+        "newly",
+        "graduated",
+        "washington",
+        "state",
+        "deputy",
+        "charged",
+        "reckless",
+        "driving"
+      ],
+      "ents": [
+        "graduated",
+        "washington",
+        "state",
+        "deputy",
+        "charged",
+        "reckless",
+        "driving"
+      ],
+      "title": "Newly Graduated Washington State Deputy Charged With Reckless Driving",
+      "link": "https://www.nytimes.com/2026/12/03/us/washington-correction-deputy-fired-reckless-driving.html",
+      "msg_id": 54,
+      "score": 3.5,
+      "cat": "Crime",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NYT"
+      ],
+      "sum": "Hours after graduating, the man was still in uniform as a corrections deputy in Thurston County, Wash., when he was spotted speeding into oncoming traffic.",
+      "tags": "#Crime #USNews"
+    },
+    {
+      "t": 1796375416,
+      "tokens": [
+        "hundreds",
+        "animals",
+        "found",
+        "dead",
+        "flooded",
+        "southern",
+        "california",
+        "ranch"
+      ],
+      "ents": [
+        "animals",
+        "found",
+        "dead",
+        "flooded",
+        "southern",
+        "california",
+        "ranch"
+      ],
+      "title": "Hundreds of Animals Found Dead at Flooded Southern California Ranch",
+      "link": "https://www.nytimes.com/2026/12/03/us/california-ranch-animals-dead-storm.html",
+      "msg_id": 55,
+      "score": 3.5,
+      "cat": "Weather",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NYT"
+      ],
+      "sum": "The ranch, in a suburb of Ventura County, was inundated by floodwaters on Tuesday when a nearby levee breached, local officials said.",
+      "tags": "#Weather #USNews #California"
+    },
+    {
+      "t": 1796375723,
+      "tokens": [
+        "ice",
+        "arrests",
+        "canadian",
+        "streamer",
+        "went",
+        "viral",
+        "rafting",
+        "through",
+        "floodwaters"
+      ],
+      "ents": [
+        "canadian"
+      ],
+      "title": "ICE arrests Canadian streamer who went viral for rafting through LA floodwaters",
+      "link": "https://www.foxnews.com/us/ice-arrests-canadian-streamer-went-viral-rafting-la-floodwaters",
+      "msg_id": 56,
+      "score": 3.5,
+      "cat": "Immigration",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Fox News"
+      ],
+      "sum": "SolJakey, the livestreamer who rafted the flooded Los Angeles River, was arrested by ICE after overstaying his visit as a Canadian national, DHS says.",
+      "tags": "#Immigration #USNews"
+    },
+    {
+      "t": 1796376031,
+      "tokens": [
+        "former",
+        "nasa",
+        "contractor",
+        "admits",
+        "stealing",
+        "lunar",
+        "rover",
+        "wheel",
+        "listing",
+        "facebook",
+        "marketplace"
+      ],
+      "ents": [
+        "nasa",
+        "facebook",
+        "marketplace"
+      ],
+      "title": "Former NASA contractor admits to stealing lunar rover wheel and listing it on Facebook Marketplace",
+      "link": "https://abcnews.com/US/wireStory/former-nasa-contractor-admits-stealing-lunar-rover-wheel-138645331",
+      "msg_id": 57,
+      "score": 3.0,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "ABC News"
+      ],
+      "sum": "Authorities said Thursday that a former NASA contractor admitted to stealing a lunar rover wheel and listing it on Facebook Marketplace",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796377248,
+      "tokens": [
+        "woman",
+        "detained",
+        "along",
+        "father",
+        "ice",
+        "seattle",
+        "airport",
+        "details",
+        "confrontation"
+      ],
+      "ents": [
+        "ice",
+        "seattle"
+      ],
+      "title": "Woman detained along with her father by ICE at Seattle airport details the confrontation",
+      "link": "https://abcnews.com/US/wireStory/woman-detained-father-ice-seattle-airport-details-confrontation-138653942",
+      "msg_id": 58,
+      "score": 5.34,
+      "cat": "Immigration",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "ABC News"
+      ],
+      "sum": "A woman detained with her father by immigration agents in a chaotic scene on a jet bridge at Seattle's airport says in a court declaration that her family had noticed that two men in regular clothes appeared to be tailing them through the terminal",
+      "tags": "#Immigration #USNews"
+    },
+    {
+      "t": 1796377865,
+      "tokens": [
+        "still",
+        "hasn",
+        "agreed",
+        "next",
+        "secretary",
+        "general",
+        "dec",
+        "deadline",
+        "nears"
+      ],
+      "ents": [
+        "dec"
+      ],
+      "title": "UN still hasn't agreed on its next secretary-general as Dec. 31 deadline nears",
+      "link": "https://abcnews.com/US/wireStory/agreed-secretary-general-dec-31-deadline-nears-138656632",
+      "msg_id": 59,
+      "score": 4.72,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "ABC News"
+      ],
+      "sum": "December has arrived, and the U.N. Security Council still cannot agree on a successor to Secretary-General Ant&oacute;nio Guterres",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796378171,
+      "tokens": [
+        "lawmakers",
+        "argue",
+        "executive",
+        "order",
+        "contractors",
+        "runs",
+        "afoul",
+        "laws",
+        "protecting",
+        "congressional",
+        "probes"
+      ],
+      "ents": [
+
+      ],
+      "title": "Lawmakers argue executive order on contractors runs afoul of laws protecting congressional probes",
+      "link": "https://thehill.com/homenews/house/6258472-lawmakers-trump-executive-order-contractors-rico/",
+      "msg_id": 60,
+      "score": 6.41,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "Congressional investigators argue a recent executive order instructing government contractors to first consult the White House before complying with lawmakers’ probes could violate the law and even a little-known component of the federal racketeering statute.",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796378781,
+      "tokens": [
+        "subpoena",
+        "suggests",
+        "prosecutors",
+        "investigating",
+        "ilhan",
+        "omar",
+        "husband"
+      ],
+      "ents": [
+        "suggests",
+        "prosecutors",
+        "investigating",
+        "ilhan",
+        "omar",
+        "husband"
+      ],
+      "title": "Subpoena Suggests Prosecutors Are Investigating Ilhan Omar’s Husband",
+      "link": "https://www.nytimes.com/2026/12/04/us/ilhan-omar-husband-investigation-cannabis.html",
+      "msg_id": 61,
+      "score": 6.47,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NYT"
+      ],
+      "sum": "A subpoena shows that federal investigators are scrutinizing a lawsuit involving the Minnesota Democrat’s husband, Tim Mynett, and a cannabis venture.",
+      "tags": "#Politics #USNews"
+    },
+    {
+      "t": 1796379095,
+      "tokens": [
+        "dark",
+        "money",
+        "sly",
+        "tricks",
+        "everywhere",
+        "final",
+        "days",
+        "midterms"
+      ],
+      "ents": [
+        "money",
+        "sly",
+        "tricks",
+        "everywhere",
+        "final",
+        "days",
+        "midterms"
+      ],
+      "title": "Dark Money and Sly Tricks Were Everywhere in Final Days of Midterms",
+      "link": "https://www.nytimes.com/2026/12/04/us/politics/midterm-elections-dark-money.html",
+      "msg_id": 62,
+      "score": 6.44,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NYT"
+      ],
+      "sum": "New filings revealed a surge of late money from shadowy groups tied to both parties, showing the increasingly opaque nature of spending on American elections.",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796379402,
+      "tokens": [
+        "lived",
+        "car",
+        "child",
+        "soon",
+        "lead",
+        "texas",
+        "supreme",
+        "court"
+      ],
+      "ents": [
+        "lived",
+        "car",
+        "child",
+        "soon",
+        "she’ll",
+        "lead",
+        "texas"
+      ],
+      "title": "She Lived Out of a Car as a Child. Soon She’ll Lead the Texas Supreme Court.",
+      "link": "https://www.nytimes.com/2026/12/04/us/maggie-ellis-texas-supreme-court.html",
+      "msg_id": 63,
+      "score": 6.38,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NYT"
+      ],
+      "sum": "The first female chief justice elected to the high court, Maggie Ellis is part of a wave of Democratic judges who could reshape Texas law.",
+      "tags": "#Politics #USNews #SCOTUS #Texas"
+    },
+    {
+      "t": 1796379710,
+      "tokens": [
+        "tragic",
+        "stop",
+        "bus",
+        "driver",
+        "joyful",
+        "life"
+      ],
+      "ents": [
+        "tragic",
+        "stop",
+        "bus",
+        "driver",
+        "joyful",
+        "life"
+      ],
+      "title": "The Tragic Last Stop in a Bus Driver’s Joyful Life",
+      "link": "https://www.nytimes.com/2026/12/04/us/bus-driver-shot-culver-city-los-angeles.html",
+      "msg_id": 64,
+      "score": 5.84,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NYT"
+      ],
+      "sum": "Bruce Rodriguez, a bus driver in Los Angeles County, was the cornerstone of his family.",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796380017,
+      "tokens": [
+        "nation",
+        "cartoonists",
+        "week",
+        "politics"
+      ],
+      "ents": [
+
+      ],
+      "title": "The nation’s cartoonists on the week in politics",
+      "link": "https://www.politico.com/gallery/2026/12/04/the-nations-cartoonists-on-the-week-in-politics-01192390",
+      "msg_id": 65,
+      "score": 5.78,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Politico"
+      ],
+      "sum": "Every week political cartoonists throughout the country and across the political spectrum apply their ink-stained skills to capture the foibles, memes, hypocrisies and other head-slapping events in the world of politics.",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796380323,
+      "tokens": [
+        "agents",
+        "can",
+        "save",
+        "money",
+        "give"
+      ],
+      "ents": [
+
+      ],
+      "title": "AI agents can save you money — but this is what you have to give up",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
+      "msg_id": 66,
+      "score": 5.73,
+      "cat": "Tech",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NPR"
+      ],
+      "sum": "Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data.",
+      "tags": "#Tech #USNews"
+    },
+    {
+      "t": 1796381856,
+      "tokens": [
+        "inside",
+        "leadership",
+        "turmoil",
+        "top",
+        "lgbtq",
+        "political",
+        "group"
+      ],
+      "ents": [
+        "lgbtq"
+      ],
+      "title": "Inside the leadership turmoil at a top LGBTQ+ political group",
+      "link": "https://www.politico.com/news/2026/12/04/lgbtq-victory-fund-staff-leadership-01192892",
+      "msg_id": 67,
+      "score": 5.98,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Politico"
+      ],
+      "sum": "More than 20 staffers — including half a dozen in leadership — have left the LGBTQ+ Victory Fund and Institute since Evan Low became CEO.",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796382163,
+      "tokens": [
+        "john",
+        "bolton",
+        "trump",
+        "aide",
+        "turned",
+        "critic",
+        "faces",
+        "sentencing",
+        "today"
+      ],
+      "ents": [
+        "bolton"
+      ],
+      "title": "John Bolton, Trump aide-turned-critic, faces sentencing today",
+      "link": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/",
+      "msg_id": 68,
+      "score": 6.48,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "CBS News"
+      ],
+      "sum": "John Bolton, a former Trump national security adviser, will be sentenced Friday after pleading guilty to retaining classified information. Prosecutors are asking for a five-year prison term.",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796382475,
+      "tokens": [
+        "filling",
+        "space",
+        "orbital",
+        "data",
+        "centers",
+        "ruin",
+        "night",
+        "sky"
+      ],
+      "ents": [
+
+      ],
+      "title": "Would filling space with orbital data centers ruin the night sky?",
+      "link": "https://www.cbsnews.com/news/orbital-data-centers-spacex-sky-costs/",
+      "msg_id": 69,
+      "score": 5.93,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "CBS News"
+      ],
+      "sum": "\"Data centers in space would be visible from everybody's backyard,\" one expert said of plans to vastly increase the number of low-orbit satellites.",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796382782,
+      "tokens": [
+        "north",
+        "carolina",
+        "homeowner",
+        "fights",
+        "back",
+        "against",
+        "hoa",
+        "efforts",
+        "rein",
+        "massive",
+        "100",
+        "000",
+        "light",
+        "christmas",
+        "display"
+      ],
+      "ents": [
+        "carolina",
+        "hoa",
+        "christmas"
+      ],
+      "title": "North Carolina homeowner fights back against HOA's efforts to rein in massive 100,000-light Christmas display",
+      "link": "https://www.foxnews.com/us/north-carolina-homeowner-fights-back-against-hoas-efforts-rein-massive-100000-light-christmas-display",
+      "msg_id": 70,
+      "score": 5.89,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Fox News"
+      ],
+      "sum": "Neil Heuer is suing his North Carolina homeowners association over his 100,000-light \"High Flying Lights\" Christmas display and threats of daily fines.",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796383089,
+      "tokens": [
+        "frozen",
+        "bits",
+        "bats",
+        "harbor",
+        "hints",
+        "next",
+        "spillover",
+        "virus"
+      ],
+      "ents": [
+
+      ],
+      "title": "Frozen bits of bats could harbor hints about the next spillover virus",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6062460/coronavirus-covid-bats-frozen",
+      "msg_id": 71,
+      "score": 5.84,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NPR"
+      ],
+      "sum": "How do you find the next virus that might spillover from animals to humans? Fieldwork is essential. But what about digging into museum collections of frozen animal parts?",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796383701,
+      "tokens": [
+        "gop",
+        "lawmakers",
+        "reevaluate",
+        "relationship",
+        "lame",
+        "duck",
+        "president",
+        "trump"
+      ],
+      "ents": [
+
+      ],
+      "title": "GOP lawmakers reevaluate relationship with lame-duck President Trump",
+      "link": "https://thehill.com/homenews/senate/6258368-senate-republican-opposition-trump/",
+      "msg_id": 72,
+      "score": 6.26,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "Republican lawmakers are reevaluating their relationship with President Trump after a “disastrous” midterm election and are more forcefully resisting him on multiple fronts, including his handling of the Nvidia scandal, the war with Iran and his more…",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796384007,
+      "tokens": [
+        "speaker",
+        "whip",
+        "list",
+        "jeffries",
+        "make",
+        "inroads",
+        "detractors"
+      ],
+      "ents": [
+        "speaker",
+        "jeffries"
+      ],
+      "title": "The Speaker’s whip list: Will Jeffries make inroads with his detractors? ",
+      "link": "https://thehill.com/homenews/house/6258235-hakeem-jeffries-speaker-vote-whip-list/",
+      "msg_id": 73,
+      "score": 6.22,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "House Minority Leader Hakeem Jeffries (D-N.Y.) is a lock to win the Speakership in the next Congress, but that doesn’t mean all Democrats are on board. Eleven Democrats opposed Jeffries when the Caucus voted on Nov.",
+      "tags": "#Politics #USNews #Congress"
+    },
+    {
+      "t": 1796384364,
+      "tokens": [
+        "democrats",
+        "split",
+        "gop",
+        "stock",
+        "trading",
+        "ban"
+      ],
+      "ents": [
+
+      ],
+      "title": "Democrats split on GOP stock trading ban",
+      "link": "https://thehill.com/homenews/house/6258394-democrats-split-gop-stock-ban/",
+      "msg_id": 74,
+      "score": 6.17,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "Democrats are split over the GOP's latest push to ban stock trading in all three branches of government, with some backing the proposal as a step forward and others arguing it leaves a glaring loophole by letting lawmakers and officials keep their existing…",
+      "tags": "#Politics #USNews"
+    },
+    {
+      "t": 1796384671,
+      "tokens": [
+        "senators",
+        "subpoena",
+        "nvidia",
+        "board",
+        "gulf",
+        "war",
+        "expand",
+        "recent",
+        "strikes"
+      ],
+      "ents": [
+        "nvidia",
+        "gulf"
+      ],
+      "title": "Senators subpoena Nvidia's board. And, the Gulf war could expand after recent strikes",
+      "link": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+      "msg_id": 75,
+      "score": 6.47,
+      "cat": "Crime",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NPR"
+      ],
+      "sum": "Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed.",
+      "tags": "#Crime #USNews"
+    },
+    {
+      "t": 1796384978,
+      "tokens": [
+        "gen",
+        "financial",
+        "disadvantage",
+        "next",
+        "congress",
+        "might",
+        "able",
+        "help"
+      ],
+      "ents": [
+
+      ],
+      "title": "Gen Z is at a financial disadvantage. The next Congress might be able to help",
+      "link": "https://thehill.com/the-120/6258411-gen-z-economy-hurdles-congress/",
+      "msg_id": 76,
+      "score": 6.09,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "Generation Z earns more and holds more wealth than previous generations did at the same age. But it also faces more financial hurdles, including steeper prices of big-ticket items — housing and healthcare — and a tight entry-level job market.",
+      "tags": "#Politics #USNews #Congress"
+    },
+    {
+      "t": 1796385286,
+      "tokens": [
+        "gazans",
+        "face",
+        "grim",
+        "winter",
+        "tents",
+        "flood",
+        "trump",
+        "peace",
+        "plan",
+        "stalls"
+      ],
+      "ents": [
+        "trump"
+      ],
+      "title": "Gazans face grim winter as tents flood, Trump's peace plan stalls",
+      "link": "https://www.cbsnews.com/news/israel-gaza-trump-peace-stalls-palestinians-tent-camps-floods/",
+      "msg_id": 77,
+      "score": 6.46,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "CBS News"
+      ],
+      "sum": "As President Trump's Gaza peace plan languishes, more than 1 million Palestinians remain stuck in dire conditions as tent camps flood.",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796385594,
+      "tokens": [
+        "huang",
+        "meeting",
+        "kicks",
+        "storm",
+        "between",
+        "house",
+        "intel",
+        "leaders"
+      ],
+      "ents": [
+        "intel"
+      ],
+      "title": "Huang meeting kicks up storm between House Intel leaders ",
+      "link": "https://thehill.com/national-security/6258246-himes-crawford-huang-house-intel-clash/",
+      "msg_id": 78,
+      "score": 5.5,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "Rep. Jim Himes’s (D-Conn.) decision to meet with Nvidia CEO Jensen Huang spurred a rare public dust-up with his leadership counterpart on the House Intelligence Committee.",
+      "tags": "#Politics #USNews"
+    },
+    {
+      "t": 1796386216,
+      "tokens": [
+        "takeaways",
+        "jensen",
+        "huang",
+        "hearing",
+        "november",
+        "jobs",
+        "seal",
+        "fed",
+        "rate",
+        "hike",
+        "morning",
+        "rundown"
+      ],
+      "ents": [
+        "jensen",
+        "huang",
+        "november",
+        "fed",
+        "morning",
+        "rundown"
+      ],
+      "title": "Takeaways from Jensen Huang’s hearing and November jobs report could seal Fed rate hike: Morning Rundown",
+      "link": "https://www.nbcnews.com/news/us-news/takeaways-jensen-huang-hearing-november-jobs-report-morning-rundown-rcna612767",
+      "msg_id": 80,
+      "score": 6.42,
+      "cat": "Economy",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NBC News"
+      ],
+      "sum": "Senators questioned Jensen Huang over what he knew about Nvidia’s operations and his affair with an alleged Chinese asset.",
+      "tags": "#Economy #USNews #Fed"
+    },
+    {
+      "t": 1796386522,
+      "tokens": [
+        "killing",
+        "aoc",
+        "red",
+        "light",
+        "district",
+        "furious",
+        "locals",
+        "accuse",
+        "dem",
+        "leaders",
+        "turning",
+        "blind",
+        "eye",
+        "crime"
+      ],
+      "ents": [
+        "aoc",
+        "furious",
+        "dem"
+      ],
+      "title": "Killing in AOC’s ‘red-light' district: Furious locals accuse Dem leaders of turning blind eye to crime",
+      "link": "https://www.foxnews.com/us/killing-aoc-red-light-district-furious-locals-accuse-dem-leaders-turning-blind-eye-crime",
+      "msg_id": 81,
+      "score": 5.88,
+      "cat": "Crime",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Fox News"
+      ],
+      "sum": "Furious residents demand answers from Rep. Alexandria Ocasio-Cortez and Mayor Zohran Mamdani after a deadly Roosevelt Avenue shooting left one man dead.",
+      "tags": "#Crime #USNews"
+    },
+    {
+      "t": 1796386828,
+      "tokens": [
+        "confidence",
+        "hurts",
+        "sports",
+        "betting"
+      ],
+      "ents": [
+
+      ],
+      "title": "How confidence hurts you (in sports betting)",
+      "link": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
+      "msg_id": 82,
+      "score": 5.83,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NPR"
+      ],
+      "sum": "Sports gamblers already think they're making more money on average than they are. But a study shows this type of bet is particularly costly.",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796387440,
+      "tokens": [
+        "small",
+        "businesses",
+        "urge",
+        "congress",
+        "tackle",
+        "high",
+        "costs",
+        "goldman",
+        "sachs"
+      ],
+      "ents": [
+        "goldman",
+        "sachs"
+      ],
+      "title": "Small businesses urge Congress to tackle high costs: Goldman Sachs",
+      "link": "https://thehill.com/business/6258456-goldman-sachs-report-rising-costs-congress/",
+      "msg_id": 83,
+      "score": 6.24,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "Small businesses are urging Congress to take steps to lower prices, a new report from Goldman Sachs shows, as Democrats are set to take control of both chambers in January.",
+      "tags": "#Politics #USNews #Congress"
+    },
+    {
+      "t": 1796388059,
+      "tokens": [
+        "military",
+        "sets",
+        "base",
+        "rules",
+        "japan",
+        "woman",
+        "murder"
+      ],
+      "ents": [
+        "japan"
+      ],
+      "title": "U.S. military sets new off-base rules in Japan after woman's murder",
+      "link": "https://www.cbsnews.com/news/us-military-new-off-base-rules-japan-marine-accused-murder/",
+      "msg_id": 84,
+      "score": 6.5,
+      "cat": "Defense",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "CBS News"
+      ],
+      "sum": "The new \"liberty\" policy governing off-base activities of U.S. military personnel will come into force on Monday, officials said.",
+      "tags": "#Defense #USNews"
+    },
+    {
+      "t": 1796388366,
+      "tokens": [
+        "amazon",
+        "warns",
+        "mamdani",
+        "delivery",
+        "push",
+        "send",
+        "jobs",
+        "businesses",
+        "packing",
+        "top",
+        "headlines"
+      ],
+      "ents": [
+        "mamdani"
+      ],
+      "title": "Amazon warns Mamdani’s delivery push could send jobs and businesses packing and more top headlines",
+      "link": "https://www.foxnews.com/us/amazon-warns-mamdanis-delivery-push-could-send-businesses-packing-more-top-headlines",
+      "msg_id": 85,
+      "score": 5.89,
+      "cat": "Economy",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Fox News"
+      ],
+      "sum": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
+      "tags": "#Economy #USNews"
+    },
+    {
+      "t": 1796389902,
+      "tokens": [
+        "coast",
+        "guard",
+        "fires",
+        "colombian",
+        "drug",
+        "smugglers",
+        "boat",
+        "seizes",
+        "million",
+        "lethal",
+        "doses",
+        "cocaine"
+      ],
+      "ents": [
+        "coast",
+        "guard",
+        "colombian"
+      ],
+      "title": "WATCH: Coast Guard fires on Colombian drug smugglers’ boat, seizes 7 million lethal doses of cocaine",
+      "link": "https://www.foxnews.com/us/coast-guard-fires-colombian-drug-smugglers-boat-seizes-7-million-lethal-doses-cocaine",
+      "msg_id": 86,
+      "score": 6.41,
+      "cat": "Health",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Fox News"
+      ],
+      "sum": "The U.S. Coast Guard seized more than 19,000 pounds of cocaine worth $144.5 million in the Eastern Pacific, detaining six Colombian nationals.",
+      "tags": "#Health #USNews"
+    },
+    {
+      "t": 1796390209,
+      "tokens": [
+        "annie",
+        "andrews",
+        "south",
+        "carolina",
+        "looks",
+        "different",
+        "democratic",
+        "primary",
+        "candidates"
+      ],
+      "ents": [
+        "annie",
+        "andrews",
+        "south",
+        "carolina"
+      ],
+      "title": "After Annie Andrews, South Carolina looks different for Democratic primary candidates",
+      "link": "https://thehill.com/homenews/campaign/6258365-south-carolina-primary-shifting-dynamics/",
+      "msg_id": 87,
+      "score": 5.36,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "For years, Democrats with presidential ambitions have used a familiar playbook in South Carolina. They've beelined for Rep.",
+      "tags": "#Politics #USNews"
+    },
+    {
+      "t": 1796390824,
+      "tokens": [
+        "whole",
+        "hog",
+        "politics",
+        "can",
+        "vance",
+        "sell",
+        "kinder",
+        "gentler",
+        "maga"
+      ],
+      "ents": [
+        "hog",
+        "politics",
+        "can",
+        "maga"
+      ],
+      "title": "Whole Hog Politics: Can Vance sell a kinder, gentler MAGA?",
+      "link": "https://thehill.com/newsletters/whole-hog-politics/6258346-trump-midterm-wipeout-analysis/",
+      "msg_id": 88,
+      "score": 6.27,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "[Watch Whole Hog Politics Live: Hill Insider members can join us live today at 9 a.m. ET as Chris Stirewalt and host Bill Sammon go deep on this week’s political news. Members can join the discussion and pose their questions to Bill and Chris.",
+      "tags": "#Politics #USNews"
+    },
+    {
+      "t": 1796391130,
+      "tokens": [
+        "vance",
+        "alarms",
+        "some",
+        "republicans",
+        "income",
+        "inequality",
+        "message",
+        "join",
+        "discussion"
+      ],
+      "ents": [
+        "join"
+      ],
+      "title": "Vance alarms some Republicans with income inequality message: Join the live discussion",
+      "link": "https://thehill.com/newsletters/whole-hog-politics/whole-hog-politics-live-briefing/6259013-jd-vance-gop-populism-us-population-nvidia-hearing-live-discussion/",
+      "msg_id": 89,
+      "score": 6.2,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "Vice President Vance has alarmed some Republicans by railing against \"income inequality\" — but does he have a point? Also, what are the implications of the U.S. population shrinking for the first time in history?",
+      "tags": "#Politics #USNews"
+    },
+    {
+      "t": 1796391753,
+      "tokens": [
+        "seniors",
+        "should",
+        "reconsider",
+        "life",
+        "insurance",
+        "options",
+        "now"
+      ],
+      "ents": [
+
+      ],
+      "title": "Why seniors should reconsider their life insurance options now",
+      "link": "https://www.cbsnews.com/news/life-insurance-for-seniors-why-reconsider-options-now/",
+      "msg_id": 90,
+      "score": 5.96,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "CBS News"
+      ],
+      "sum": "There are multiple reasons why seniors should reconsider their life insurance options right now. Here are three.",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796392060,
+      "tokens": [
+        "happens",
+        "travel",
+        "insurance",
+        "claim",
+        "denied"
+      ],
+      "ents": [
+
+      ],
+      "title": "What happens if your travel insurance claim is denied?",
+      "link": "https://www.cbsnews.com/news/what-happens-if-your-travel-insurance-claim-is-denied/",
+      "msg_id": 91,
+      "score": 5.92,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "CBS News"
+      ],
+      "sum": "A denied travel insurance claim can be costly, but there may be ways to challenge the insurer's decision.",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796393598,
+      "tokens": [
+        "labor",
+        "market",
+        "unexpectedly",
+        "shed",
+        "000",
+        "jobs",
+        "november",
+        "hiring",
+        "contracted",
+        "troubling",
+        "sign"
+      ],
+      "ents": [
+        "november"
+      ],
+      "title": "U.S. labor market unexpectedly shed 6,000 jobs in November",
+      "link": "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/",
+      "msg_id": 92,
+      "score": 9.44,
+      "cat": "Economy",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "CBS News",
+        "NBC News"
+      ],
+      "sum": "The latest jobs report signals that employers may be starting to hit the brakes on hiring as they grapple with elevated interest rates and inflation.",
+      "tags": "#Economy #USNews"
+    },
+    {
+      "t": 1796393907,
+      "tokens": [
+        "congress",
+        "probe",
+        "huang",
+        "getting",
+        "started"
+      ],
+      "ents": [
+        "huang"
+      ],
+      "title": "Congress's probe into Huang is just getting started",
+      "link": "https://thehill.com/newsletters/morning-report/6258976-congress-probe-jensen-huang-senate-spending-battle-trump-administration/",
+      "msg_id": 93,
+      "score": 5.56,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "In today's issue: ▪ Huang raked over the coals ▪ Thune takes step toward spending deal ▪ Permitting bill signed into law ▪ Democrats push to avoid Medicaid cuts Nvidia CEO Jensen Huang's made-for-TV hearing before the Senate Banking Committee on Thursday was…",
+      "tags": "#Politics #USNews #Congress"
+    },
+    {
+      "t": 1796394521,
+      "tokens": [
+        "east",
+        "potomac",
+        "future",
+        "unclear",
+        "golfers",
+        "keep",
+        "showing",
+        "tees",
+        "trash",
+        "bags"
+      ],
+      "ents": [
+        "potomac",
+        "golfers"
+      ],
+      "title": "East Potomac's future is unclear. Golfers keep showing up, with tees and trash bags",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
+      "msg_id": 94,
+      "score": 5.97,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NPR"
+      ],
+      "sum": "East Potomac Park in D.C. is open under a judge's order, but without a golf course operator. Residents have stepped in to collect trash alongside other efforts to save the beloved park.",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796395447,
+      "tokens": [
+        "here",
+        "latest"
+      ],
+      "ents": [
+
+      ],
+      "title": "Here’s the latest.",
+      "link": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/heres-the-latest",
+      "msg_id": 95,
+      "score": 5.99,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NYT"
+      ],
+      "sum": "",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796396368,
+      "tokens": [
+        "siding",
+        "virginia",
+        "judge",
+        "keeps",
+        "trump",
+        "triumphal",
+        "arch",
+        "hold"
+      ],
+      "ents": [
+        "virginia",
+        "judge",
+        "keeps",
+        "trump",
+        "triumphal",
+        "arch",
+        "hold"
+      ],
+      "title": "Siding With D.C. and Virginia, Judge Keeps Trump’s Triumphal Arch on Hold",
+      "link": "https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html",
+      "msg_id": 96,
+      "score": 6.47,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NYT"
+      ],
+      "sum": "Construction had been temporarily halted in parallel cases in two districts, with Democrats poised to scrutinize the project further after taking control of Congress.",
+      "tags": "#Politics #USNews #Trump #Congress"
+    },
+    {
+      "t": 1796396675,
+      "tokens": [
+        "trump",
+        "offers",
+        "comments",
+        "epstein",
+        "files",
+        "bill",
+        "since",
+        "passed",
+        "house",
+        "senate"
+      ],
+      "ents": [
+        "epstein"
+      ],
+      "title": "Trump offers first comments on Epstein files bill since it passed House, Senate",
+      "link": "https://thehill.com/homenews/administration/6259254-trump-comments-epstein-transparency-act/",
+      "msg_id": 97,
+      "score": 6.42,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "President Trump offered his first comments on the Epstein Files Transparency Act since the legislation passed the House and Senate this week.  “I just saw it today. It hasn’t come to my desk,” Trump told reporters on Friday.",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796396982,
+      "tokens": [
+        "trump",
+        "lutnick",
+        "subpoena",
+        "somewhat",
+        "insulting"
+      ],
+      "ents": [
+        "lutnick"
+      ],
+      "title": "Trump: Lutnick subpoena 'somewhat insulting'",
+      "link": "https://thehill.com/homenews/administration/6259205-trump-lutnick-senate-subpoena-insulting/",
+      "msg_id": 98,
+      "score": 6.17,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "President Trump said Friday that it’s “somewhat insulting” that Senate Republicans moved to subpoena Commerce Secretary Howard Lutnick amid scrutiny of Nvidia. \"I don't know why they had to issue a subpoena.",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796397295,
+      "tokens": [
+        "high",
+        "yield",
+        "savings",
+        "accounts",
+        "best",
+        "rates",
+        "top",
+        "picks",
+        "december",
+        "2026"
+      ],
+      "ents": [
+        "best",
+        "december"
+      ],
+      "title": "High-yield savings accounts: Best rates and top picks of December 2026",
+      "link": "https://www.cbsnews.com/moneywatch/banking/best-high-yield-savings-account/",
+      "msg_id": 99,
+      "score": 5.93,
+      "cat": "Economy",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "CBS News"
+      ],
+      "sum": "Today's high-yield savings accounts offer hefty returns on your deposits. Here's where your money belongs now.",
+      "tags": "#Economy #USNews"
+    },
+    {
+      "t": 1796397906,
+      "tokens": [
+        "brazen",
+        "florida",
+        "home",
+        "invasion",
+        "caught",
+        "camera",
+        "armed",
+        "men",
+        "make",
+        "thousands"
+      ],
+      "ents": [
+        "florida"
+      ],
+      "title": "Brazen Florida home invasion caught on camera as armed men make off with thousands",
+      "link": "https://www.foxnews.com/us/brazen-florida-home-invasion-caught-camera-armed-men-make-thousands",
+      "msg_id": 100,
+      "score": 6.43,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Fox News"
+      ],
+      "sum": "Surveillance video captured two armed suspects forcing a Cooper City, Florida couple to open their home at gunpoint before stealing $2,000 in cash.",
+      "tags": "#USA #USNews #Florida"
+    },
+    {
+      "t": 1796398215,
+      "tokens": [
+        "huang",
+        "should",
+        "fire",
+        "lawyers",
+        "mulvaney"
+      ],
+      "ents": [
+        "mulvaney"
+      ],
+      "title": "Huang should fire his lawyers, Mulvaney says",
+      "link": "https://thehill.com/homenews/senate/6259242-mick-mulvaney-jensen-huang-attorneys-nvidia-scandal/",
+      "msg_id": 101,
+      "score": 6.23,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "Former White House chief of staff Mick Mulvaney blasted Nvidia CEO Jensen Huang’s performance in front of the Senate hearing Thursday, suggesting a criminal investigation is likely to follow.",
+      "tags": "#Politics #USNews"
+    },
+    {
+      "t": 1796398827,
+      "tokens": [
+        "trump",
+        "adviser",
+        "john",
+        "bolton",
+        "sentenced",
+        "sending",
+        "classified",
+        "material",
+        "relatives"
+      ],
+      "ents": [
+        "john",
+        "bolton"
+      ],
+      "title": "Ex-Trump adviser John Bolton will be sentenced for sending classified material to relatives",
+      "link": "https://www.pbs.org/newshour/politics/ex-trump-adviser-john-bolton-will-be-sentenced-for-sending-classified-material-to-relatives",
+      "msg_id": 102,
+      "score": 6.47,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "PBS"
+      ],
+      "sum": "Former Trump administration national security adviser John Bolton is scheduled to be sentenced Friday for illegally sending classified information to relatives, a crime that prosecutors decried as a reckless threat to U.S. national security.",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796399140,
+      "tokens": [
+        "remembering",
+        "oscar",
+        "winning",
+        "actor",
+        "michael",
+        "caine"
+      ],
+      "ents": [
+        "oscar",
+        "michael",
+        "caine"
+      ],
+      "title": "Remembering Oscar-winning actor Michael Caine",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6063485/remembering-oscar-winning-actor-michael-caine",
+      "msg_id": 103,
+      "score": 5.9,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NPR"
+      ],
+      "sum": "Caine, who died on Dec. 1, appeared in more than 100 films over the course of his career, including Alfie, The Ipcress File and The Dark Knight Batman films. Originally broadcast in 1992 and 2010.",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796399447,
+      "tokens": [
+        "wife",
+        "seeks",
+        "details",
+        "husband",
+        "went",
+        "overboard",
+        "cruise"
+      ],
+      "ents": [
+
+      ],
+      "title": "Wife seeks details after husband went overboard on cruise",
+      "link": "https://www.cbsnews.com/news/leo-conlon-royal-caribbean-cruise-overboard/",
+      "msg_id": 104,
+      "score": 5.99,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "CBS News"
+      ],
+      "sum": "Leo Conlon, 40, was a firefighter on an anniversary trip with his wife, their two children and extended family when he went overboard.",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796399754,
+      "tokens": [
+        "tiktok",
+        "stocking",
+        "capitol",
+        "rates",
+        "candidates",
+        "super",
+        "pac",
+        "corporate",
+        "cash",
+        "ties"
+      ],
+      "ents": [
+        "stocking",
+        "capitol",
+        "rates",
+        "candidates",
+        "super",
+        "pac",
+        "corporate",
+        "cash",
+        "ties"
+      ],
+      "title": "TikTok’s Stocking the Capitol Rates Candidates on Super PAC and Corporate Cash Ties",
+      "link": "https://www.nytimes.com/2026/12/04/us/politics/tiktok-candidates-corporate-pac-money.html",
+      "msg_id": 105,
+      "score": 5.94,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NYT"
+      ],
+      "sum": "Social-media creators are turning dry campaign filings into viral content, captivating voters, boosting outsider candidates and irritating incumbents.",
+      "tags": "#Politics #USNews"
+    },
+    {
+      "t": 1796400063,
+      "tokens": [
+        "incoming",
+        "gop",
+        "rep",
+        "threatens",
+        "harm",
+        "senate",
+        "republicans",
+        "reputations"
+      ],
+      "ents": [
+        "republicans'"
+      ],
+      "title": "Incoming GOP rep threatens to 'harm' 2 Senate Republicans' reputations",
+      "link": "https://thehill.com/homenews/house/6259387-anthony-constantino-gop-senators-josh-hawley-john-kennedy-reputations/",
+      "msg_id": 106,
+      "score": 6.47,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "Rep.-elect Anthony Constantino (R-N.Y.) took to social media Thursday to bash Sens. Josh Hawley (R-Mo.) and John Kennedy (R-La.) for being critical of Nvidia CEO Jensen Huang, promising to “harm their reputations” if they do not apologize.",
+      "tags": "#Politics #USNews"
+    },
+    {
+      "t": 1796400370,
+      "tokens": [
+        "china",
+        "surpasses",
+        "military",
+        "equipment",
+        "spending"
+      ],
+      "ents": [
+
+      ],
+      "title": "China surpasses U.S. in military equipment spending, report says",
+      "link": "https://www.cbsnews.com/news/china-military-spending-report/",
+      "msg_id": 107,
+      "score": 6.43,
+      "cat": "Defense",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "CBS News"
+      ],
+      "sum": "China's annual spending on military equipment has outstripped America's, a new report from a Washington, D.C.-based defense consultancy says.",
+      "tags": "#Defense #USNews"
+    },
+    {
+      "t": 1796400678,
+      "tokens": [
+        "ice",
+        "weakened",
+        "training",
+        "protocols",
+        "ramped",
+        "hiring",
+        "finds"
+      ],
+      "ents": [
+
+      ],
+      "title": "ICE weakened training protocols as it ramped up hiring, report finds",
+      "link": "https://www.cbsnews.com/news/ice-weakened-training-requirements-new-recruits/",
+      "msg_id": 108,
+      "score": 6.41,
+      "cat": "Immigration",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "CBS News"
+      ],
+      "sum": "ICE slashed training for thousands of newly hired deportation officers as it expanded its workforce, according to a federal watchdog report.",
+      "tags": "#Immigration #USNews"
+    },
+    {
+      "t": 1796400993,
+      "tokens": [
+        "trump",
+        "compares",
+        "mlbpa",
+        "club",
+        "owners",
+        "children",
+        "fighting"
+      ],
+      "ents": [
+        "mlbpa"
+      ],
+      "title": "Trump compares MLBPA, club owners to 'children fighting'",
+      "link": "https://thehill.com/policy/sports-gaming/6259408-trump-mlbpa-lockout/",
+      "msg_id": 109,
+      "score": 6.27,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "President Trump weighed in Friday on the MLB's ongoing labor dispute with its players and telegraphed that he may get involved in resolving the issues between them this offseason.",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796401301,
+      "tokens": [
+        "small",
+        "town",
+        "clashes",
+        "ordinance",
+        "lowering",
+        "american",
+        "flags",
+        "honor",
+        "families",
+        "killed",
+        "illegal",
+        "immigrants"
+      ],
+      "ents": [
+
+      ],
+      "title": "Small town clashes over ordinance lowering American flags to honor families killed by illegal immigrants",
+      "link": "https://www.foxnews.com/us/small-town-clashes-ordinance-lowering-american-flags-honor-families-killed-illegal-immigrants",
+      "msg_id": 110,
+      "score": 6.42,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Fox News"
+      ],
+      "sum": "Peapack and Gladstone, New Jersey, approved a 3-2 vote to lower American flags to half mast for Angel Families before the mayor moved to veto it.",
+      "tags": "#Politics #USNews"
+    },
+    {
+      "t": 1796401612,
+      "tokens": [
+        "trump",
+        "signs",
+        "pardons",
+        "commutations",
+        "including",
+        "drug",
+        "charges",
+        "clean",
+        "air",
+        "act",
+        "violations"
+      ],
+      "ents": [
+        "clean",
+        "air",
+        "act"
+      ],
+      "title": "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations",
+      "link": "https://www.pbs.org/newshour/politics/trump-signs-63-pardons-and-commutations-including-for-drug-charges-and-clean-air-act-violations",
+      "msg_id": 111,
+      "score": 6.44,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "PBS"
+      ],
+      "sum": "President Donald Trump on Thursday signed 63 pardons and commutations, including for people convicted on drug charges and Clean Air Act violations, the White House said.",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796401930,
+      "tokens": [
+        "vance",
+        "jabs",
+        "rove",
+        "populist",
+        "speech",
+        "criticism"
+      ],
+      "ents": [
+        "rove"
+      ],
+      "title": "Vance jabs Rove after populist speech criticism",
+      "link": "https://thehill.com/homenews/administration/6259535-vance-fires-back-rove/",
+      "msg_id": 112,
+      "score": 6.33,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "Vice President Vance fired back at Republican strategist Karl Rove Friday after he criticized the vice president’s recent address on a college campus. The former adviser to President George W.",
+      "tags": "#Politics #USNews"
+    },
+    {
+      "t": 1796402243,
+      "tokens": [
+        "trump",
+        "speaks",
+        "arizona",
+        "computer",
+        "chip",
+        "factory",
+        "groundbreaking",
+        "wake",
+        "nvidia",
+        "scrutiny"
+      ],
+      "ents": [
+        "arizona",
+        "nvidia"
+      ],
+      "title": "WATCH LIVE: Trump speaks at Arizona computer chip factory groundbreaking in wake of Nvidia scrutiny",
+      "link": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-at-arizona-computer-chip-factory-groundbreaking-in-wake-of-nvidia-scrutiny",
+      "msg_id": 113,
+      "score": 6.48,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "PBS"
+      ],
+      "sum": "President Donald Trump plans to visit a computer chip factory in Arizona on Friday to highlight Taiwan Semiconductor Manufacturing Company's ambitious U.S. expansion plans as he stakes his economic policy on growing the artificial intelligence sector.",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796402569,
+      "tokens": [
+        "states",
+        "raise",
+        "minimum",
+        "wage",
+        "2027",
+        "see"
+      ],
+      "ents": [
+
+      ],
+      "title": "16 U.S. states will raise their minimum wage in 2027 — see where",
+      "link": "https://www.cbsnews.com/news/minimum-wage-increase-states-cities-counties-hourly-pay-2027/",
+      "msg_id": 114,
+      "score": 6.45,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "CBS News"
+      ],
+      "sum": "While the federal minimum wage remains stuck at 2009 levels, some U.S. states, counties and cities are raising their baseline hourly pay in 2027.",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796402902,
+      "tokens": [
+        "trump",
+        "defends",
+        "foreign",
+        "policy",
+        "legacy",
+        "reagan",
+        "national",
+        "defense",
+        "forum"
+      ],
+      "ents": [
+        "reagan",
+        "national",
+        "defense",
+        "forum"
+      ],
+      "title": "WATCH LIVE: Trump defends his foreign policy legacy at Reagan National Defense Forum",
+      "link": "https://www.pbs.org/newshour/politics/watch-live-trump-defends-his-foreign-policy-legacy-at-reagan-national-defense-forum",
+      "msg_id": 115,
+      "score": 6.4,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "PBS"
+      ],
+      "sum": "The moment gives President Donald Trump an opportunity to begin defining his legacy on foreign policy as he sees it, even as the Iran war remains unresolved and his attempts to broker peace in Ukraine and Gaza have been unsuccessful.",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796403213,
+      "tokens": [
+        "gift",
+        "buying",
+        "intentions",
+        "holding",
+        "steady",
+        "gallup"
+      ],
+      "ents": [
+        "gallup"
+      ],
+      "title": "Gift-buying intentions holding steady: Gallup",
+      "link": "https://thehill.com/business/6259359-americans-gift-spending-steady/",
+      "msg_id": 116,
+      "score": 6.06,
+      "cat": "Economy",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "Americans’ plans for gift-buying this holiday season held steady in November despite persistent inflation, Gallup reported Friday. U.S. adults estimated they will spend an average of $1,011 on gifts, according to the Gallup survey.",
+      "tags": "#Economy #USNews"
+    },
+    {
+      "t": 1796403521,
+      "tokens": [
+        "hegseth",
+        "faces",
+        "battle",
+        "budget",
+        "request",
+        "political",
+        "reality",
+        "shifts"
+      ],
+      "ents": [
+        "faces",
+        "battle",
+        "budget",
+        "request",
+        "political",
+        "reality",
+        "shifts"
+      ],
+      "title": "Hegseth Faces a Battle Over His Budget Request as Political Reality Shifts",
+      "link": "https://www.nytimes.com/2026/12/03/us/politics/hegseth-budget-request.html",
+      "msg_id": 117,
+      "score": 5.93,
+      "cat": "Defense",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NYT"
+      ],
+      "sum": "Defense Secretary Pete Hegseth has defended his initial request for $1.5 trillion as a “generational investment.”",
+      "tags": "#Defense #USNews"
+    },
+    {
+      "t": 1796403834,
+      "tokens": [
+        "major",
+        "takeaways",
+        "jensen",
+        "huang",
+        "senate",
+        "testimony"
+      ],
+      "ents": [
+        "jensen",
+        "huang"
+      ],
+      "title": "5 major takeaways from Jensen Huang's Senate testimony",
+      "link": "https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/",
+      "msg_id": 118,
+      "score": 5.85,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "CBS News"
+      ],
+      "sum": "Some lawmakers bluntly accused Jensen Huang of lying about Nvidia's chip sales in China, while others questioned his relationship with Alice Huang.",
+      "tags": "#Politics #USNews"
+    },
+    {
+      "t": 1796404142,
+      "tokens": [
+        "four",
+        "officers",
+        "injured",
+        "texas",
+        "shooting",
+        "suburbs",
+        "north",
+        "houston"
+      ],
+      "ents": [
+        "texas",
+        "houston"
+      ],
+      "title": "Four officers injured in Texas shooting in suburbs north of Houston",
+      "link": "https://www.foxnews.com/us/four-officers-injured-texas-shooting-suburbs-north-houston",
+      "msg_id": 119,
+      "score": 6.47,
+      "cat": "Crime",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Fox News"
+      ],
+      "sum": "",
+      "tags": "#Crime #USNews #Texas"
+    },
+    {
+      "t": 1796404448,
+      "tokens": [
+        "ella",
+        "langley",
+        "smash",
+        "hit",
+        "dreaming",
+        "next"
+      ],
+      "ents": [
+        "langley"
+      ],
+      "title": "Ella Langley on her smash hit and what she's dreaming up next",
+      "link": "https://www.cbsnews.com/news/ella-langley-choosin-texas-whats-next/",
+      "msg_id": 120,
+      "score": 6.48,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "CBS News"
+      ],
+      "sum": "Ella Langley reflects on the success of \"Choosin' Texas,\" the surprises that keep coming and the dreams she's chasing next in an interview with \"CBS Sunday Morning.\"",
+      "tags": "#USA #USNews #Texas"
+    },
+    {
+      "t": 1796404761,
+      "tokens": [
+        "judge",
+        "allows",
+        "kennedy",
+        "center",
+        "close",
+        "two",
+        "renovations"
+      ],
+      "ents": [
+        "kennedy",
+        "center"
+      ],
+      "title": "Judge allows Kennedy Center to close for two years for renovations",
+      "link": "https://www.nbcnews.com/politics/trump-administration/judge-kennedy-center-trump-close-renovations-rcna598372",
+      "msg_id": 121,
+      "score": 6.46,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NBC News"
+      ],
+      "sum": "A federal judge said the John F. Kennedy Center for the Performing Arts can shut down for a period of two years for renovations, after the institution’s director said its main building is “unsafe for continued occupancy.”",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796405069,
+      "tokens": [
+        "week",
+        "sunday",
+        "morning",
+        "dec"
+      ],
+      "ents": [
+        "sunday",
+        "morning",
+        "dec"
+      ],
+      "title": "This week on \"Sunday Morning\" (Dec. 6)",
+      "link": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-6-2026/",
+      "msg_id": 122,
+      "score": 6.0,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "CBS News"
+      ],
+      "sum": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796405377,
+      "tokens": [
+        "trump",
+        "putin",
+        "won",
+        "attend",
+        "g20",
+        "summit",
+        "resort"
+      ],
+      "ents": [
+        "putin",
+        "g20"
+      ],
+      "title": "Trump says Putin won't attend G20 summit at his resort",
+      "link": "https://thehill.com/policy/international/6259389-trump-expects-putin-absence-g20/",
+      "msg_id": 123,
+      "score": 5.54,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "President Trump said Friday he does not expect Russian President Vladimir Putin to personally join the Group of 20 summit in Florida later this month. “I don’t believe so,” Trump told reporters when asked if Putin would be coming.",
+      "tags": "#Politics #USNews #Trump #Florida"
+    },
+    {
+      "t": 1796405686,
+      "tokens": [
+        "almost",
+        "30m",
+        "uninsured",
+        "half",
+        "data",
+        "show"
+      ],
+      "ents": [
+
+      ],
+      "title": "Almost 30M uninsured in first half of year, data show ",
+      "link": "https://thehill.com/policy/healthcare/6259642-us-uninsured-rate-increased/",
+      "msg_id": 124,
+      "score": 6.23,
+      "cat": "Health",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "Nearly 30 million Americans were uninsured in the first half of this year, according to a new report published Friday by the Centers for Disease Control and Prevention (CDC).",
+      "tags": "#Health #USNews"
+    },
+    {
+      "t": 1796405992,
+      "tokens": [
+        "leaflets",
+        "demanding",
+        "free",
+        "elections",
+        "dropped",
+        "cuba",
+        "angering",
+        "havana"
+      ],
+      "ents": [
+        "cuba",
+        "havana"
+      ],
+      "title": "Leaflets demanding free elections dropped over Cuba, angering Havana",
+      "link": "https://www.cbsnews.com/news/cuba-havana-plane-leaflets-free-elections/",
+      "msg_id": 125,
+      "score": 5.92,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "CBS News"
+      ],
+      "sum": "Witnesses said they saw two planes flying over the Cuban capital as people and security officials gathered near the island's Capitol.",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796406299,
+      "tokens": [
+        "gamestop",
+        "auction",
+        "000",
+        "gaming",
+        "vault",
+        "hits",
+        "100m"
+      ],
+      "ents": [
+
+      ],
+      "title": "GameStop auction of $14,000 gaming vault hits $100M",
+      "link": "https://www.cbsnews.com/news/gamestop-game-informer-vault-ebay-auction/",
+      "msg_id": 126,
+      "score": 5.01,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "CBS News"
+      ],
+      "sum": "According to GameStop, the collection includes vintage video games, consoles, life-size character statues, memorabilia and more.",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796406613,
+      "tokens": [
+        "fbi",
+        "interviews",
+        "former",
+        "usaid",
+        "officials",
+        "documents",
+        "newly",
+        "posted",
+        "agency",
+        "website"
+      ],
+      "ents": [
+        "usaid"
+      ],
+      "title": "FBI interviews former USAID officials about documents newly posted on agency website",
+      "link": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+      "msg_id": 127,
+      "score": 6.44,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NPR"
+      ],
+      "sum": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the staffers cited.",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796406920,
+      "tokens": [
+        "control",
+        "semi",
+        "truck",
+        "barrels",
+        "oncoming",
+        "traffic",
+        "sparking",
+        "police",
+        "gunfire",
+        "cartel",
+        "linked",
+        "chase"
+      ],
+      "ents": [
+
+      ],
+      "title": "WATCH: Out-of-control semi-truck barrels into oncoming traffic, sparking police gunfire in cartel-linked chase",
+      "link": "https://www.foxnews.com/us/out-of-control-semi-truck-barrels-oncoming-traffic-sparking-police-gunfire-cartel-linked-chase",
+      "msg_id": 128,
+      "score": 4.86,
+      "cat": "Crime",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Fox News"
+      ],
+      "sum": "Dashcam footage captures the Oklahoma Highway Patrol firing at an out-of-control semi truck during a wild Oklahoma City police chase that ended in a crash.",
+      "tags": "#Crime #USNews"
+    },
+    {
+      "t": 1796407227,
+      "tokens": [
+        "covid",
+        "variant",
+        "perijove",
+        "spreading",
+        "know"
+      ],
+      "ents": [
+        "covid",
+        "perijove"
+      ],
+      "title": "New COVID-19 variant Perijove is spreading in US: What to know",
+      "link": "https://thehill.com/policy/healthcare/6258270-new-covid-19-variant-perijove-what-to-know/",
+      "msg_id": 129,
+      "score": 6.38,
+      "cat": "Health",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "A new COVID-19 variant is spreading in the U.S. and Canada, but so far, it does not appear to cause more severe illness.",
+      "tags": "#Health #USNews"
+    },
+    {
+      "t": 1796407536,
+      "tokens": [
+        "trump",
+        "timely",
+        "trip",
+        "chip",
+        "country"
+      ],
+      "ents": [
+
+      ],
+      "title": "Trump’s timely trip to chip country",
+      "link": "https://thehill.com/newsletters/1230-report/6259739-donald-trump-arizona-chip-factory-nvidia-fallout-jensen-huang-russia-ukraine-dc/",
+      "msg_id": 131,
+      "score": 6.29,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "Presented by American Resort Development Association — Plus: 👀 Putin to skip G20 summit {beacon}   It’s Friday. We’ve been waiting all morning for former national security adviser John Bolton’s sentencing for sharing classified information with his family.",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796407843,
+      "tokens": [
+        "renewable",
+        "energy",
+        "still",
+        "growing",
+        "globally",
+        "despite",
+        "collapse",
+        "climate",
+        "talks"
+      ],
+      "ents": [
+
+      ],
+      "title": "Renewable energy is still growing globally, despite collapse of UN climate talks",
+      "link": "https://www.pbs.org/newshour/world/renewable-energy-is-still-growing-globally-despite-collapse-of-un-climate-talks",
+      "msg_id": 132,
+      "score": 5.9,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "PBS"
+      ],
+      "sum": "Interest in renewable energy is booming, even as recent U.N. climate talks yielded some progress on electrification but failed to produce an agreement on reducing fossil fuel use.",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796408150,
+      "tokens": [
+        "michael",
+        "ruiz",
+        "thanksgiving",
+        "eve",
+        "attack",
+        "fuels",
+        "calls",
+        "hate",
+        "crime",
+        "probe",
+        "chef",
+        "lies",
+        "coma"
+      ],
+      "ents": [
+        "ruiz",
+        "thanksgiving",
+        "eve"
+      ],
+      "title": "MICHAEL RUIZ: Video of Thanksgiving Eve attack fuels calls for hate crime probe as chef lies in coma",
+      "link": "https://www.foxnews.com/us/michael-ruiz-video-thanksgiving-eve-attack-fuels-calls-hate-crime-probe-chef-lies-coma",
+      "msg_id": 133,
+      "score": 5.81,
+      "cat": "Crime",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Fox News"
+      ],
+      "sum": "Cellphone video of the Brooklyn D train beating that left chef Jie Cai \"Jacky\" Liang on life support is fueling calls for a hate crime investigation.",
+      "tags": "#Crime #USNews"
+    },
+    {
+      "t": 1796408464,
+      "tokens": [
+        "chinese",
+        "neuroscience",
+        "researcher",
+        "princeton",
+        "university",
+        "released",
+        "ice",
+        "detention"
+      ],
+      "ents": [
+        "princeton",
+        "university",
+        "ice"
+      ],
+      "title": "Chinese neuroscience researcher from Princeton University is released from ICE detention",
+      "link": "https://abcnews.com/US/wireStory/chinese-neuroscience-researcher-princeton-university-released-ice-detention-138670736",
+      "msg_id": 134,
+      "score": 6.48,
+      "cat": "Immigration",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "ABC News"
+      ],
+      "sum": "A Chinese neuroscience researcher at Princeton University has been released from an immigrant detention facility in Virginia following her arrest two weeks ago at a Washington-area airport",
+      "tags": "#Immigration #USNews"
+    },
+    {
+      "t": 1796408770,
+      "tokens": [
+        "hawaii",
+        "five",
+        "boston",
+        "public",
+        "actor",
+        "chi",
+        "mcbride",
+        "dies"
+      ],
+      "ents": [
+        "five",
+        "boston",
+        "public’",
+        "chi",
+        "mcbride"
+      ],
+      "title": "‘Hawaii Five-0’ and ‘Boston Public’ actor Chi McBride dies at 65",
+      "link": "https://www.nbcnews.com/news/us-news/chi-mcbride-dies-age-65-rcna612597",
+      "msg_id": 135,
+      "score": 4.55,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NBC News"
+      ],
+      "sum": "Towering actor Chi McBride died this week leaving a legacy filled with memorable television roles on shows like “Boston Public” and “Hawaii Five-0,” his union representatives confirmed.",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796409077,
+      "tokens": [
+        "harvard",
+        "delays",
+        "house",
+        "member",
+        "orientation",
+        "picket",
+        "line",
+        "boycott"
+      ],
+      "ents": [
+
+      ],
+      "title": "Harvard delays House new member orientation after picket-line boycott",
+      "link": "https://thehill.com/homenews/education/6259819-harvard-house-new-member-orientation-picket-line-boycott/",
+      "msg_id": 136,
+      "score": 6.29,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "An incoming member of Congress says that Harvard University had to delay its orientation for new lawmakers after dozens said they would not attend due to ongoing union strikes against the school.",
+      "tags": "#Politics #USNews #Congress"
+    },
+    {
+      "t": 1796409386,
+      "tokens": [
+        "nashville",
+        "zoo",
+        "celebrates",
+        "zoning",
+        "board",
+        "denies",
+        "application",
+        "nearby",
+        "data",
+        "center"
+      ],
+      "ents": [
+        "zoo"
+      ],
+      "title": "Nashville Zoo celebrates after zoning board denies application for nearby data center",
+      "link": "https://thehill.com/homenews/state-watch/6259845-nashville-zoo-zoning-board-data-center/",
+      "msg_id": 137,
+      "score": 5.69,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "During Thursday's hearing, Nashville Zoo representatives argued DC Blox does not have an issued permit or vested rights that would allow the project to move forward under the previous zoning classification.",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796409693,
+      "tokens": [
+        "congress",
+        "pushes",
+        "hearings",
+        "nvidia",
+        "chip",
+        "smuggling"
+      ],
+      "ents": [
+        "pushes",
+        "hearings",
+        "nvidia",
+        "chip",
+        "smuggling"
+      ],
+      "title": "Congress Pushes for More Hearings on Nvidia and Chip Smuggling",
+      "link": "https://www.nytimes.com/2026/12/04/us/nvidia-jensen-huang-congress.html",
+      "msg_id": 138,
+      "score": 6.16,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NYT"
+      ],
+      "sum": "Lawmakers in both parties want to deepen their inquiry into the chip giant after hearings with Jensen Huang left them with myriad questions.",
+      "tags": "#Politics #USNews #Congress"
+    },
+    {
+      "t": 1796410000,
+      "tokens": [
+        "campaign",
+        "finance",
+        "show",
+        "dems",
+        "eyeing",
+        "2028",
+        "set",
+        "themselves",
+        "2026"
+      ],
+      "ents": [
+        "dems"
+      ],
+      "title": "New campaign finance reports show how Dems eyeing 2028 set themselves up in 2026",
+      "link": "https://www.politico.com/news/2026/12/04/new-campaign-finance-reports-show-how-dems-eyeing-2028-set-themselves-up-in-2026-01193796",
+      "msg_id": 139,
+      "score": 6.46,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Politico"
+      ],
+      "sum": "Democrats floated as potential future presidential candidates are building up their war chests, starting leadership PACs and giving to state parties in early primary states.",
+      "tags": "#Politics #USNews"
+    },
+    {
+      "t": 1796410617,
+      "tokens": [
+        "supreme",
+        "court",
+        "rejects",
+        "appeal",
+        "religious",
+        "exemption",
+        "maine",
+        "school",
+        "vaccine",
+        "requirements"
+      ],
+      "ents": [
+        "maine"
+      ],
+      "title": "Supreme Court rejects appeal for religious exemption to Maine school vaccine requirements",
+      "link": "https://www.pbs.org/newshour/politics/supreme-court-rejects-appeal-for-religious-exemption-to-maine-school-vaccine-requirements",
+      "msg_id": 140,
+      "score": 6.47,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "PBS"
+      ],
+      "sum": "The high court turned back for now an emergency appeal from the group We The Patriots, which represented the father of a middle-school student who asked for an exception to two required shots.",
+      "tags": "#Politics #USNews #SCOTUS"
+    },
+    {
+      "t": 1796411228,
+      "tokens": [
+        "cobb",
+        "jensen",
+        "huang",
+        "controversy",
+        "lead",
+        "trump",
+        "impeachment"
+      ],
+      "ents": [
+        "cobb",
+        "jensen",
+        "huang"
+      ],
+      "title": "Ty Cobb: Jensen Huang controversy could lead to Trump impeachment",
+      "link": "https://thehill.com/homenews/administration/6259675-ty-cobb-predicts-trump-impeachment/",
+      "msg_id": 141,
+      "score": 5.54,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "A former lawyer for President Trump in his first term predicted Thursday that the ongoing Nvidia scandal would lead to the president’s third impeachment.",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796412758,
+      "tokens": [
+        "second",
+        "child",
+        "dies",
+        "measles",
+        "york",
+        "bringing",
+        "nationwide",
+        "death",
+        "toll"
+      ],
+      "ents": [
+        "york"
+      ],
+      "title": "Second child dies of measles in New York, bringing nationwide death toll to 16",
+      "link": "https://www.nbcnews.com/news/us-news/second-child-dies-measles-new-york-us-death-toll-16-rcna612843",
+      "msg_id": 142,
+      "score": 6.41,
+      "cat": "Health",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NBC News"
+      ],
+      "sum": "A second child in New York has died after contracting measles, health officials said Friday, amid the largest surge of the virus the U.S. has seen in decades.",
+      "tags": "#Health #USNews #NewYork"
+    },
+    {
+      "t": 1796413066,
+      "tokens": [
+        "democrats",
+        "keep",
+        "schumer",
+        "jeffries",
+        "showing",
+        "clout",
+        "center"
+      ],
+      "ents": [
+        "keep",
+        "schumer",
+        "jeffries",
+        "showing",
+        "clout",
+        "center"
+      ],
+      "title": "Democrats Keep Schumer and Jeffries, Showing the Clout of the Center",
+      "link": "https://www.nytimes.com/2026/12/04/us/politics/democrats-schumer-jeffries-centrism.html",
+      "msg_id": 143,
+      "score": 6.44,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NYT"
+      ],
+      "sum": "The overwhelming victories by the two established leaders demonstrated that while the party’s loudest voices are on the far left, its base of power in Congress remains in the middle.",
+      "tags": "#Politics #USNews #Congress"
+    },
+    {
+      "t": 1796413374,
+      "tokens": [
+        "digital",
+        "ids",
+        "raise",
+        "underage",
+        "drinking",
+        "privacy",
+        "concerns"
+      ],
+      "ents": [
+        "ids"
+      ],
+      "title": "Digital IDs raise underage drinking and privacy concerns",
+      "link": "https://thehill.com/policy/technology/6260000-digital-id-underage-drinking-privacy/",
+      "msg_id": 144,
+      "score": 5.69,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "Currently, 22 states offer digital IDs that residents can use instead of a physical driver's license at airports across the country.",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796414601,
+      "tokens": [
+        "trump",
+        "reacts",
+        "sleazebag",
+        "bolton",
+        "sentence",
+        "should",
+        "happen"
+      ],
+      "ents": [
+        "bolton"
+      ],
+      "title": "Trump reacts to 'sleazebag' Bolton's sentence: 'This is what should happen'",
+      "link": "https://thehill.com/regulation/court-battles/6260107-donald-trump-john-bolton-sentencing-reaction/",
+      "msg_id": 145,
+      "score": 6.36,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "President Trump on Friday welcomed the sentencing of his former national security adviser John Bolton, saying he “did not serve our Country well.” “John Bolton, a total sleazebag, has been sentenced to 6 months in prison for his numerous improprieties, and is…",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796414910,
+      "tokens": [
+        "senate",
+        "commerce",
+        "members",
+        "push",
+        "join",
+        "lutnick",
+        "hearing"
+      ],
+      "ents": [
+        "commerce",
+        "lutnick"
+      ],
+      "title": "Senate Commerce members push to join Lutnick hearing",
+      "link": "https://thehill.com/homenews/senate/6260059-senate-commerce-banking-lutnick-nvidia-hearing/",
+      "msg_id": 146,
+      "score": 6.31,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "Multiple members of the Senate Commerce Committee are pushing to be included in a Dec. 17 hearing with Commerce Secretary Howard Lutnick about his role in the Nvidia scandal.",
+      "tags": "#Politics #USNews"
+    },
+    {
+      "t": 1796415217,
+      "tokens": [
+        "house",
+        "hold",
+        "college",
+        "sports",
+        "bill",
+        "vote",
+        "next",
+        "week"
+      ],
+      "ents": [
+
+      ],
+      "title": "House to hold college sports bill vote next week",
+      "link": "https://thehill.com/policy/sports-gaming/6260056-house-to-vote-pcsa-legislation/",
+      "msg_id": 147,
+      "score": 6.2,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "The House is expected to hold a series of votes next week on the Protect College Sports Act, a GOP measure endorsed by President Trump and passed by the Senate that seeks to regulate the big business of college athletics. Sen.",
+      "tags": "#Politics #USNews #Trump #Texas"
+    },
+    {
+      "t": 1796415524,
+      "tokens": [
+        "arizona",
+        "state",
+        "hockey",
+        "player",
+        "catastrophic",
+        "brain",
+        "injury",
+        "heat",
+        "stroke",
+        "workout",
+        "parents",
+        "say"
+      ],
+      "ents": [
+        "state"
+      ],
+      "title": "Arizona State hockey player has ‘catastrophic’ brain injury from heat stroke in workout, parents say",
+      "link": "https://www.nbcnews.com/news/us-news/arizona-state-hockey-player-catastrophic-brain-injury-heat-stroke-work-rcna612828",
+      "msg_id": 148,
+      "score": 5.98,
+      "cat": "Crime",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NBC News"
+      ],
+      "sum": "The parents of Arizona State University hockey player Matthew Mayich said their son suffered a “catastrophic, irreversible brain injury” due to heat stroke endured at an ill-advised summer workout, court records showed.",
+      "tags": "#Crime #USNews"
+    },
+    {
+      "t": 1796415838,
+      "tokens": [
+        "houston",
+        "area",
+        "shooting",
+        "injured",
+        "deputies",
+        "child",
+        "left",
+        "suspect",
+        "dead"
+      ],
+      "ents": [
+
+      ],
+      "title": "A Houston-area shooting has injured 4 deputies and a child and left a suspect dead",
+      "link": "https://abcnews.com/US/wireStory/houston-area-shooting-injured-4-deputies-child-left-138670448",
+      "msg_id": 149,
+      "score": 5.03,
+      "cat": "Crime",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "ABC News"
+      ],
+      "sum": "Authorities say four sheriff’s deputies have been shot and a suspect has died in a standoff in a home north of Houston",
+      "tags": "#Crime #USNews"
+    },
+    {
+      "t": 1796416146,
+      "tokens": [
+        "aided",
+        "china",
+        "hacked",
+        "several",
+        "agencies"
+      ],
+      "ents": [
+        "china",
+        "hacked",
+        "several",
+        "agencies"
+      ],
+      "title": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
+      "link": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
+      "msg_id": 150,
+      "score": 6.44,
+      "cat": "Tech",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NYT"
+      ],
+      "sum": "Recent intrusions into systems used by the C.I.A., the F.B.I. and the Agriculture Department appear likely to be the work of China-affiliated hackers, officials said.",
+      "tags": "#Tech #USNews"
+    },
+    {
+      "t": 1796416452,
+      "tokens": [
+        "clancy",
+        "lawyers",
+        "urge",
+        "massachusetts",
+        "supreme",
+        "court",
+        "drop",
+        "case",
+        "citing",
+        "juror",
+        "hijacking"
+      ],
+      "ents": [
+        "massachusetts"
+      ],
+      "title": "Clancy lawyers urge Massachusetts Supreme Court to drop case citing juror ‘hijacking’",
+      "link": "https://thehill.com/homenews/state-watch/6259937-lindsay-clancy-trial-massachusetts-supreme-court/",
+      "msg_id": 151,
+      "score": 6.4,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "Lindsay Clancy's attorneys are asking Massachusett's highest court to throw out the case against her.",
+      "tags": "#Politics #USNews #SCOTUS"
+    },
+    {
+      "t": 1796416761,
+      "tokens": [
+        "duffy",
+        "keep",
+        "john",
+        "wayne",
+        "airport",
+        "name",
+        "faa",
+        "system",
+        "despite",
+        "removal",
+        "vote"
+      ],
+      "ents": [
+        "john",
+        "wayne",
+        "airport",
+        "faa"
+      ],
+      "title": "Duffy to keep John Wayne Airport's name in FAA's system despite removal vote",
+      "link": "https://thehill.com/homenews/state-watch/6260138-duffy-keeps-john-wayne-airport/",
+      "msg_id": 152,
+      "score": 6.18,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "Transportation Secretary Sean Duffy said Friday he directed the Federal Aviation Administration to “LOCK IN” John Wayne Airport’s name on its charts after Orange County, Calif., voted to remove Wayne's name from the county airport over past racist comments.",
+      "tags": "#Politics #USNews"
+    },
+    {
+      "t": 1796417068,
+      "tokens": [
+        "mexico",
+        "600",
+        "drums",
+        "radioactive",
+        "waste",
+        "lab",
+        "pose",
+        "significant",
+        "risk"
+      ],
+      "ents": [
+        "mexico"
+      ],
+      "title": "New Mexico says 2,600 drums of radioactive waste at US lab pose a significant risk",
+      "link": "https://abcnews.com/US/wireStory/new-mexico-2600-drums-radioactive-waste-us-lab-138675470",
+      "msg_id": 153,
+      "score": 6.47,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "ABC News"
+      ],
+      "sum": "New Mexico environmental officials are moving to revoke a permit for storing hazardous waste at the nation’s only underground nuclear waste repository and impose stiffer sanctions on the federal government",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796417377,
+      "tokens": [
+        "doordash",
+        "impacted",
+        "cyberattack",
+        "here",
+        "know"
+      ],
+      "ents": [
+        "here"
+      ],
+      "title": "DoorDash impacted by an AI cyberattack: Here's what to know",
+      "link": "https://thehill.com/policy/technology/6260030-doordash-ai-cybersecurity-breach-what-to-know/",
+      "msg_id": 154,
+      "score": 5.7,
+      "cat": "Tech",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "Delivery giant DoorDash announced that it was hit by a cybersecurity attack last month.",
+      "tags": "#Tech #USNews"
+    },
+    {
+      "t": 1796417691,
+      "tokens": [
+        "notable",
+        "deaths",
+        "2026"
+      ],
+      "ents": [
+        "deaths"
+      ],
+      "title": "Notable Deaths in 2026",
+      "link": "https://www.cbsnews.com/pictures/notable-deaths-in-2026/",
+      "msg_id": 155,
+      "score": 4.82,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "CBS News"
+      ],
+      "sum": "A look back at the esteemed personalities who've left us this year, who'd touched us with their innovation, creativity and humanity.",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796418302,
+      "tokens": [
+        "commission",
+        "fine",
+        "arts",
+        "oks",
+        "return",
+        "confederate",
+        "memorial",
+        "arlington",
+        "national",
+        "cemetery"
+      ],
+      "ents": [
+        "fine",
+        "arts",
+        "oks",
+        "confederate",
+        "arlington",
+        "national",
+        "cemetery"
+      ],
+      "title": "Commission of Fine Arts OKs return of Confederate memorial to Arlington National Cemetery",
+      "link": "https://thehill.com/homenews/administration/6260367-confederate-memorial-arlington-return/",
+      "msg_id": 156,
+      "score": 6.44,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "The U.S. Commission of Fine Arts greenlit a proposal to return a Confederate memorial to Arlington National Cemetery, reversing the Defense Department’s 2023 decision to remove it.",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796418915,
+      "tokens": [
+        "rocky",
+        "huang",
+        "hearing",
+        "big",
+        "setback",
+        "nvidia",
+        "experts",
+        "say"
+      ],
+      "ents": [
+        "huang",
+        "nvidia"
+      ],
+      "title": "Rocky Huang hearing is a big setback for Nvidia, experts say",
+      "link": "https://www.cbsnews.com/news/jensen-huang-senate-hearing-nvidia-china-megaspeed/",
+      "msg_id": 157,
+      "score": 5.98,
+      "cat": "Economy",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "CBS News"
+      ],
+      "sum": "If the Nvidia CEO hoped his trip to Capitol Hill would defuse the scandal, he was wrong. \"The knives are going to get sharpened,\" one Wall Street analyst said.",
+      "tags": "#Economy #USNews"
+    },
+    {
+      "t": 1796419222,
+      "tokens": [
+        "house",
+        "gop",
+        "looks",
+        "extend",
+        "stock",
+        "trading",
+        "restrictions",
+        "president",
+        "supreme",
+        "court"
+      ],
+      "ents": [
+
+      ],
+      "title": "House GOP looks to extend stock trading restrictions to the president and Supreme Court",
+      "link": "https://www.pbs.org/newshour/politics/house-gop-looks-to-extend-stock-trading-restrictions-to-the-president-and-supreme-court",
+      "msg_id": 158,
+      "score": 6.43,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "PBS"
+      ],
+      "sum": "While they still have the majority, House Republicans are expected to take one final crack next week at passing a bill to curb stock trading by members of Congress and the Supreme Court, as well as the president and vice president.",
+      "tags": "#Politics #USNews #Congress #SCOTUS"
+    },
+    {
+      "t": 1796423161,
+      "tokens": [
+        "trump",
+        "pardons",
+        "singer",
+        "billie",
+        "holiday",
+        "golfer",
+        "stephen",
+        "ames"
+      ],
+      "ents": [
+        "billie",
+        "holiday",
+        "stephen",
+        "ames"
+      ],
+      "title": "Trump pardons singer Billie Holiday, golfer Stephen Ames",
+      "link": "https://www.cbsnews.com/news/trump-pardons-billie-holiday-stephen-ames-clemency/",
+      "msg_id": 159,
+      "score": 6.42,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "CBS News"
+      ],
+      "sum": "President Trump granted clemency to dozens of people this week, including a posthumous pardon for jazz singer Billie Holiday and a pardon for professional golfer Stephen Ames.",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796426618,
+      "tokens": [
+        "san",
+        "antonio",
+        "police",
+        "say",
+        "person",
+        "shot",
+        "ice",
+        "officer",
+        "hospitalized",
+        "critical",
+        "condition",
+        "agent",
+        "shoots",
+        "man"
+      ],
+      "ents": [
+        "antonio",
+        "ice",
+        "agent",
+        "shoots",
+        "man",
+        "san",
+        "police",
+        "say"
+      ],
+      "title": "San Antonio police say a person shot by ICE officer is hospitalized in critical condition",
+      "link": "https://www.pbs.org/newshour/nation/san-antonio-police-say-a-person-shot-by-ice-officer-is-hospitalized-in-critical-condition",
+      "msg_id": 160,
+      "score": 12.38,
+      "cat": "Politics",
+      "sources": 3,
+      "breaking": false,
+      "srcs": [
+        "PBS",
+        "NYT",
+        "The Hill"
+      ],
+      "sum": "A person was shot by an ICE officer and taken to a hospital, authorities said Friday after the latest in a string of shootings since President Donald Trump launched a nationwide immigration crackdown after he returned to office.",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796429150,
+      "tokens": [
+        "goes",
+        "strait",
+        "hormuz",
+        "drone",
+        "boat",
+        "helps",
+        "rescue",
+        "pilot",
+        "rescued",
+        "downed",
+        "near"
+      ],
+      "ents": [
+        "strait",
+        "hormuz"
+      ],
+      "title": "F-16 goes down over Strait of Hormuz and drone boat helps rescue pilot, U.S. says",
+      "link": "https://www.pbs.org/newshour/world/f-16-goes-down-over-strait-of-hormuz-and-drone-boat-helps-rescue-pilot-u-s-says",
+      "msg_id": 161,
+      "score": 12.46,
+      "cat": "Politics",
+      "sources": 3,
+      "breaking": false,
+      "srcs": [
+        "PBS",
+        "NBC News",
+        "CBS News"
+      ],
+      "sum": "President Donald Trump said Friday that an F-16 fighter jet crashed in the Middle East but the pilot is \"fine\" and in \"great shape.\" The president, however, said it's unclear exactly what happened to the plane.",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796435579,
+      "tokens": [
+        "trump",
+        "official",
+        "huang",
+        "lost",
+        "security",
+        "clearance",
+        "plans",
+        "reinstatement",
+        "leaving",
+        "nvidia",
+        "month"
+      ],
+      "ents": [
+        "huang",
+        "nvidia",
+        "security",
+        "clearance",
+        "revoked",
+        "resignation"
+      ],
+      "title": "Trump official says Huang lost security clearance, 'no plans' for reinstatement",
+      "link": "https://thehill.com/policy/technology/6260847-nvidia-ceo-security-clearance-revoked/",
+      "msg_id": 163,
+      "score": 15.21,
+      "cat": "Politics",
+      "sources": 4,
+      "breaking": false,
+      "srcs": [
+        "The Hill",
+        "CBS News",
+        "NYT",
+        "NBC News"
+      ],
+      "sum": "Energy Secretary Chris Wright said Friday Nvidia CEO Jensen Huang lost the security clearance needed for government lab access when he resigned amid a high-profile scandal surrounding his extramarital affairs, one of which involved an alleged Chinese…",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796438951,
+      "tokens": [
+        "judge",
+        "strikes",
+        "trump",
+        "administration",
+        "policy",
+        "allows",
+        "detention",
+        "refugees",
+        "country",
+        "legally"
+      ],
+      "ents": [
+
+      ],
+      "title": "Judge strikes down Trump administration policy that allows detention of refugees in country legally",
+      "link": "https://abcnews.com/US/wireStory/judge-strikes-trump-administration-policy-allows-detention-refugees-138681454",
+      "msg_id": 165,
+      "score": 6.43,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "ABC News"
+      ],
+      "sum": "A federal judge has struck down a Trump administration policy that could lead to the detention of tens of thousands of refugees who are lawfully in the U.S. but have not yet received permanent residency",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796442410,
+      "tokens": [
+        "trump",
+        "calls",
+        "iran",
+        "war",
+        "political",
+        "toll",
+        "small",
+        "price",
+        "pay",
+        "hints",
+        "full",
+        "scale"
+      ],
+      "ents": [
+        "calls",
+        "iran",
+        "war",
+        "political",
+        "toll",
+        "small",
+        "price",
+        "pay’",
+        "hints",
+        "full",
+        "scale"
+      ],
+      "title": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War",
+      "link": "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html",
+      "msg_id": 166,
+      "score": 6.21,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NYT"
+      ],
+      "sum": "Speaking to a hawkish audience a month after his party’s midterm elections losses, the president said that in the Iran war, the United States could “finish them off whenever we want.”",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796445862,
+      "tokens": [
+        "trump",
+        "ambassador",
+        "michael",
+        "waltz",
+        "press",
+        "secretary",
+        "names",
+        "mike",
+        "white",
+        "house"
+      ],
+      "ents": [
+        "michael",
+        "waltz",
+        "mike",
+        "ambassador"
+      ],
+      "title": "Trump hints at new administration role for UN Ambassador Mike Waltz",
+      "link": "https://thehill.com/homenews/administration/6260984-trump-hints-waltz-new-role/",
+      "msg_id": 167,
+      "score": 12.47,
+      "cat": "Politics",
+      "sources": 3,
+      "breaking": false,
+      "srcs": [
+        "NBC News",
+        "CBS News",
+        "The Hill"
+      ],
+      "sum": "President Trump hinted Friday that U.S. Ambassador to the United Nations Mike Waltz may be up for a new position within the administration. “Michael Waltz — we may be making a change,” Trump said at the Ronald Reagan National Defense Forum Friday night.",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796449290,
+      "tokens": [
+        "highlights",
+        "nvidia",
+        "ceo",
+        "jensen",
+        "huang",
+        "hour",
+        "house",
+        "interview",
+        "meeting",
+        "alice",
+        "deleted",
+        "messages",
+        "call",
+        "vance",
+        "testimony",
+        "misses",
+        "sec",
+        "deadline",
+        "quarterly",
+        "investigates",
+        "affairs"
+      ],
+      "ents": [
+        "nvidia",
+        "ceo",
+        "jensen",
+        "huang",
+        "alice",
+        "highlights",
+        "sec"
+      ],
+      "title": "Highlights from Nvidia CEO Jensen Huang's 12-hour House interview",
+      "link": "https://www.cbsnews.com/news/jensen-huang-transcript-release/",
+      "msg_id": 168,
+      "score": 11.18,
+      "cat": "Politics",
+      "sources": 3,
+      "breaking": false,
+      "srcs": [
+        "CBS News",
+        "NBC News",
+        "PBS"
+      ],
+      "sum": "It was the first time since being ousted and then reinstated as CEO that Nvidia's Jensen Huang appeared before lawmakers. The House members who questioned him were not satisfied.",
+      "tags": "#Politics #USNews"
+    },
+    {
+      "t": 1796452505,
+      "tokens": [
+        "supreme",
+        "court",
+        "declines",
+        "stop",
+        "execution",
+        "fort",
+        "hood",
+        "shooter",
+        "allows",
+        "nidal",
+        "malik",
+        "hasan"
+      ],
+      "ents": [
+        "fort",
+        "hood",
+        "allows",
+        "execution",
+        "shooter",
+        "nidal",
+        "malik",
+        "hasan",
+        "reverberates",
+        "cole",
+        "terror",
+        "trial"
+      ],
+      "title": "Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan",
+      "link": "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html",
+      "msg_id": 169,
+      "score": 7.16,
+      "cat": "Politics",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "CBS News",
+        "NYT"
+      ],
+      "sum": "Lawyers for former Maj. Nidal Malik Hasan had asked the justices to pause his execution to give him the opportunity to challenge his conviction and death sentence in the federal courts.",
+      "tags": "#Politics #USNews #SCOTUS"
+    },
+    {
+      "t": 1796457306,
+      "tokens": [
+        "trump",
+        "grants",
+        "posthumous",
+        "pardon",
+        "billie",
+        "holiday",
+        "receives"
+      ],
+      "ents": [
+        "billie",
+        "holiday",
+        "receives",
+        "posthumous",
+        "pardon"
+      ],
+      "title": "Trump grants posthumous pardon to Billie Holiday",
+      "link": "https://thehill.com/homenews/administration/6260998-trump-pardons-billie-holiday/",
+      "msg_id": 170,
+      "score": 7.62,
+      "cat": "Politics",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "The Hill",
+        "NYT"
+      ],
+      "sum": "President Trump awarded a posthumous pardon to American jazz icon Billie Holiday as part of a series of over 60 clemency grants.",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796460147,
+      "tokens": [
+        "even",
+        "without",
+        "livestream",
+        "military",
+        "execution",
+        "hasan",
+        "killing",
+        "people",
+        "media",
+        "event"
+      ],
+      "ents": [
+        "hasan"
+      ],
+      "title": "Even without a livestream, military execution of Hasan for killing 13 people is a media event",
+      "link": "https://abcnews.com/US/wireStory/livestream-military-execution-hasan-killing-13-people-media-138685244",
+      "msg_id": 171,
+      "score": 5.08,
+      "cat": "Defense",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "ABC News"
+      ],
+      "sum": "The execution of Fort Hood shooter Nidal Hasan is a significant media event, even without a livestream",
+      "tags": "#Defense #USNews"
+    },
+    {
+      "t": 1796463414,
+      "tokens": [
+        "gambians",
+        "begin",
+        "voting",
+        "marbles",
+        "president",
+        "barrow",
+        "seeks",
+        "third",
+        "term"
+      ],
+      "ents": [
+        "barrow"
+      ],
+      "title": "Gambians begin voting with marbles as President Barrow seeks a third term",
+      "link": "https://abcnews.com/US/wireStory/gambians-begin-voting-marbles-president-barrow-seeks-term-138686036",
+      "msg_id": 172,
+      "score": 5.6,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "ABC News"
+      ],
+      "sum": "",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796463869,
+      "tokens": [
+        "memorial",
+        "set",
+        "beloved",
+        "fiona",
+        "hippo",
+        "cincinnati",
+        "park"
+      ],
+      "ents": [
+        "fiona",
+        "cincinnati"
+      ],
+      "title": "Memorial set for beloved Fiona the hippo at a Cincinnati park",
+      "link": "https://abcnews.com/US/wireStory/memorial-set-beloved-fiona-hippo-cincinnati-park-138685365",
+      "msg_id": 173,
+      "score": 4.56,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "ABC News"
+      ],
+      "sum": "Fiona the hippo is being remembered during a public memorial at a Cincinnati park",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796464177,
+      "tokens": [
+        "foreign",
+        "executives",
+        "concerns",
+        "grow",
+        "china",
+        "warns",
+        "risks"
+      ],
+      "ents": [
+        "china"
+      ],
+      "title": "Foreign executives' concerns grow over China as US warns of risks",
+      "link": "https://abcnews.com/US/wireStory/foreign-executives-concerns-grow-china-us-warns-risks-138683954",
+      "msg_id": 174,
+      "score": 4.07,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "ABC News"
+      ],
+      "sum": "Recent changes in Chinese laws and policies that could potentially impact foreign businesses' operations and planning have raised concerns",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796464483,
+      "tokens": [
+        "chef",
+        "brutally",
+        "beaten",
+        "subway",
+        "assault",
+        "dies",
+        "family",
+        "announces"
+      ],
+      "ents": [
+
+      ],
+      "title": "Chef brutally beaten in subway assault dies, his family announces",
+      "link": "https://www.cbsnews.com/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/",
+      "msg_id": 175,
+      "score": 3.61,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "CBS News"
+      ],
+      "sum": "The Brooklyn chef who was beaten in a vicious attack when he stepped off a D train in Borough Park on Thanksgiving Eve has died, his family announced Friday.",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796464790,
+      "tokens": [
+        "cruz",
+        "defends",
+        "huang",
+        "breaking",
+        "senate",
+        "colleagues"
+      ],
+      "ents": [
+        "huang"
+      ],
+      "title": "Cruz defends Huang, breaking with Senate colleagues",
+      "link": "https://thehill.com/homenews/senate/6260933-ted-cruz-defends-huang-nvidia-senate/",
+      "msg_id": 176,
+      "score": 3.5,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "Texas Sen.",
+      "tags": "#Politics #USNews #Texas"
+    },
+    {
+      "t": 1796465098,
+      "tokens": [
+        "leadership",
+        "fight",
+        "reveals",
+        "party",
+        "trump",
+        "conundrum"
+      ],
+      "ents": [
+        "fight",
+        "reveals",
+        "party",
+        "conundrum"
+      ],
+      "title": "G.O.P. Leadership Fight Reveals the Party’s Trump Conundrum",
+      "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-republican-party-chairman-fight.html",
+      "msg_id": 177,
+      "score": 6.48,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NYT"
+      ],
+      "sum": "The president’s handpicked chair of the Republican National Committee is facing a challenge that has exposed the party’s divide over how to move forward after brutal midterm defeats.",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796465410,
+      "tokens": [
+        "fact",
+        "checking",
+        "trump",
+        "statements"
+      ],
+      "ents": [
+        "checking",
+        "trump",
+        "statements"
+      ],
+      "title": "Fact-Checking Trump’s Statements on A.I.",
+      "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-fact-check-ai.html",
+      "msg_id": 178,
+      "score": 6.44,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NYT"
+      ],
+      "sum": "The president has overstated the United States’ lead on artificial intelligence globally and enthusiasm for data centers at home.",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796465721,
+      "tokens": [
+        "military",
+        "firing",
+        "squad",
+        "follows",
+        "contentious",
+        "period",
+        "executions"
+      ],
+      "ents": [
+        "firing",
+        "squad",
+        "follows",
+        "contentious",
+        "period",
+        "executions"
+      ],
+      "title": "Military’s Firing Squad Follows a Contentious Period of Executions in U.S.",
+      "link": "https://www.nytimes.com/2026/12/05/us/militarys-firing-squad-follows-a-contentious-period-of-executions-in-us.html",
+      "msg_id": 179,
+      "score": 6.39,
+      "cat": "Defense",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NYT"
+      ],
+      "sum": "The botched execution of Christa Pike has renewed the focus on capital punishment across the country.",
+      "tags": "#Defense #USNews"
+    },
+    {
+      "t": 1796466028,
+      "tokens": [
+        "facing",
+        "younger",
+        "challenger",
+        "maxine",
+        "waters",
+        "pushes",
+        "keep",
+        "post"
+      ],
+      "ents": [
+        "younger",
+        "challenger",
+        "maxine",
+        "waters",
+        "pushes",
+        "keep",
+        "post"
+      ],
+      "title": "Facing a Younger Challenger, Maxine Waters, 88, Pushes to Keep Her Post",
+      "link": "https://www.nytimes.com/2026/12/05/us/politics/maxine-waters-house-of-representatives.html",
+      "msg_id": 180,
+      "score": 6.35,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NYT"
+      ],
+      "sum": "The congresswoman, defying calls for generational change, wants a final opportunity to chair a key House committee.",
+      "tags": "#Politics #USNews"
+    },
+    {
+      "t": 1796466334,
+      "tokens": [
+        "americans",
+        "giving",
+        "polarized",
+        "politics"
+      ],
+      "ents": [
+        "giving",
+        "polarized",
+        "politics"
+      ],
+      "title": "The Americans Who Are Giving Up on Polarized Politics",
+      "link": "https://www.nytimes.com/2026/12/05/us/politics/grass-roots-politics.html",
+      "msg_id": 181,
+      "score": 6.29,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NYT"
+      ],
+      "sum": "A decade into the Trump era, the grimly familiar patterns of American partisanship may be changing.",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796466641,
+      "tokens": [
+        "trump",
+        "golf",
+        "course",
+        "case",
+        "takes",
+        "toxic",
+        "turn",
+        "judge",
+        "reyes",
+        "inbox"
+      ],
+      "ents": [
+        "golf",
+        "course",
+        "case",
+        "takes",
+        "toxic",
+        "turn",
+        "judge",
+        "reyes",
+        "inbox"
+      ],
+      "title": "Trump Golf Course Case Takes Toxic Turn in Judge Reyes’s Inbox",
+      "link": "https://www.nytimes.com/2026/12/05/us/politics/judge-reyes-threats-golf-course-trump.html",
+      "msg_id": 182,
+      "score": 6.25,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NYT"
+      ],
+      "sum": "What began as a dispute over a D.C. golf course has become a magnet for bitter and belligerent letters to the judge handling it.",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796466902,
+      "tokens": [
+        "deported",
+        "nicaraguan",
+        "mexico",
+        "actually",
+        "ended",
+        "africa"
+      ],
+      "ents": [
+        "nicaraguan",
+        "mexico",
+        "africa"
+      ],
+      "title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
+      "link": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
+      "msg_id": 183,
+      "score": 6.21,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NPR"
+      ],
+      "sum": "Advocates say the case of Ruddy Centeno Morales highlights some of the pitfalls of the Trump administration's rapid deportation of migrants to countries where they have no ties.",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796467252,
+      "tokens": [
+        "expert",
+        "good",
+        "neighboring",
+        "wishes",
+        "folks",
+        "next",
+        "door"
+      ],
+      "ents": [
+
+      ],
+      "title": "What an expert in good neighboring wishes you'd do for the folks next door",
+      "link": "https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
+      "msg_id": 184,
+      "score": 5.68,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NPR"
+      ],
+      "sum": "David Burton started a program to help people become better neighbors. His hot take? We don't need more \"good\" neighbors. We need engaged ones.",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796467563,
+      "tokens": [
+        "some",
+        "patients",
+        "psychedelic",
+        "treatment",
+        "brings",
+        "troubles"
+      ],
+      "ents": [
+
+      ],
+      "title": "For some patients, psychedelic treatment brings new troubles",
+      "link": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
+      "msg_id": 185,
+      "score": 5.62,
+      "cat": "Health",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NPR"
+      ],
+      "sum": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs.",
+      "tags": "#Health #USNews"
+    },
+    {
+      "t": 1796467871,
+      "tokens": [
+        "emergency",
+        "cities",
+        "brace",
+        "medicaid",
+        "cuts",
+        "disaster",
+        "plans"
+      ],
+      "ents": [
+        "cities",
+        "medicaid"
+      ],
+      "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
+      "link": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
+      "msg_id": 186,
+      "score": 5.57,
+      "cat": "Health",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NPR"
+      ],
+      "sum": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts. Health coverage for 40,000 Bostonians is at stake, city officials say.",
+      "tags": "#Health #USNews"
+    },
+    {
+      "t": 1796468178,
+      "tokens": [
+        "trump",
+        "renames",
+        "southern",
+        "california",
+        "forest",
+        "mountain",
+        "john",
+        "wayne"
+      ],
+      "ents": [
+        "southern",
+        "california",
+        "john",
+        "wayne"
+      ],
+      "title": "Trump renames Southern California forest, mountain after John Wayne",
+      "link": "https://www.cbsnews.com/news/trump-rename-san-bernardino-national-forest-santiago-peak-john-wayne/",
+      "msg_id": 187,
+      "score": 3.87,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "CBS News"
+      ],
+      "sum": "President Trump announced he will rename the San Bernardino National Forest after John Wayne, following Orange County's decision to remove the actor's name from its Southern California airport.​",
+      "tags": "#Politics #USNews #Trump #California"
+    },
+    {
+      "t": 1796468485,
+      "tokens": [
+        "fort",
+        "hood",
+        "execution",
+        "resurfaces",
+        "pain",
+        "survivors",
+        "victims",
+        "families"
+      ],
+      "ents": [
+        "hood",
+        "execution",
+        "resurfaces",
+        "pain",
+        "survivors",
+        "victims’",
+        "families"
+      ],
+      "title": "Fort Hood Execution Resurfaces Pain for Survivors and Victims’ Families",
+      "link": "https://www.nytimes.com/2026/12/04/us/fort-hood-hasan-survivors-families.html",
+      "msg_id": 188,
+      "score": 3.0,
+      "cat": "Crime",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NYT"
+      ],
+      "sum": "Former Maj. Nidal Malik Hasan is scheduled to die by firing squad on Saturday for the 2009 mass shooting. Some survivors and families of the slain plan to watch, while others just want to move on.",
+      "tags": "#Crime #USNews"
+    },
+    {
+      "t": 1796468791,
+      "tokens": [
+        "nypd",
+        "hunts",
+        "two",
+        "suspects",
+        "man",
+        "stabbed",
+        "death",
+        "bronx",
+        "subway",
+        "station"
+      ],
+      "ents": [
+        "bronx"
+      ],
+      "title": "NYPD hunts two suspects after man stabbed to death at Bronx subway station",
+      "link": "https://www.foxnews.com/us/nypd-hunts-two-suspects-man-stabbed-death-bronx-subway-station",
+      "msg_id": 189,
+      "score": 5.92,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Fox News"
+      ],
+      "sum": "The NYPD said a 37-year-old man was stabbed to death during a train dispute that spilled onto the Grand Concourse platform in the Bronx.",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796469413,
+      "tokens": [
+        "vance",
+        "speech",
+        "brings",
+        "gop",
+        "factions",
+        "surface"
+      ],
+      "ents": [
+        "gop"
+      ],
+      "title": "Vance speech brings GOP's factions to surface",
+      "link": "https://thehill.com/homenews/administration/6260723-jd-vance-speech-republican-party-factions/",
+      "msg_id": 190,
+      "score": 6.36,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "Factions among Republicans are hardening as the party grapples with aspects of its identity in a post-Trump era.",
+      "tags": "#Politics #USNews #Trump"
+    },
+    {
+      "t": 1796472165,
+      "tokens": [
+        "zimbabwean",
+        "writer",
+        "won",
+        "prestigious",
+        "literary",
+        "award",
+        "then",
+        "came",
+        "allegations"
+      ],
+      "ents": [
+
+      ],
+      "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+      "link": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+      "msg_id": 191,
+      "score": 5.98,
+      "cat": "Tech",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NPR"
+      ],
+      "sum": "The case of a Zimbabwean writer cleared of AI-writing allegations has raised questions about racial bias, the reliability of AI detectors — and who gets to define human writing.",
+      "tags": "#Tech #USNews"
+    },
+    {
+      "t": 1796472473,
+      "tokens": [
+        "jensen",
+        "huang",
+        "divides",
+        "silicon",
+        "valley",
+        "congress"
+      ],
+      "ents": [
+        "huang",
+        "silicon",
+        "valley"
+      ],
+      "title": "Jensen Huang divides Silicon Valley from Congress",
+      "link": "https://thehill.com/policy/technology/6260595-nvidia-ceo-congress-tech-divide/",
+      "msg_id": 193,
+      "score": 5.93,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Hill"
+      ],
+      "sum": "The divide between Silicon Valley and Congress was on full display this week, when Nvidia CEO Jensen Huang's Capitol Hill appearances drew opposite reactions among lawmakers and the tech community.",
+      "tags": "#Politics #USNews #Congress"
+    },
+    {
+      "t": 1796473095,
+      "tokens": [
+        "etan",
+        "patz",
+        "case",
+        "longtime",
+        "suspect",
+        "tracked",
+        "deathbed"
+      ],
+      "ents": [
+        "patz"
+      ],
+      "title": "Etan Patz case: How a longtime suspect was tracked to his deathbed",
+      "link": "https://www.foxnews.com/us/etan-patz-case-how-longtime-suspect-tracked-deathbed",
+      "msg_id": 194,
+      "score": 5.85,
+      "cat": "Crime",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Fox News"
+      ],
+      "sum": "Filmmaker Josh Zeman raced to the deathbed of Jose Ramos, the convicted pedophile long suspected in Etan Patz's 1979 disappearance, hoping for answers.",
+      "tags": "#Crime #USNews"
+    },
+    {
+      "t": 1796474936,
+      "tokens": [
+        "florida",
+        "commissioner",
+        "george",
+        "kraus",
+        "property",
+        "tax",
+        "cuts",
+        "impact",
+        "local",
+        "budgets"
+      ],
+      "ents": [
+        "commissioner",
+        "george",
+        "kraus"
+      ],
+      "title": "Florida Commissioner George Kraus on how property tax cuts impact local budgets",
+      "link": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kraus-on-how-property-tax-cuts-impact-local-budgets",
+      "msg_id": 195,
+      "score": 6.43,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NPR"
+      ],
+      "sum": "NPR's Eyder Peralta speaks with Manatee County Commissioner George Kraus about the budgetary impacts of a Florida constitutional amendment that cut property tax revenues.",
+      "tags": "#USA #USNews #Florida"
+    },
+    {
+      "t": 1796475243,
+      "tokens": [
+        "parkland",
+        "survivor",
+        "jaclyn",
+        "corin",
+        "weapons",
+        "ban",
+        "case",
+        "before",
+        "supreme",
+        "court"
+      ],
+      "ents": [
+        "jaclyn",
+        "corin"
+      ],
+      "title": "Parkland survivor Jaclyn Corin on the weapons ban case before the Supreme Court",
+      "link": "https://www.npr.org/2026/12/05/nx-s1-6063636/parkland-survivor-jaclyn-corin-on-the-weapons-ban-case-before-the-supreme-court",
+      "msg_id": 196,
+      "score": 6.38,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NPR"
+      ],
+      "sum": "NPR's Eyder Peralta speaks to Jaclyn Corin, survivor of the 2018 mass shooting at Marjory Stoneman Douglas High School in Parkland, Fla, about the weapons ban case currently before the Supreme Court.",
+      "tags": "#Politics #USNews #SCOTUS"
+    },
+    {
+      "t": 1796475551,
+      "tokens": [
+        "foot",
+        "sinkhole",
+        "massachusetts",
+        "town",
+        "made",
+        "tourist",
+        "attraction"
+      ],
+      "ents": [
+        "massachusetts"
+      ],
+      "title": "What to do with a 30-foot sinkhole? A Massachusetts town made it a tourist attraction",
+      "link": "https://www.npr.org/2026/12/05/nx-s1-6065797/what-to-do-with-a-30-foot-sinkhole-a-massachusetts-town-made-it-a-tourist-attraction",
+      "msg_id": 197,
+      "score": 5.84,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NPR"
+      ],
+      "sum": "What to do when a sinkhole appears in your town? Easthampton, Mass., made their 30-foot void a tourist attraction.",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796475860,
+      "tokens": [
+        "fort",
+        "hood",
+        "gunman",
+        "executed",
+        "firing",
+        "squad",
+        "today"
+      ],
+      "ents": [
+        "hood"
+      ],
+      "title": "Fort Hood gunman to be executed by firing squad today",
+      "link": "https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/",
+      "msg_id": 198,
+      "score": 6.05,
+      "cat": "Defense",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "CBS News"
+      ],
+      "sum": "Nidal Hasan, who killed 13 people and wounded dozens more in a 2009 mass shooting at the Fort Hood Army post in Texas, is set to be executed by firing squad on Saturday.",
+      "tags": "#Defense #USNews #Texas"
+    },
+    {
+      "t": 1796476167,
+      "tokens": [
+        "doctors",
+        "can",
+        "explain",
+        "man",
+        "perfect",
+        "vision",
+        "rare",
+        "disease"
+      ],
+      "ents": [
+
+      ],
+      "title": "Doctors can't explain how a man has perfect vision after rare disease",
+      "link": "https://www.cbsnews.com/news/ocular-melanoma-eye-exam-radiation-vision/",
+      "msg_id": 199,
+      "score": 5.92,
+      "cat": "Health",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "CBS News"
+      ],
+      "sum": "John Callahan expected his eye exam to be normal. Then he found out he had ocular melanoma, a rare form of cancer.",
+      "tags": "#Health #USNews"
+    },
+    {
+      "t": 1796476481,
+      "tokens": [
+        "want",
+        "cut",
+        "own",
+        "christmas",
+        "tree",
+        "brothers",
+        "jim",
+        "pattiz",
+        "help"
+      ],
+      "ents": [
+        "christmas",
+        "brothers",
+        "jim",
+        "pattiz"
+      ],
+      "title": "Want to cut your own Christmas tree? Brothers Will and Jim Pattiz help you do it",
+      "link": "https://www.npr.org/2026/12/05/nx-s1-6062433/want-to-cut-your-own-christmas-tree-brothers-will-and-jim-pattiz-help-you-do-it",
+      "msg_id": 200,
+      "score": 5.71,
+      "cat": "USA",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "NPR"
+      ],
+      "sum": "Want to chop down your own Christmas tree? There's a public land permit for that. NPR's Eyder Peralta speaks with Will and Jim Pattiz, brothers who created a Christmas Tree Finder tool.",
+      "tags": "#USA #USNews"
+    },
+    {
+      "t": 1796476793,
+      "tokens": [
+        "california",
+        "woman",
+        "parole",
+        "killing",
+        "boyfriend",
+        "arrested",
+        "alleged",
+        "victoria",
+        "secret",
+        "black",
+        "friday",
+        "attack"
+      ],
+      "ents": [
+        "victoria",
+        "secret",
+        "black",
+        "friday"
+      ],
+      "title": "California woman on parole for killing boyfriend arrested after alleged Victoria’s Secret Black Friday attack",
+      "link": "https://www.foxnews.com/us/california-woman-parole-killing-boyfriend-arrested-victorias-secret-black-friday-attack",
+      "msg_id": 201,
+      "score": 6.34,
+      "cat": "Crime",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Fox News"
+      ],
+      "sum": "Kristina Nikole Pongracz pleaded not guilty to charges after an alleged Black Friday confrontation at a Victoria's Secret store in San Mateo, California.",
+      "tags": "#Crime #USNews #California"
+    },
+    {
+      "t": 1796477403,
+      "tokens": [
+        "vance",
+        "met",
+        "uae",
+        "qatar",
+        "discuss",
+        "iran",
+        "outreach",
+        "sources",
+        "say"
+      ],
+      "ents": [
+        "uae",
+        "qatar",
+        "iran"
+      ],
+      "title": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
+      "link": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+      "msg_id": 202,
+      "score": 6.48,
+      "cat": "Politics",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "CBS News"
+      ],
+      "sum": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
+      "tags": "#Politics #USNews #Trump"
+    }
+  ],
+  "seen_links": [
+    "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
+    "https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/",
+    "https://www.foxnews.com/us/nvidia-ceo-jensen-huang-testifies-public-senate-hearing-over-suspected-chinese-spy-more-top-headlines",
+    "https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539",
+    "https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539",
+    "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
+    "https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html",
+    "https://www.cbsnews.com/news/fort-hood-shooter-nidal-hasan-execution-firing-squad-appeals-court/",
+    "https://www.cbsnews.com/news/fort-hood-shooter-nidal-hasan-execution-firing-squad-appeals-court/",
+    "https://abcnews.com/US/wireStory/fort-hood-gunman-nidal-hasans-execution-firing-squad-138615269",
+    "https://www.nytimes.com/2026/12/03/us/politics/the-docket-barrett-guns.html",
+    "https://www.pbs.org/newshour/economy/u-s-unemployment-claims-tumble-to-181000-lowest-since-1969-as-layoffs-remain-scarce",
+    "https://abcnews.com/US/wireStory/us-unemployment-claims-tumble-181000-lowest-1969-layoffs-138629499",
+    "https://thehill.com/homenews/state-watch/6256877-nancy-guthrie-search-new-ransom-note-tmz/",
+    "https://www.foxnews.com/us/michael-ruiz-tmz-calls-out-nancy-guthrie-note-sender-new-claim-significant-information-abduction",
+    "https://www.npr.org/2026/12/03/nx-s1-6063558/smithsonian-african-american-museum",
+    "https://www.npr.org/2026/12/03/nx-s1-6063558/smithsonian-african-american-museum",
+    "https://abcnews.com/US/wireStory/shanita-brackett-named-director-smithsonians-african-american-museum-138633768",
+    "https://www.nytimes.com/2026/12/03/us/politics/trump-jeffries-call.html",
+    "https://abcnews.com/US/wireStory/trump-administration-wades-legal-fight-nycs-pied-terre-138641566",
+    "https://www.cbsnews.com/news/howard-lutnick-subpoena-senate-banking-committee-nvidia/",
+    "https://thehill.com/homenews/senate/6257476-senate-banking-subpoena-howard-lutnick/",
+    "https://www.nytimes.com/2026/12/03/us/california-death-penalty-rob-bonta.html",
+    "https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html",
+    "https://thehill.com/homenews/education/6257619-education-department-title-ix-dei/",
+    "https://www.cbsnews.com/news/pearl-harbor-telegram-alert-recovered-display-national-archives/",
+    "https://www.cbsnews.com/news/pearl-harbor-telegram-alert-recovered-display-national-archives/",
+    "https://www.cbsnews.com/news/nsa-post-quantum-security-ai-quantum-computing/",
+    "https://www.cbsnews.com/news/trump-signs-bipartisan-permitting-reform-bill-energy-projects-baaja/",
+    "https://www.cbsnews.com/news/trump-signs-bipartisan-permitting-reform-bill-energy-projects-baaja/",
+    "https://www.nytimes.com/2026/12/03/us/politics/native-americans-permitting-reform-law.html",
+    "https://thehill.com/homenews/senate/6257871-warren-nvidia-huang-handshake/",
+    "https://www.cbsnews.com/news/trump-to-announce-new-pardons/",
+    "https://www.cbsnews.com/news/trump-to-announce-new-pardons/",
+    "https://thehill.com/homenews/campaign/6257877-democrat-unseats-republican-ny-senate/",
+    "https://thehill.com/homenews/state-watch/6257057-pennsylvania-charges-withdrawal-agostino-abbatiello-penn-state-frat-cocaine-ring/",
+    "https://www.foxnews.com/us/state-drops-charges-against-penn-state-fraternity-cocaine-ringleader-suspect-federal-prosecutors-take-over",
+    "https://thehill.com/homenews/state-watch/6258112-nevada-gov-aaron-ford-fine/",
+    "https://www.nytimes.com/2026/12/03/us/politics/mississippi-republicans-state-supreme-court-map.html",
+    "https://thehill.com/homenews/state-watch/6258292-mississippi-legislature-approves-new-map/",
+    "https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813",
+    "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html",
+    "https://www.nbcnews.com/politics/2026-election/democrat-wins-house-recount-minnesota-pushing-partys-majority-260-seat-rcna612407",
+    "https://www.nbcnews.com/politics/2026-election/democrat-wins-house-recount-minnesota-pushing-partys-majority-260-seat-rcna612407",
+    "https://www.nbcnews.com/politics/politics-news/judge-blocks-washington-state-transgender-sports-law-rcna612739",
+    "https://www.nbcnews.com/politics/politics-news/judge-blocks-washington-state-transgender-sports-law-rcna612739",
+    "https://www.nytimes.com/2026/12/03/us/politics/washington-state-transgender-girls-sports.html",
+    "https://www.pbs.org/newshour/politics/washington-judge-halts-new-ban-on-transgender-girls-from-girls-school-sports",
+    "https://www.nbcnews.com/news/us-news/judge-orders-ice-release-princeton-phd-student-pending-asylum-claim-rcna612749",
+    "https://www.nbcnews.com/news/us-news/judge-orders-ice-release-princeton-phd-student-pending-asylum-claim-rcna612749",
+    "https://www.cbsnews.com/news/eva-yi-xie-release-princeton-student-detained-ice/",
+    "https://www.cbsnews.com/news/eva-yi-xie-release-princeton-student-detained-ice/",
+    "https://www.nytimes.com/2026/12/03/us/bear-torture-nc-asheville-indictment.html",
+    "https://www.nbcnews.com/news/us-news/north-carolina-father-sons-accused-luring-illegally-killing-dozens-bla-rcna612735",
+    "https://abcnews.com/US/wireStory/trumps-east-potomac-park-golf-plan-approved-despite-138654918",
+    "https://www.nytimes.com/2026/12/03/us/politics/trump-golf-course-sculpture-garden-potomac-parks.html",
+    "https://www.nytimes.com/2026/12/04/us/la-river-rafter-storm-ice.html",
+    "https://abcnews.com/US/wireStory/moscow-demands-journalists-release-ice-custody-dhs-admitted-138652116",
+    "https://www.nbcnews.com/world/russia/moscow-demands-journalists-release-ice-custody-dhs-says-shouldnt-admit-rcna612744",
+    "https://www.cbsnews.com/news/judge-extends-block-trump-triumphal-arch-veterans-kennedy-family/",
+    "https://www.cbsnews.com/news/judge-extends-block-trump-triumphal-arch-veterans-kennedy-family/",
+    "https://abcnews.com/US/wireStory/trump-promenade-agenda-dec-31-meeting-official-138649708",
+    "https://abcnews.com/US/wireStory/trump-administration-investigating-28-us-colleges-affinity-housing-138651283",
+    "https://abcnews.com/US/wireStory/federal-judge-blocks-trumps-proposed-arch-adding-barrier-138657549",
+    "https://abcnews.com/US/wireStory/us-soldiers-accounts-contradict-armys-finding-made-effort-138651613",
+    "https://abcnews.com/US/wireStory/trump-heads-arizona-highlight-jobs-tied-ai-boom-138656587",
+    "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
+    "https://abcnews.com/US/wireStory/husband-former-laws-hong-kong-socialite-abby-choi-138655459",
+    "https://abcnews.com/US/wireStory/growing-ad-hoc-bike-movement-giving-bikes-reshaping-138655997",
+    "https://thehill.com/homenews/senate/6258788-jensen-huang-warren-banking-hearing/",
+    "https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html",
+    "https://www.nytimes.com/2026/12/03/us/politics/jensen-huang-security-clearance-testimony.html",
+    "https://abcnews.com/US/wireStory/250-years-dedicated-reenactors-corners-face-american-revolution-138632025",
+    "https://www.cbsnews.com/news/house-districts-flipped-2026-midterm-elections/",
+    "https://www.cbsnews.com/news/house-districts-flipped-2026-midterm-elections/",
+    "https://www.nytimes.com/2026/12/03/us/reporters-leaks-law-trump-doj.html",
+    "https://thehill.com/newsletters/defense-national-security/6258668-us-military-leaders-press-congress-to-pass-ndaa/",
+    "https://www.nytimes.com/2026/12/03/us/washington-correction-deputy-fired-reckless-driving.html",
+    "https://www.nytimes.com/2026/12/03/us/california-ranch-animals-dead-storm.html",
+    "https://www.foxnews.com/us/ice-arrests-canadian-streamer-went-viral-rafting-la-floodwaters",
+    "https://abcnews.com/US/wireStory/former-nasa-contractor-admits-stealing-lunar-rover-wheel-138645331",
+    "https://abcnews.com/US/wireStory/woman-detained-father-ice-seattle-airport-details-confrontation-138653942",
+    "https://abcnews.com/US/wireStory/agreed-secretary-general-dec-31-deadline-nears-138656632",
+    "https://thehill.com/homenews/house/6258472-lawmakers-trump-executive-order-contractors-rico/",
+    "https://www.nytimes.com/2026/12/04/us/ilhan-omar-husband-investigation-cannabis.html",
+    "https://www.nytimes.com/2026/12/04/us/politics/midterm-elections-dark-money.html",
+    "https://www.nytimes.com/2026/12/04/us/maggie-ellis-texas-supreme-court.html",
+    "https://www.nytimes.com/2026/12/04/us/bus-driver-shot-culver-city-los-angeles.html",
+    "https://www.politico.com/gallery/2026/12/04/the-nations-cartoonists-on-the-week-in-politics-01192390",
+    "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
+    "https://www.politico.com/news/2026/12/04/lgbtq-victory-fund-staff-leadership-01192892",
+    "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/",
+    "https://www.cbsnews.com/news/orbital-data-centers-spacex-sky-costs/",
+    "https://www.cbsnews.com/news/orbital-data-centers-spacex-sky-costs/",
+    "https://www.foxnews.com/us/north-carolina-homeowner-fights-back-against-hoas-efforts-rein-massive-100000-light-christmas-display",
+    "https://www.npr.org/2026/12/04/nx-s1-6062460/coronavirus-covid-bats-frozen",
+    "https://thehill.com/homenews/senate/6258368-senate-republican-opposition-trump/",
+    "https://thehill.com/homenews/house/6258235-hakeem-jeffries-speaker-vote-whip-list/",
+    "https://thehill.com/homenews/house/6258394-democrats-split-gop-stock-ban/",
+    "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+    "https://thehill.com/the-120/6258411-gen-z-economy-hurdles-congress/",
+    "https://www.cbsnews.com/news/israel-gaza-trump-peace-stalls-palestinians-tent-camps-floods/",
+    "https://thehill.com/national-security/6258246-himes-crawford-huang-house-intel-clash/",
+    "https://www.nbcnews.com/news/us-news/takeaways-jensen-huang-hearing-november-jobs-report-morning-rundown-rcna612767",
+    "https://www.foxnews.com/us/killing-aoc-red-light-district-furious-locals-accuse-dem-leaders-turning-blind-eye-crime",
+    "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
+    "https://thehill.com/business/6258456-goldman-sachs-report-rising-costs-congress/",
+    "https://www.cbsnews.com/news/us-military-new-off-base-rules-japan-marine-accused-murder/",
+    "https://www.foxnews.com/us/amazon-warns-mamdanis-delivery-push-could-send-businesses-packing-more-top-headlines",
+    "https://www.foxnews.com/us/coast-guard-fires-colombian-drug-smugglers-boat-seizes-7-million-lethal-doses-cocaine",
+    "https://thehill.com/homenews/campaign/6258365-south-carolina-primary-shifting-dynamics/",
+    "https://thehill.com/newsletters/whole-hog-politics/6258346-trump-midterm-wipeout-analysis/",
+    "https://thehill.com/newsletters/whole-hog-politics/whole-hog-politics-live-briefing/6259013-jd-vance-gop-populism-us-population-nvidia-hearing-live-discussion/",
+    "https://www.cbsnews.com/news/life-insurance-for-seniors-why-reconsider-options-now/",
+    "https://www.cbsnews.com/news/what-happens-if-your-travel-insurance-claim-is-denied/",
+    "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/",
+    "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/",
+    "https://www.nbcnews.com/business/economy/november-jobs-report-contraction-rcna612790",
+    "https://thehill.com/newsletters/morning-report/6258976-congress-probe-jensen-huang-senate-spending-battle-trump-administration/",
+    "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
+    "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/heres-the-latest",
+    "https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html",
+    "https://thehill.com/homenews/administration/6259254-trump-comments-epstein-transparency-act/",
+    "https://thehill.com/homenews/administration/6259205-trump-lutnick-senate-subpoena-insulting/",
+    "https://www.cbsnews.com/moneywatch/banking/best-high-yield-savings-account/",
+    "https://www.foxnews.com/us/brazen-florida-home-invasion-caught-camera-armed-men-make-thousands",
+    "https://thehill.com/homenews/senate/6259242-mick-mulvaney-jensen-huang-attorneys-nvidia-scandal/",
+    "https://www.pbs.org/newshour/politics/ex-trump-adviser-john-bolton-will-be-sentenced-for-sending-classified-material-to-relatives",
+    "https://www.npr.org/2026/12/04/nx-s1-6063485/remembering-oscar-winning-actor-michael-caine",
+    "https://www.cbsnews.com/news/leo-conlon-royal-caribbean-cruise-overboard/",
+    "https://www.nytimes.com/2026/12/04/us/politics/tiktok-candidates-corporate-pac-money.html",
+    "https://thehill.com/homenews/house/6259387-anthony-constantino-gop-senators-josh-hawley-john-kennedy-reputations/",
+    "https://www.cbsnews.com/news/china-military-spending-report/",
+    "https://www.cbsnews.com/news/ice-weakened-training-requirements-new-recruits/",
+    "https://www.cbsnews.com/news/ice-weakened-training-requirements-new-recruits/",
+    "https://thehill.com/policy/sports-gaming/6259408-trump-mlbpa-lockout/",
+    "https://www.foxnews.com/us/small-town-clashes-ordinance-lowering-american-flags-honor-families-killed-illegal-immigrants",
+    "https://www.pbs.org/newshour/politics/trump-signs-63-pardons-and-commutations-including-for-drug-charges-and-clean-air-act-violations",
+    "https://thehill.com/homenews/administration/6259535-vance-fires-back-rove/",
+    "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-at-arizona-computer-chip-factory-groundbreaking-in-wake-of-nvidia-scrutiny",
+    "https://www.cbsnews.com/news/minimum-wage-increase-states-cities-counties-hourly-pay-2027/",
+    "https://www.cbsnews.com/news/minimum-wage-increase-states-cities-counties-hourly-pay-2027/",
+    "https://www.pbs.org/newshour/politics/watch-live-trump-defends-his-foreign-policy-legacy-at-reagan-national-defense-forum",
+    "https://thehill.com/business/6259359-americans-gift-spending-steady/",
+    "https://www.nytimes.com/2026/12/03/us/politics/hegseth-budget-request.html",
+    "https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/",
+    "https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/",
+    "https://www.foxnews.com/us/four-officers-injured-texas-shooting-suburbs-north-houston",
+    "https://www.cbsnews.com/news/ella-langley-choosin-texas-whats-next/",
+    "https://www.nbcnews.com/politics/trump-administration/judge-kennedy-center-trump-close-renovations-rcna598372",
+    "https://www.nbcnews.com/politics/trump-administration/judge-kennedy-center-trump-close-renovations-rcna598372",
+    "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-6-2026/",
+    "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-6-2026/",
+    "https://thehill.com/policy/international/6259389-trump-expects-putin-absence-g20/",
+    "https://thehill.com/policy/healthcare/6259642-us-uninsured-rate-increased/",
+    "https://www.cbsnews.com/news/cuba-havana-plane-leaflets-free-elections/",
+    "https://www.cbsnews.com/news/gamestop-game-informer-vault-ebay-auction/",
+    "https://www.cbsnews.com/news/gamestop-game-informer-vault-ebay-auction/",
+    "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+    "https://www.foxnews.com/us/out-of-control-semi-truck-barrels-oncoming-traffic-sparking-police-gunfire-cartel-linked-chase",
+    "https://thehill.com/policy/healthcare/6258270-new-covid-19-variant-perijove-what-to-know/",
+    "https://thehill.com/newsletters/1230-report/6259739-donald-trump-arizona-chip-factory-nvidia-fallout-jensen-huang-russia-ukraine-dc/",
+    "https://www.pbs.org/newshour/world/renewable-energy-is-still-growing-globally-despite-collapse-of-un-climate-talks",
+    "https://www.foxnews.com/us/michael-ruiz-video-thanksgiving-eve-attack-fuels-calls-hate-crime-probe-chef-lies-coma",
+    "https://abcnews.com/US/wireStory/chinese-neuroscience-researcher-princeton-university-released-ice-detention-138670736",
+    "https://www.nbcnews.com/news/us-news/chi-mcbride-dies-age-65-rcna612597",
+    "https://thehill.com/homenews/education/6259819-harvard-house-new-member-orientation-picket-line-boycott/",
+    "https://thehill.com/homenews/state-watch/6259845-nashville-zoo-zoning-board-data-center/",
+    "https://www.nytimes.com/2026/12/04/us/nvidia-jensen-huang-congress.html",
+    "https://www.politico.com/news/2026/12/04/new-campaign-finance-reports-show-how-dems-eyeing-2028-set-themselves-up-in-2026-01193796",
+    "https://www.pbs.org/newshour/politics/supreme-court-rejects-appeal-for-religious-exemption-to-maine-school-vaccine-requirements",
+    "https://thehill.com/homenews/administration/6259675-ty-cobb-predicts-trump-impeachment/",
+    "https://www.nbcnews.com/news/us-news/second-child-dies-measles-new-york-us-death-toll-16-rcna612843",
+    "https://www.nytimes.com/2026/12/04/us/politics/democrats-schumer-jeffries-centrism.html",
+    "https://thehill.com/policy/technology/6260000-digital-id-underage-drinking-privacy/",
+    "https://thehill.com/regulation/court-battles/6260107-donald-trump-john-bolton-sentencing-reaction/",
+    "https://thehill.com/homenews/senate/6260059-senate-commerce-banking-lutnick-nvidia-hearing/",
+    "https://thehill.com/policy/sports-gaming/6260056-house-to-vote-pcsa-legislation/",
+    "https://www.nbcnews.com/news/us-news/arizona-state-hockey-player-catastrophic-brain-injury-heat-stroke-work-rcna612828",
+    "https://abcnews.com/US/wireStory/houston-area-shooting-injured-4-deputies-child-left-138670448",
+    "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
+    "https://thehill.com/homenews/state-watch/6259937-lindsay-clancy-trial-massachusetts-supreme-court/",
+    "https://thehill.com/homenews/state-watch/6260138-duffy-keeps-john-wayne-airport/",
+    "https://abcnews.com/US/wireStory/new-mexico-2600-drums-radioactive-waste-us-lab-138675470",
+    "https://thehill.com/policy/technology/6260030-doordash-ai-cybersecurity-breach-what-to-know/",
+    "https://www.cbsnews.com/pictures/notable-deaths-in-2026/",
+    "https://thehill.com/homenews/administration/6260367-confederate-memorial-arlington-return/",
+    "https://www.cbsnews.com/news/jensen-huang-senate-hearing-nvidia-china-megaspeed/",
+    "https://www.pbs.org/newshour/politics/house-gop-looks-to-extend-stock-trading-restrictions-to-the-president-and-supreme-court",
+    "https://www.cbsnews.com/news/trump-pardons-billie-holiday-stephen-ames-clemency/",
+    "https://www.cbsnews.com/news/trump-pardons-billie-holiday-stephen-ames-clemency/",
+    "https://www.pbs.org/newshour/nation/san-antonio-police-say-a-person-shot-by-ice-officer-is-hospitalized-in-critical-condition",
+    "https://www.nytimes.com/2026/12/04/us/ice-shooting-san-antonio.html",
+    "https://thehill.com/homenews/state-watch/6260599-person-shot-by-ice-agent-in-san-antonio-police-say/",
+    "https://www.pbs.org/newshour/world/f-16-goes-down-over-strait-of-hormuz-and-drone-boat-helps-rescue-pilot-u-s-says",
+    "https://www.nbcnews.com/news/us-news/f-16-goes-strait-hormuz-pilot-rescued-us-drone-boat-rcna612916",
+    "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
+    "https://thehill.com/policy/technology/6260847-nvidia-ceo-security-clearance-revoked/",
+    "https://www.cbsnews.com/news/jensen-huang-nvidia-security-clearance-resignation/",
+    "https://www.cbsnews.com/news/jensen-huang-nvidia-security-clearance-resignation/",
+    "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-security-clearance-nvidia.html",
+    "https://www.nbcnews.com/politics/national-security/jensen-huang-lost-security-clearance-unlikely-get-back-chris-wright-rcna612905",
+    "https://abcnews.com/US/wireStory/judge-strikes-trump-administration-policy-allows-detention-refugees-138681454",
+    "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html",
+    "https://www.nbcnews.com/politics/politics-news/un-ambassador-michael-waltz-press-secretary-rcna612944",
+    "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/",
+    "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/",
+    "https://thehill.com/homenews/administration/6260984-trump-hints-waltz-new-role/",
+    "https://www.cbsnews.com/news/jensen-huang-transcript-release/",
+    "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897",
+    "https://www.pbs.org/newshour/economy/nvidia-misses-sec-deadline-for-quarterly-report-as-it-investigates-ceo-jensen-huangs-affairs",
+    "https://www.cbsnews.com/news/supreme-court-nidal-hasan-fort-hood-execution/",
+    "https://www.cbsnews.com/news/supreme-court-nidal-hasan-fort-hood-execution/",
+    "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html",
+    "https://www.nytimes.com/2026/12/04/us/politics/uss-cole-bombing-fort-hood-shooter.html",
+    "https://thehill.com/homenews/administration/6260998-trump-pardons-billie-holiday/",
+    "https://www.nytimes.com/2026/12/04/us/politics/trump-billie-holiday-posthumous-pardon.html",
+    "https://abcnews.com/US/wireStory/livestream-military-execution-hasan-killing-13-people-media-138685244",
+    "https://abcnews.com/US/wireStory/gambians-begin-voting-marbles-president-barrow-seeks-term-138686036",
+    "https://abcnews.com/US/wireStory/memorial-set-beloved-fiona-hippo-cincinnati-park-138685365",
+    "https://abcnews.com/US/wireStory/foreign-executives-concerns-grow-china-us-warns-risks-138683954",
+    "https://www.cbsnews.com/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/",
+    "https://thehill.com/homenews/senate/6260933-ted-cruz-defends-huang-nvidia-senate/",
+    "https://www.nytimes.com/2026/12/05/us/politics/trump-republican-party-chairman-fight.html",
+    "https://www.nytimes.com/2026/12/05/us/politics/trump-fact-check-ai.html",
+    "https://www.nytimes.com/2026/12/05/us/militarys-firing-squad-follows-a-contentious-period-of-executions-in-us.html",
+    "https://www.nytimes.com/2026/12/05/us/politics/maxine-waters-house-of-representatives.html",
+    "https://www.nytimes.com/2026/12/05/us/politics/grass-roots-politics.html",
+    "https://www.nytimes.com/2026/12/05/us/politics/judge-reyes-threats-golf-course-trump.html",
+    "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
+    "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
+    "https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
+    "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
+    "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
+    "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
+    "https://www.cbsnews.com/news/trump-rename-san-bernardino-national-forest-santiago-peak-john-wayne/",
+    "https://www.cbsnews.com/news/trump-rename-san-bernardino-national-forest-santiago-peak-john-wayne/",
+    "https://www.nytimes.com/2026/12/04/us/fort-hood-hasan-survivors-families.html",
+    "https://www.foxnews.com/us/nypd-hunts-two-suspects-man-stabbed-death-bronx-subway-station",
+    "https://thehill.com/homenews/administration/6260723-jd-vance-speech-republican-party-factions/",
+    "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+    "https://thehill.com/policy/technology/6260595-nvidia-ceo-congress-tech-divide/",
+    "https://www.foxnews.com/us/etan-patz-case-how-longtime-suspect-tracked-deathbed",
+    "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kraus-on-how-property-tax-cuts-impact-local-budgets",
+    "https://www.npr.org/2026/12/05/nx-s1-6063636/parkland-survivor-jaclyn-corin-on-the-weapons-ban-case-before-the-supreme-court",
+    "https://www.npr.org/2026/12/05/nx-s1-6065797/what-to-do-with-a-30-foot-sinkhole-a-massachusetts-town-made-it-a-tourist-attraction",
+    "https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/",
+    "https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/",
+    "https://www.cbsnews.com/news/ocular-melanoma-eye-exam-radiation-vision/",
+    "https://www.npr.org/2026/12/05/nx-s1-6062433/want-to-cut-your-own-christmas-tree-brothers-will-and-jim-pattiz-help-you-do-it",
+    "https://www.foxnews.com/us/california-woman-parole-killing-boyfriend-arrested-victorias-secret-black-friday-attack",
+    "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+  ],
+  "done": {
+    "poll": "2026-12-04",
+    "digest": "2026-12-04",
+    "brief": "2026-12-05"
+  },
+  "bsky_last": 1796449291
+}
