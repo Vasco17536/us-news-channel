@@ -1,0 +1,2256 @@
+{
+  "posted": [
+    {
+      "t": 1796378385,
+      "tokens": [
+        "china",
+        "shows",
+        "crewed",
+        "uncrewed",
+        "stealth",
+        "fighter",
+        "models",
+        "export",
+        "potential",
+        "lightweight",
+        "aimed",
+        "market"
+      ],
+      "ents": [
+        "shows",
+        "crewed",
+        "uncrewed",
+        "stealth",
+        "fighter",
+        "models",
+        "export",
+        "potential",
+        "lightweight",
+        "aimed",
+        "market"
+      ],
+      "title": "Китай демонстрирует пилотируемые и беспилотные модели истребителей-невидимок с экспортным потенциалом",
+      "link": "https://defencesecurityasia.com/en/china-avic-light-dual-mode-fighter-zhuhai/",
+      "msg_id": 4,
+      "score": 8.76,
+      "cat": "Дроны",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Defence Security Asia",
+        "The War Zone"
+      ],
+      "sum": "Две модели на стенде AVIC имеют общую компоновку крыла и хвостового оперения, но только одна имеет кабину. Для экспортных покупателей привлекательность зависит от того, смогут ли оба самолета также использовать общие двигатели, запасные части и обслуживающий персонал.",
+      "tags": "#Дроны #ВоенныеТехнологии #Китай"
+    },
+    {
+      "t": 1796380330,
+      "tokens": [
+        "naval",
+        "group",
+        "asmar",
+        "sign",
+        "mou",
+        "collaborate",
+        "autonomous",
+        "systems"
+      ],
+      "ents": [
+        "group",
+        "asmar",
+        "mou"
+      ],
+      "title": "Naval Group и ASMAR подписали меморандум о взаимопонимании о сотрудничестве в области автономных военно-морских систем ",
+      "link": "https://www.navalnews.com/naval-news/2026/12/naval-group-and-asmar-sign-mou-to-collaborate-on-naval-autonomous-systems/",
+      "msg_id": 6,
+      "score": 6.0,
+      "cat": "Кибер и РЭБ",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Naval News",
+        "European Security & Defence"
+      ],
+      "sum": "2 декабря 2026 года Naval Group и ASMAR подписали Меморандум о взаимопонимании (MoU) о расширении своего сотрудничества в области военно-морских автономных систем, опираясь на свое давнее партнерство и взаимодополняющий опыт.  Пресс-служба Военно-морской группы…",
+      "tags": "#КибериРЭБ #ВоенныеТехнологии #ВМС"
+    },
+    {
+      "t": 1796382170,
+      "tokens": [
+        "air",
+        "force",
+        "cloud",
+        "breach",
+        "underscores",
+        "risks",
+        "ahead",
+        "2027",
+        "zero",
+        "trust",
+        "deadline"
+      ],
+      "ents": [
+
+      ],
+      "title": "Нарушение облака ВВС США подчеркивает риски в преддверии крайнего срока нулевого доверия в 2027 году ",
+      "link": "https://www.c4isrnet.com/battlefield-tech/2026/12/03/us-air-force-cloud-breach-underscores-risks-ahead-of-2027-zero-trust-deadline/",
+      "msg_id": 7,
+      "score": 6.0,
+      "cat": "Кибер и РЭБ",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "C4ISRNET",
+        "Defense News"
+      ],
+      "sum": "Сообщенная утечка данных Cloud One, корпоративной облачной платформы ВВС США, указывает на то, что кибербезопасность с нулевым доверием является движущейся целью, а не конечным состоянием, говорят эксперты.",
+      "tags": "#КибериРЭБ #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796384058,
+      "tokens": [
+        "fincantieri",
+        "signs",
+        "contract",
+        "xith",
+        "albanian",
+        "ministry",
+        "defense",
+        "one",
+        "naval",
+        "vessel",
+        "defence"
+      ],
+      "ents": [
+        "albanian"
+      ],
+      "title": "Fincantieri подписывает контракт с Министерством обороны Албании на поставку одного нового военного корабля",
+      "link": "https://www.navalnews.com/naval-news/2026/12/fincantieri-signs-contract-with-albanian-ministry-of-defence-for-one-new-naval-vessel/",
+      "msg_id": 8,
+      "score": 8.82,
+      "cat": "Флот",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "EDR Magazine",
+        "Naval News"
+      ],
+      "sum": "Fincantieri подписала контракт с Министерством обороны Республики Албания на проектирование и строительство одного нового военного корабля для ВМС Албании.",
+      "tags": "#Флот #ВоенныеТехнологии #ВМС"
+    },
+    {
+      "t": 1796385908,
+      "tokens": [
+        "pla",
+        "super",
+        "sizes",
+        "weapons",
+        "displays",
+        "china",
+        "biennial",
+        "air",
+        "show"
+      ],
+      "ents": [
+        "pla",
+        "china"
+      ],
+      "title": "НОАК демонстрирует увеличенные размеры своего вооружения на авиасалоне в Китае, проводимом раз в два года",
+      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/04/the-pla-super-sizes-its-weapons-displays-it-at-chinas-biennial-air-show/",
+      "msg_id": 9,
+      "score": 5.75,
+      "cat": "Оборона",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defense News"
+      ],
+      "sum": "Вооруженные силы Китая продемонстрируют необычайно большой и современный арсенал на международном авиасалоне на следующей неделе, чтобы продемонстрировать силу перед внутренней аудиторией и иностранными правительствами, а также с прицелом на экспорт.",
+      "tags": "#Оборона #ВоенныеТехнологии #Китай"
+    },
+    {
+      "t": 1796387753,
+      "tokens": [
+        "flyfocus",
+        "secures",
+        "polaris",
+        "reconnaissance",
+        "uav",
+        "order",
+        "polish",
+        "ministry",
+        "defence"
+      ],
+      "ents": [
+        "polaris",
+        "uav",
+        "polish"
+      ],
+      "title": "FlyFocus получила первый заказ на разведывательный БПЛА Polaris от Министерства обороны Польши",
+      "link": "https://www.edrmagazine.eu/flyfocus-secures-first-polaris-reconnaissance-uav-order-from-polish-ministry-of-defence",
+      "msg_id": 11,
+      "score": 5.43,
+      "cat": "Дроны",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "EDR Magazine"
+      ],
+      "sum": "ВАРШАВА, Польша (4 декабря 2026 г.) — FlyFocus, польская компания оборонных технологий, специализирующаяся на беспилотных авиационных системах и авионике, получила первый заказ на разведывательный БПЛА Polaris от Министерства обороны Польши, впервые появившийся на EDR…",
+      "tags": "#Дроны #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796389596,
+      "tokens": [
+        "norway",
+        "advance",
+        "ship",
+        "type",
+        "asw",
+        "fleet",
+        "aw101",
+        "plans"
+      ],
+      "ents": [
+        "norway",
+        "advance",
+        "ship",
+        "type",
+        "asw",
+        "fleet",
+        "aw101",
+        "plans"
+      ],
+      "title": "Великобритания и Норвегия представили передовой флот противолодочной обороны из 13 кораблей типа 26 и планы AW101",
+      "link": "https://www.navalnews.com/naval-news/2026/12/uk-norway-type-26-asw-fleet-aw101-plans/",
+      "msg_id": 12,
+      "score": 5.91,
+      "cat": "Кибер и РЭБ",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Naval News"
+      ],
+      "sum": "Норвегия выбирает AW101 компании Leonardo UK для будущих противолодочных операций, поскольку Лондон и Осло продвигают планы по созданию объединенного флота фрегатов Тип 26 из 13 кораблей, расширению присутствия Королевской морской пехоты и морской автономии Крайнего Севера.",
+      "tags": "#КибериРЭБ #ВоенныеТехнологии #ВМС"
+    },
+    {
+      "t": 1796391446,
+      "tokens": [
+        "officials",
+        "say",
+        "iran",
+        "war",
+        "losses",
+        "include",
+        "reapers",
+        "pentagon",
+        "shifts",
+        "drones",
+        "hormuz"
+      ],
+      "ents": [
+        "officials",
+        "say",
+        "iran",
+        "war",
+        "losses",
+        "include",
+        "reapers",
+        "shifts",
+        "drones",
+        "hormuz"
+      ],
+      "title": "Официальные лица США заявляют, что потери в войне с Ираном включают 51 MQ-9 Reaper, поскольку Пентагон перебрасывает дроны в Ормуз",
+      "link": "https://defencesecurityasia.com/en/iran-war-us-drone-losses-mq-9-reaper-hormuz/",
+      "msg_id": 13,
+      "score": 5.95,
+      "cat": "Дроны",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defence Security Asia"
+      ],
+      "sum": "Сообщается, что в ноябре было сбито восемь американских дронов, в том числе три за 72 часа, поскольку Пентагон привлек самолеты других командований для поддержки операций вокруг Ормузского пролива.",
+      "tags": "#Дроны #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796393291,
+      "tokens": [
+        "turkish",
+        "navy",
+        "conducts",
+        "siper",
+        "qualification",
+        "firing",
+        "tcg",
+        "stanbul"
+      ],
+      "ents": [
+        "conducts",
+        "siper",
+        "qualification",
+        "firing",
+        "tcg"
+      ],
+      "title": "ВМС Турции провели квалификационные стрельбы SIPER-1D из TCG в Стамбуле",
+      "link": "https://www.navalnews.com/naval-news/2026/12/turkish-navy-conducts-siper-1d-qualification-firing-from-tcg-istanbul/",
+      "msg_id": 14,
+      "score": 5.95,
+      "cat": "Ракеты и ПВО",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Naval News"
+      ],
+      "sum": "ВМС Турции провели испытательные и квалификационные стрельбы ракеты класса «земля-воздух» большой дальности SIPER-1D из TCG в Стамбуле. Сообщение ВМС Турции проводит квалификационные стрельбы SIPER-1D из TCG в Стамбуле впервые появилось на Naval News.",
+      "tags": "#РакетыиПВО #ВоенныеТехнологии #ВМС"
+    },
+    {
+      "t": 1796395141,
+      "tokens": [
+        "europe",
+        "army",
+        "arms",
+        "orders",
+        "drop",
+        "half",
+        "two",
+        "surge"
+      ],
+      "ents": [
+
+      ],
+      "title": "Заказы на вооружение армии США в Европе сократились вдвое после двухлетнего роста",
+      "link": "https://defence-blog.com/europes-u-s-army-arms-orders-drop-by-half-after-two-year-surge/",
+      "msg_id": 15,
+      "score": 5.82,
+      "cat": "Сухопутные войска",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defence Blog"
+      ],
+      "sum": "В 2026 финансовом году офис продаж оружия за рубежом армии США зарегистрировал новый бизнес на сумму 39,3 миллиарда долларов, поскольку заказы на Ближнем Востоке выросли более чем вдвое, до 15,9 миллиардов долларов, а продажи в Европу и Африку упали более чем вдвое по сравнению с годом ранее. США",
+      "tags": "#Сухопутныевойска #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796396988,
+      "tokens": [
+        "lockheed",
+        "eyes",
+        "european",
+        "partners",
+        "low",
+        "cost",
+        "ground",
+        "launched",
+        "jassm",
+        "cruise",
+        "missile",
+        "exec",
+        "half",
+        "price",
+        "can",
+        "unveiled"
+      ],
+      "ents": [
+        "european",
+        "jassm",
+        "exec",
+        "price",
+        "cruise",
+        "can",
+        "ground",
+        "launched",
+        "unveiled"
+      ],
+      "title": "Lockheed ищет европейских партнеров для создания недорогой крылатой ракеты наземного базирования JASSM: исполнительный директор",
+      "link": "https://breakingdefense.com/2026/12/lockheed-eyes-european-partners-for-low-cost-ground-launched-jassm-cruise-missile-exec/",
+      "msg_id": 16,
+      "score": 8.95,
+      "cat": "Ракеты и ПВО",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Breaking Defense",
+        "The War Zone"
+      ],
+      "sum": "«Этот [проект] был реализован быстро, и поэтому нам [пришлось] проработать процесс экспорта», — сказал Breaking Defense Тим Кэхилл, президент по ракетам и управлению огнем в Lockheed Martin.",
+      "tags": "#РакетыиПВО #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796398833,
+      "tokens": [
+        "navantia",
+        "opens",
+        "graduate",
+        "roles",
+        "four",
+        "sites"
+      ],
+      "ents": [
+
+      ],
+      "title": "Navantia UK открывает вакансии для выпускников на четырех площадках в Великобритании",
+      "link": "https://ukdefencejournal.org.uk/navantia-uk-opens-graduate-roles-at-four-uk-sites/",
+      "msg_id": 17,
+      "score": 5.98,
+      "cat": "Оборона",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "UK Defence Journal"
+      ],
+      "sum": "Navantia UK открыла заявки на вакансии выпускников в Белфасте, Бристоле, Метиле и Эпплдоре, при этом самый большой набор составил 22 вакансии в Harland & Wolff в Белфасте. Сообщение Navantia UK открывает вакансии для выпускников на четырех британских объектах. Впервые появилось в UK Defense Journal.",
+      "tags": "#Оборона #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796400685,
+      "tokens": [
+        "writes",
+        "iranian",
+        "debt",
+        "dating",
+        "back",
+        "nearly",
+        "fifty"
+      ],
+      "ents": [
+        "iranian"
+      ],
+      "title": "Великобритания списала иранскому долгу почти пятидесятилетней давности",
+      "link": "https://ukdefencejournal.org.uk/uk-writes-off-iranian-debt-dating-back-nearly-fifty-years/",
+      "msg_id": 18,
+      "score": 5.91,
+      "cat": "Индустрия и контракты",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "UK Defence Journal"
+      ],
+      "sum": "По словам Люка Полларда, министерство обороны списало задолженность иранского правительства по сделкам 1970-х годов, охватывающую 963 счета-фактуры и пять кредит-нот, связанных с продажей активов.",
+      "tags": "#Индустрияиконтракты #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796402590,
+      "tokens": [
+        "forecasts",
+        "global",
+        "military",
+        "simulation",
+        "training",
+        "market",
+        "2026",
+        "2036"
+      ],
+      "ents": [
+        "global"
+      ],
+      "title": "Прогнозы: Мировой рынок военного моделирования и обучения (2026–2036 гг.)",
+      "link": "https://www.naval-technology.com/features/forecasts-global-military-simulation-and-training-market-2026-2036/",
+      "msg_id": 19,
+      "score": 9.96,
+      "cat": "Флот",
+      "sources": 3,
+      "breaking": false,
+      "srcs": [
+        "Naval Technology",
+        "Airforce Technology",
+        "Army Technology"
+      ],
+      "sum": "Северная Америка будет крупнейшим рынком систем моделирования и обучения на протяжении всего прогнозируемого периода, за ней последует Европа. Пост Прогнозы: Мировой рынок военного моделирования и обучения (2026-2036) впервые появился на сайте Naval Technology.",
+      "tags": "#Флот #ВоенныеТехнологии #ВМС"
+    },
+    {
+      "t": 1796404455,
+      "tokens": [
+        "china",
+        "upgraded",
+        "20a",
+        "stealth",
+        "fighter",
+        "makes",
+        "zhuhai",
+        "debut"
+      ],
+      "ents": [
+        "upgraded",
+        "stealth",
+        "fighter",
+        "makes",
+        "zhuhai",
+        "debut"
+      ],
+      "title": "Модернизированный китайский истребитель-невидимка J-20A дебютирует в Чжухае",
+      "link": "https://www.twz.com/air/chinas-upgraded-j-20a-stealth-fighter-makes-its-zhuhai-debut",
+      "msg_id": 21,
+      "score": 5.96,
+      "cat": "Флот",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The War Zone"
+      ],
+      "sum": "J-20A занимает центральное место на выставке китайской авиации, поскольку парк «Могучих драконов» продолжает расти впечатляющими темпами. Сообщение «Китайский модернизированный истребитель-невидимка J-20A дебютирует в Чжухае» впервые появилось на TWZ.",
+      "tags": "#Флот #ВоенныеТехнологии #Китай"
+    },
+    {
+      "t": 1796406307,
+      "tokens": [
+        "black",
+        "tomahawk",
+        "cruise",
+        "missile",
+        "reemerges",
+        "navy",
+        "marks",
+        "000th",
+        "delivery",
+        "raytheon",
+        "delivers"
+      ],
+      "ents": [
+        "tomahawk",
+        "cruise",
+        "reemerges",
+        "marks",
+        "delivery"
+      ],
+      "title": "Raytheon передала ВМС США 10-тысячную ракету Tomahawk",
+      "link": "https://defence-blog.com/raytheon-delivers-10000th-tomahawk-missile-to-u-s-navy/",
+      "msg_id": 22,
+      "score": 8.94,
+      "cat": "Ракеты и ПВО",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "The War Zone",
+        "Defence Blog"
+      ],
+      "sum": "Компания Raytheon поставила свою 10-тысячную крылатую ракету «Томагавк». На достижение этой цели потребовалось около четырех десятилетий, и теперь ВМС США хотят добавлять ее более чем на 1000 единиц в год.",
+      "tags": "#РакетыиПВО #ВоенныеТехнологии #ВМС"
+    },
+    {
+      "t": 1796408157,
+      "tokens": [
+        "munitions",
+        "factories",
+        "trigger",
+        "offset",
+        "obligations"
+      ],
+      "ents": [
+
+      ],
+      "title": "Новые заводы по производству боеприпасов не будут вызывать компенсационные обязательства",
+      "link": "https://ukdefencejournal.org.uk/new-munitions-factories-will-not-trigger-offset-obligations/",
+      "msg_id": 23,
+      "score": 5.87,
+      "cat": "Оборона",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "UK Defence Journal"
+      ],
+      "sum": "По словам Люка Полларда, строительство новых заводов по производству боеприпасов и энергетики в рамках программы капитальных грантов Министерства обороны само по себе не создаст обязательств в соответствии с новой Политикой компенсации обороны Великобритании.",
+      "tags": "#Оборона #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796410007,
+      "tokens": [
+        "evolving",
+        "australia",
+        "industrial",
+        "ambitions",
+        "sustainment",
+        "sovereign",
+        "manufacturing"
+      ],
+      "ents": [
+        "australia"
+      ],
+      "title": "Развитие промышленных амбиций Австралии от устойчивого развития к независимому производству",
+      "link": "https://breakingdefense.com/2026/12/evolving-australias-industrial-ambitions-from-sustainment-to-sovereign-manufacturing/",
+      "msg_id": 24,
+      "score": 5.9,
+      "cat": "Дроны",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Breaking Defense"
+      ],
+      "sum": "[При поддержке] От беспилотных судов до средств радиоэлектронной борьбы — Австралия наращивает потенциал для производства и поддержания оружия в больших масштабах.",
+      "tags": "#Дроны #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796411844,
+      "tokens": [
+        "army",
+        "prioritize",
+        "plug",
+        "play",
+        "features",
+        "spending",
+        "weapons"
+      ],
+      "ents": [
+
+      ],
+      "title": "Армия США будет уделять приоритетное внимание функциям Plug-and-Play при расходах на новое вооружение",
+      "link": "https://www.defensenews.com/land/2026/12/04/us-army-to-prioritize-plug-and-play-features-in-spending-on-new-weapons/",
+      "msg_id": 25,
+      "score": 5.94,
+      "cat": "Дроны",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defense News"
+      ],
+      "sum": "Тенденция закупок армии США следует урокам войны на Украине, где датчики, радиоэлектронная борьба, прицельный огонь и недорогие дроны постоянно подвергают риску все силы.",
+      "tags": "#Дроны #ВоенныеТехнологии #Украина"
+    },
+    {
+      "t": 1796413687,
+      "tokens": [
+        "vcno",
+        "kilby",
+        "retires",
+        "pending",
+        "skillman",
+        "nomination",
+        "senate"
+      ],
+      "ents": [
+        "kilby",
+        "skillman"
+      ],
+      "title": "VCNO Килби уходит в отставку на фоне ожидания выдвижения Скиллмана в Сенат",
+      "link": "https://breakingdefense.com/2026/12/vcno-kilby-retires-amid-pending-skillman-nomination-in-the-senate/",
+      "msg_id": 26,
+      "score": 5.88,
+      "cat": "Флот",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Breaking Defense"
+      ],
+      "sum": "Килби занимает должность заместителя начальника военно-морских операций с января 2024 года.",
+      "tags": "#Флот #ВоенныеТехнологии #ВМС"
+    },
+    {
+      "t": 1796415532,
+      "tokens": [
+        "china",
+        "tested",
+        "space",
+        "based",
+        "interceptor"
+      ],
+      "ents": [
+
+      ],
+      "title": "Китай испытал космический перехватчик: отчет",
+      "link": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
+      "msg_id": 27,
+      "score": 5.9,
+      "cat": "Ракеты и ПВО",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Breaking Defense"
+      ],
+      "sum": "Представитель Пентагона подтвердил, что Министерство обороны «знает» об испытании космического оружия Китаем, но не сообщил никаких других подробностей.",
+      "tags": "#РакетыиПВО #ВоенныеТехнологии #Китай #Космос"
+    },
+    {
+      "t": 1796417384,
+      "tokens": [
+        "north",
+        "korea",
+        "nuclear",
+        "submarine",
+        "final",
+        "stage",
+        "construction",
+        "south",
+        "korean",
+        "intel",
+        "intelligence",
+        "hull"
+      ],
+      "ents": [
+        "korea",
+        "nuclear",
+        "submarine",
+        "final",
+        "stage",
+        "construction",
+        "south",
+        "korean",
+        "intel",
+        "intelligence",
+        "north",
+        "hull"
+      ],
+      "title": "Южнокорейская разведка сообщает, что корпус атомной подводной лодки Северной Кореи находится на завершающей стадии строительства",
+      "link": "https://defencesecurityasia.com/en/south-korean-intelligence-says-north-koreas-nuclear-submarine-hull-is-in-final-construction-stage/",
+      "msg_id": 28,
+      "score": 8.83,
+      "cat": "Ракеты и ПВО",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "The War Zone",
+        "Defence Security Asia"
+      ],
+      "sum": "Южнокорейская разведка определила важную веху в Синпо, где Северная Корея строит свою первую заявленную атомную подводную лодку, но перспектива постоянного ракетного патрулирования по-прежнему зависит от реактора и вооружения на борту.",
+      "tags": "#РакетыиПВО #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796419229,
+      "tokens": [
+        "britain",
+        "developing",
+        "orbital",
+        "anti",
+        "satellite",
+        "defences"
+      ],
+      "ents": [
+
+      ],
+      "title": "Британия разрабатывает орбитальную и противоспутниковую оборону",
+      "link": "https://ukdefencejournal.org.uk/britain-developing-orbital-and-anti-satellite-defences/",
+      "msg_id": 29,
+      "score": 5.84,
+      "cat": "Космос",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "UK Defence Journal"
+      ],
+      "sum": "Министерство обороны развивает возможности управления космическим пространством в области орбитальной войны, радиоэлектронной борьбы и противодействия противоспутниковому оружию прямого выведения, сообщил министр вооруженных сил.",
+      "tags": "#Космос #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796423170,
+      "tokens": [
+        "raf",
+        "firefighting",
+        "trials",
+        "dependent",
+        "airbus",
+        "kit",
+        "loan"
+      ],
+      "ents": [
+        "airbus"
+      ],
+      "title": "Испытания Королевских ВВС по пожаротушению не зависят от кредита на комплект Airbus",
+      "link": "https://ukdefencejournal.org.uk/raf-firefighting-trials-not-dependent-on-airbus-kit-loan/",
+      "msg_id": 30,
+      "score": 5.79,
+      "cat": "Авиация",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "UK Defence Journal"
+      ],
+      "sum": "По словам министра вооруженных сил, испытания контейнерной системы пожаротушения для самолетов RAF A400M Atlas, которые начнутся в этом месяце, не зависят от предоставления комплекта Airbus или обучения в Севилье.",
+      "tags": "#Авиация #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796426627,
+      "tokens": [
+        "diu",
+        "space",
+        "force",
+        "tap",
+        "companies",
+        "tactical",
+        "prototyping",
+        "effort",
+        "picks",
+        "three",
+        "project",
+        "hydra",
+        "connect",
+        "ground",
+        "systems",
+        "launch",
+        "link",
+        "siloed"
+      ],
+      "ents": [
+        "space",
+        "project",
+        "hydra",
+        "hydra’"
+      ],
+      "title": "DIU и Космические силы привлекли 3 компании для разработки тактического прототипа C2",
+      "link": "https://defensescoop.com/2026/12/04/diu-space-force-tap-3-companies-tactical-c2-prototyping/",
+      "msg_id": 31,
+      "score": 11.68,
+      "cat": "Космос",
+      "sources": 3,
+      "breaking": false,
+      "srcs": [
+        "DefenseScoop",
+        "Defense One",
+        "Breaking Defense"
+      ],
+      "sum": "Инициатива, получившая название «Проект Гидра», входит в портфель боевого управления, командования, контроля, связи и космической разведки. Сообщение DIU «Космические силы привлекли три компании для разработки тактического прототипа C2» впервые появилось на сайте DefenseScoop.",
+      "tags": "#Космос #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796430894,
+      "tokens": [
+        "goes",
+        "near",
+        "iran",
+        "pilot",
+        "rescued",
+        "drone",
+        "boat",
+        "air",
+        "force",
+        "downed"
+      ],
+      "ents": [
+        "iran",
+        "downed",
+        "near",
+        "pilot",
+        "rescued",
+        "drone",
+        "boat"
+      ],
+      "title": "F-16 ВВС США сбит недалеко от Ирана, пилота спас дрон",
+      "link": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/",
+      "msg_id": 33,
+      "score": 8.7,
+      "cat": "Дроны",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Defense News",
+        "Air & Space Forces"
+      ],
+      "sum": "F-16 Fighting Falcon ВВС США упал недалеко от Ормузского пролива 4 декабря, сообщили журналу Air & Space Forces Magazine люди, знакомые с ситуацией. Пилота одноместного самолета спас американский беспилотник.",
+      "tags": "#Дроны #ВоенныеТехнологии #Космос"
+    },
+    {
+      "t": 1796435593,
+      "tokens": [
+        "beyond",
+        "100",
+        "per",
+        "extends",
+        "tcg",
+        "stanbul",
+        "air",
+        "defence",
+        "reach"
+      ],
+      "ents": [
+        "beyond",
+        "per",
+        "extends",
+        "tcg",
+        "reach"
+      ],
+      "title": "[ВИДЕО] От 40 км до 100 км: SİPER 1-D расширяет зону действия противовоздушной обороны TCG Стамбула",
+      "link": "https://defencesecurityasia.com/en/tcg-istanbul-siper-1d-black-sea-missile-test/",
+      "msg_id": 34,
+      "score": 5.81,
+      "cat": "Ракеты и ПВО",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defence Security Asia"
+      ],
+      "sum": "Первая стрельба SİPER 1-D TCG İstanbul с Синопа дает ВМС Турции возможность дальнего действия для защиты кораблей, плавающих с фрегатом.",
+      "tags": "#РакетыиПВО #ВоенныеТехнологии #ВМС"
+    },
+    {
+      "t": 1796438961,
+      "tokens": [
+        "trump",
+        "uses",
+        "reagan",
+        "forum",
+        "speech",
+        "defend",
+        "foreign",
+        "policy",
+        "record"
+      ],
+      "ents": [
+        "reagan"
+      ],
+      "title": "Трамп использует речь Рейгана на форуме для защиты внешнеполитических достижений",
+      "link": "https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record/",
+      "msg_id": 35,
+      "score": 5.32,
+      "cat": "Оборона",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Breaking Defense"
+      ],
+      "sum": "\"Мы можем прикончить их в любой момент, когда захотим, но мы их ждем. Мы пытаемся вести себя хорошо\", - сказал Трамп об Иране.",
+      "tags": "#Оборона #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796442420,
+      "tokens": [
+        "goes",
+        "near",
+        "strait",
+        "hormuz",
+        "pentagon",
+        "suspects",
+        "iranian",
+        "missile"
+      ],
+      "ents": [
+        "goes",
+        "near",
+        "strait",
+        "hormuz",
+        "suspects",
+        "iranian"
+      ],
+      "title": "[ВИДЕО] Американский F-16 упал возле Ормузского пролива, поскольку Пентагон подозревает иранскую ракету",
+      "link": "https://defencesecurityasia.com/en/us-f-16-loss-strait-of-hormuz/",
+      "msg_id": 36,
+      "score": 5.8,
+      "cat": "Дроны",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defence Security Asia"
+      ],
+      "sum": "Через шесть месяцев после того, как беспилотный катер обнаружил двух авиаторов «Апач», «Саронический корсар» помог спасти пилота F-16 недалеко от Ормуза, где предполагаемый иранский ракетный удар возобновил изучение воздушной угрозы над основным нефтяным маршрутом.",
+      "tags": "#Дроны #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796445872,
+      "tokens": [
+        "trump",
+        "highlights",
+        "military",
+        "successes",
+        "during",
+        "defense",
+        "forum"
+      ],
+      "ents": [
+        "highlights",
+        "successes",
+        "during",
+        "forum"
+      ],
+      "title": "Трамп подчеркнул военные успехи во время оборонного форума",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4669438/trump-highlights-military-successes-during-defense-forum/",
+      "msg_id": 37,
+      "score": 5.67,
+      "cat": "Оборона",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "US DoD"
+      ],
+      "sum": "В Сими-Вэлли, штат Калифорния, в день открытия Рейгановского форума национальной обороны президент Дональд Трамп коснулся ряда успехов, достигнутых за первые 22 месяца его второго президентства, в том числе успехов вооруженных сил.",
+      "tags": "#Оборона #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796449302,
+      "tokens": [
+        "fifth",
+        "poseidon",
+        "submarine",
+        "hunter",
+        "lands",
+        "germany",
+        "completing",
+        "berlin",
+        "batch"
+      ],
+      "ents": [
+        "poseidon",
+        "germany",
+        "berlin"
+      ],
+      "title": "Пятый охотник за подводными лодками «Посейдон» приземлился в Германии, завершив первую партию Берлина",
+      "link": "https://www.defensenews.com/global/europe/2026/12/04/fifth-poseidon-submarine-hunter-lands-in-germany-completing-berlins-first-batch/",
+      "msg_id": 38,
+      "score": 3.0,
+      "cat": "Флот",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defense News"
+      ],
+      "sum": "Германия получила пятый самолет-истребитель подводных лодок Boeing P-8A Poseidon, завершив первую партию из восьми самолетов, закупленных по двум заказам. ",
+      "tags": "#Флот #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796452513,
+      "tokens": [
+        "russia",
+        "expands",
+        "military",
+        "sites",
+        "near",
+        "finland",
+        "tensions",
+        "europe",
+        "mount"
+      ],
+      "ents": [
+        "finland",
+        "europe"
+      ],
+      "title": "Россия расширяет военные объекты вблизи Финляндии, поскольку напряженность в отношениях с Европой растет",
+      "link": "https://www.defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/",
+      "msg_id": 39,
+      "score": 3.0,
+      "cat": "Оборона",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defense News"
+      ],
+      "sum": "Строительные работы, видимые в пяти местах, простирающихся от Ленинградской области России до Арктики, включают в себя новые жилые помещения для военнослужащих, склады оборудования и расширенные тренировочные площадки.",
+      "tags": "#Оборона #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796457317,
+      "tokens": [
+        "army",
+        "drone",
+        "school",
+        "gets",
+        "four",
+        "upgraded",
+        "gray",
+        "eagles"
+      ],
+      "ents": [
+        "gray",
+        "eagles"
+      ],
+      "title": "Школа дронов армии США получила четыре модернизированных Grey Eagles",
+      "link": "https://defence-blog.com/u-s-army-drone-school-gets-four-upgraded-gray-eagles/",
+      "msg_id": 40,
+      "score": 3.0,
+      "cat": "Дроны",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defence Blog"
+      ],
+      "sum": "В четверг батальон подготовки дронов армии США в Форт-Уачука, штат Аризона, получил четыре модернизированных самолета MQ-1C Grey Eagle Extended Range, так что студенты смогут тренироваться на одной и той же версии, которой управляют оперативные подразделения, говорится в сообщении службы.",
+      "tags": "#Дроны #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796460157,
+      "tokens": [
+        "exoskeleton",
+        "maker",
+        "edgerun",
+        "close",
+        "sales",
+        "ukraine",
+        "ceo"
+      ],
+      "ents": [
+        "edgerun",
+        "ukraine",
+        "ceo"
+      ],
+      "title": "Производитель экзоскелетов Edgerun близок к продажам в Украину и США, говорит генеральный директор",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/04/exoskeleton-maker-edgerun-close-to-sales-to-ukraine-and-us-ceo-says/",
+      "msg_id": 41,
+      "score": 3.0,
+      "cat": "Индустрия и контракты",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defense News"
+      ],
+      "sum": "Экзоскелет, крепящийся на бедре, помогает при ходьбе, «подталкивая вас вперед, как электронный велосипед», помогая справиться с усталостью и давая солдатам больше возможностей преодолевать большие расстояния.",
+      "tags": "#Индустрияиконтракты #ВоенныеТехнологии #Украина"
+    },
+    {
+      "t": 1796463425,
+      "tokens": [
+        "spain",
+        "halc",
+        "eurofighter",
+        "flies",
+        "typhoons",
+        "take",
+        "atlantic",
+        "air",
+        "defence"
+      ],
+      "ents": [
+        "halc",
+        "eurofighter",
+        "flies",
+        "typhoons",
+        "take",
+        "atlantic"
+      ],
+      "title": "Первый испанский истребитель Halcón I Eurofighter поднялся в воздух, когда тайфуны захватили ПВО Атлантики",
+      "link": "https://defencesecurityasia.com/en/spain-halcon-i-eurofighter-first-flight-canary-islands/",
+      "msg_id": 42,
+      "score": 5.94,
+      "cat": "Ракеты и ПВО",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defence Security Asia"
+      ],
+      "sum": "Первый испанский истребитель Halcón I Eurofighter взлетел через два месяца после того, как последние «Хорнеты» покинули Канарские острова, и этот эпизод объясняет, почему новейший мадридский «Тайфун» направляется в Альбасете.",
+      "tags": "#РакетыиПВО #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796465415,
+      "tokens": [
+        "kership",
+        "unveils",
+        "sv70",
+        "drone",
+        "carrier"
+      ],
+      "ents": [
+        "kership",
+        "unveils",
+        "sv70",
+        "drone",
+        "carrier"
+      ],
+      "title": "Видео: Kership представляет беспилотный носитель SV70 DC",
+      "link": "https://www.navalnews.com/naval-news/2026/12/video-kership-unveils-sv70-dc-drone-carrier/",
+      "msg_id": 43,
+      "score": 5.73,
+      "cat": "Дроны",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Naval News"
+      ],
+      "sum": "Французская судостроительная компания Kership представила свой новый проект SV70 DC (Drone Carrier) во время выставки Euronaval 2026 в Париже, адаптировав проверенный корпус морских судов поддержки класса «Луара» ВМС Франции в специальный базовый корабль для противоминной борьбы, ведения боевых действий на морском дне и…",
+      "tags": "#Дроны #ВоенныеТехнологии #ВМС"
+    },
+    {
+      "t": 1796467256,
+      "tokens": [
+        "afwerx",
+        "moves",
+        "operationalize",
+        "counter",
+        "drone",
+        "analytics",
+        "prototype",
+        "unauthorized",
+        "incursions",
+        "surge"
+      ],
+      "ents": [
+
+      ],
+      "title": "AFWERX переходит к вводу в эксплуатацию прототипа аналитики по борьбе с дронами в связи с ростом несанкционированных вторжений",
+      "link": "https://defensescoop.com/2026/12/04/afwerx-counter-drone-analytics-prototype-base-operations/",
+      "msg_id": 44,
+      "score": 3.0,
+      "cat": "Дроны",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "DefenseScoop"
+      ],
+      "sum": "Высокопоставленные чиновники проинформировали DefenseScoop о своем видении внедрения продукта Base Operations в вооруженных силах США. Сообщение AFWERX переходит к вводу в эксплуатацию прототипа аналитики по борьбе с дронами, поскольку на сайте DefenseScoop впервые появился всплеск несанкционированных вторжений.",
+      "tags": "#Дроны #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796469107,
+      "tokens": [
+        "private",
+        "cash",
+        "tested",
+        "renewables",
+        "defence",
+        "estate"
+      ],
+      "ents": [
+
+      ],
+      "title": "Частные денежные средства будут проверены на возобновляемые источники энергии на территории оборонного комплекса",
+      "link": "https://ukdefencejournal.org.uk/private-cash-to-be-tested-for-renewables-on-defence-estate/",
+      "msg_id": 45,
+      "score": 5.9,
+      "cat": "Оборона",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "UK Defence Journal"
+      ],
+      "sum": "Министерство обороны запускает пилотный проект соглашения о покупке электроэнергии для проверки частного финансирования возобновляемых источников энергии на территории оборонного комплекса, среди возможных партнеров – GBE.",
+      "tags": "#Оборона #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796470949,
+      "tokens": [
+        "machina",
+        "plans",
+        "powered",
+        "robotics",
+        "factory",
+        "huntsville",
+        "two",
+        "follow"
+      ],
+      "ents": [
+        "huntsville"
+      ],
+      "title": "Machina планирует построить в Хантсвилле новый завод робототехники с искусственным интеллектом, а за ним последуют еще два",
+      "link": "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow/",
+      "msg_id": 46,
+      "score": 3.0,
+      "cat": "Ракеты и ПВО",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Breaking Defense"
+      ],
+      "sum": "Генеральный директор Эд Мер сообщил Breaking Defense, что предстоящий завод в Алабаме первоначально будет сосредоточен на производстве компонентов для крылатой ракеты JASSM, и что за ним могут последовать и другие оборонные платформы.",
+      "tags": "#РакетыиПВО #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796472788,
+      "tokens": [
+        "spanish",
+        "firm",
+        "develops",
+        "laser",
+        "guided",
+        "micro",
+        "missile",
+        "drones"
+      ],
+      "ents": [
+
+      ],
+      "title": "Испанская фирма разрабатывает микроракету с лазерным наведением для дронов",
+      "link": "https://defence-blog.com/spanish-firm-develops-laser-guided-micro-missile-for-drones/",
+      "msg_id": 48,
+      "score": 5.96,
+      "cat": "Дроны",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defence Blog"
+      ],
+      "sum": "По словам ее производителя, испанская ракета, достаточно маленькая, чтобы ее можно было носить под мышкой, тестируется на дронах, которые весят меньше многих пассажирских чемоданов.",
+      "tags": "#Дроны #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796474629,
+      "tokens": [
+        "rheinmetall",
+        "build",
+        "atacms",
+        "missiles",
+        "germany"
+      ],
+      "ents": [
+        "atacms",
+        "germany"
+      ],
+      "title": "Rheinmetall будет производить ракеты ATACMS в Германии",
+      "link": "https://defence-blog.com/rheinmetall-to-build-atacms-missiles-in-germany/",
+      "msg_id": 49,
+      "score": 5.96,
+      "cat": "Ракеты и ПВО",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defence Blog"
+      ],
+      "sum": "Lockheed Martin и Rheinmetall реализуют планы по созданию ракет ATACMS в Германии, первой производственной линии баллистических ракет американской разработки за пределами США.",
+      "tags": "#РакетыиПВО #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796476485,
+      "tokens": [
+        "mach",
+        "supply",
+        "rocket",
+        "motors",
+        "air",
+        "force",
+        "cheap",
+        "missile"
+      ],
+      "ents": [
+        "force"
+      ],
+      "title": "Mach поставит ракетные двигатели для дешевой ракеты ВВС США",
+      "link": "https://defence-blog.com/mach-to-supply-rocket-motors-for-u-s-air-forces-cheap-missile/",
+      "msg_id": 50,
+      "score": 5.94,
+      "cat": "Ракеты и ПВО",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defence Blog"
+      ],
+      "sum": "ВВС США хотят иметь сверхзвуковую ракету, способную сбивать самолеты противника, по цене не более 500 000 долларов за штуку, выпускаемую тысячами каждый год. Mach Industries теперь заявляет, что поможет создать ракетные двигатели для одного из них.",
+      "tags": "#РакетыиПВО #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796481007,
+      "tokens": [
+        "rare",
+        "footage",
+        "shows",
+        "ukraine",
+        "using",
+        "made",
+        "dominator",
+        "drones"
+      ],
+      "ents": [
+        "ukraine",
+        "dominator"
+      ],
+      "title": "Редкие кадры показывают, как Украина использует беспилотники Dominator американского производства",
+      "link": "https://defence-blog.com/rare-footage-shows-ukraine-using-u-s-made-dominator-drones/",
+      "msg_id": 51,
+      "score": 5.57,
+      "cat": "Дроны",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defence Blog"
+      ],
+      "sum": "Архивные кадры подготовки украинских экипажей американских беспилотников-камикадзе Dominator к запуску были размещены в Интернете, что дает редкую возможность взглянуть на одно из американских вооружений, которые Вашингтон отправил в Украину по секретной программе.",
+      "tags": "#Дроны #ВоенныеТехнологии #Украина"
+    },
+    {
+      "t": 1796483706,
+      "tokens": [
+        "mi6",
+        "chief",
+        "russian",
+        "casualties",
+        "now",
+        "million",
+        "people"
+      ],
+      "ents": [
+        "russian"
+      ],
+      "title": "Глава МИ-6 заявил, что потери россиян составили 1,6 миллиона человек",
+      "link": "https://ukdefencejournal.org.uk/mi6-chief-says-russian-casualties-now-1-6-million-people/",
+      "msg_id": 52,
+      "score": 5.91,
+      "cat": "Стратегия",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "UK Defence Journal"
+      ],
+      "sum": "Глава МИ-6 Блез Метревели говорит, что у Великобритании нет плана нанести России «стратегическое поражение», в то время как потери россиян составляют более 1,6 миллиона человек. Пост главы МИ-6 говорит, что потери россиян сейчас составляют 1,6 миллиона человек. Впервые это появилось в UK Defense Journal.",
+      "tags": "#Стратегия #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796486428,
+      "tokens": [
+        "india",
+        "offers",
+        "tejas",
+        "akash",
+        "philippines",
+        "manila",
+        "weighs",
+        "air",
+        "defence",
+        "brahmos"
+      ],
+      "ents": [
+        "offers",
+        "tejas",
+        "akash",
+        "philippines",
+        "manila",
+        "weighs",
+        "brahmos"
+      ],
+      "title": "Индия предлагает Филиппинам Теджас и Акаш, в то время как Манила взвешивает противовоздушную оборону для БраМоса",
+      "link": "https://defencesecurityasia.com/en/india-tejas-akash-philippines-brahmos/",
+      "msg_id": 53,
+      "score": 4.75,
+      "cat": "Ракеты и ПВО",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defence Security Asia"
+      ],
+      "sum": "Покупка Манилой «БраМос» за 375 миллионов долларов США дала ее морским пехотинцам возможность угрожать кораблям с берега; Индийская компания «Акаш» предлагает адреса тех, кто защищает эти батареи, в то время как Теджас участвует в все еще открытом соревновании истребителей.",
+      "tags": "#РакетыиПВО #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796489410,
+      "tokens": [
+        "navy",
+        "corsair",
+        "drone",
+        "boat",
+        "falls",
+        "iranian",
+        "hands"
+      ],
+      "ents": [
+        "corsair",
+        "iranian"
+      ],
+      "title": "Беспилотный катер Corsair ВМС США попал в руки Ирана",
+      "link": "https://defence-blog.com/u-s-navy-corsair-drone-boat-falls-into-iranian-hands/",
+      "msg_id": 54,
+      "score": 5.63,
+      "cat": "Дроны",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defence Blog"
+      ],
+      "sum": "Иранские СМИ опубликовали кадры беспилотного катера «Корсар» ВМС США, находящегося в руках иранского Корпуса стражей исламской революции, на следующий день после того, как беспилотное судно того же типа вытащило сбитый американский пилот F-16 из воды возле Ормузского пролива.",
+      "tags": "#Дроны #ВоенныеТехнологии #ВМС"
+    },
+    {
+      "t": 1796492043,
+      "tokens": [
+        "bow",
+        "sub",
+        "100k",
+        "buckler",
+        "drone",
+        "killer",
+        "passes",
+        "three",
+        "test",
+        "flights"
+      ],
+      "ents": [
+        "buckler"
+      ],
+      "title": "Убийца дронов Buckler от X-Bow стоимостью менее 100 тысяч долларов прошел три испытательных полета",
+      "link": "https://defence-blog.com/x-bows-sub-100k-buckler-drone-killer-passes-three-test-flights/",
+      "msg_id": 55,
+      "score": 3.66,
+      "cat": "Дроны",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defence Blog"
+      ],
+      "sum": "Компания X-Bow Systems, дрон-перехватчик Buckler, стоимость которого, по словам компании, составляет менее 100 000 долларов, совершила еще три успешных испытательных полета, сообщила компания на этой неделе.",
+      "tags": "#Дроны #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796494881,
+      "tokens": [
+        "now",
+        "airmen",
+        "guardians",
+        "civilians",
+        "can",
+        "access",
+        "microsoft",
+        "365",
+        "personal",
+        "phones"
+      ],
+      "ents": [
+        "airmen",
+        "guardians",
+        "civilians",
+        "can",
+        "access",
+        "microsoft",
+        "personal",
+        "phones"
+      ],
+      "title": "Теперь летчики, стражи и гражданские лица могут получить доступ к Microsoft 365 на личных телефонах",
+      "link": "https://www.airandspaceforces.com/now-airmen-guardians-can-access-microsoft-365-on-personal-devices/",
+      "msg_id": 57,
+      "score": 5.62,
+      "cat": "Авиация",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Air & Space Forces"
+      ],
+      "sum": "В прошлом месяце директор по информационным технологиям Департамента ВВС запустил программу, призванную предоставить летчикам, стражам и гражданским лицам всего департамента безопасный доступ к приложениям Microsoft, таким как Teams и Outlook, со своих личных телефонов.",
+      "tags": "#Авиация #ВоенныеТехнологии #Космос"
+    },
+    {
+      "t": 1796498578,
+      "tokens": [
+        "robins",
+        "depot",
+        "add",
+        "humanoid",
+        "robots",
+        "faster",
+        "aircraft",
+        "inspections"
+      ],
+      "ents": [
+        "depot",
+        "add",
+        "humanoid",
+        "robots",
+        "faster",
+        "inspections"
+      ],
+      "title": "Robins Depot добавит роботов-гуманоидов для более быстрого осмотра самолетов",
+      "link": "https://www.airandspaceforces.com/robins-air-force-depot-humanoid-robots-faster-aircraft-inspections/",
+      "msg_id": 58,
+      "score": 3.0,
+      "cat": "Дроны",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Air & Space Forces"
+      ],
+      "sum": "Авиационные инспекторы авиационно-логистического комплекса Warner Robins в Джорджии вскоре получат роботов-гуманоидов для работы с уже используемыми наземными и воздушными дронами, чтобы упростить и улучшить проверки самолетов. В депо Post Robins добавят роботов-гуманоидов для более быстрого…",
+      "tags": "#Дроны #ВоенныеТехнологии #Космос"
+    },
+    {
+      "t": 1796501735,
+      "tokens": [
+        "bunker",
+        "talk",
+        "let",
+        "all",
+        "things",
+        "did",
+        "didn",
+        "cover",
+        "week"
+      ],
+      "ents": [
+        "talk",
+        "let",
+        "all",
+        "things",
+        "did",
+        "didn’t",
+        "cover",
+        "week"
+      ],
+      "title": "Разговор о Бункере: давайте поговорим обо всем, что мы сделали и не рассказали на этой неделе",
+      "link": "https://www.twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-218",
+      "msg_id": 59,
+      "score": 3.0,
+      "cat": "Кибер и РЭБ",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The War Zone"
+      ],
+      "sum": "За нами пришел ИИ… Вот так все и началось… Пост «Бункерный разговор: давайте поговорим обо всем, что мы делали и не освещали на этой неделе» впервые появился на TWZ.",
+      "tags": "#КибериРЭБ #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796504656,
+      "tokens": [
+        "details",
+        "china",
+        "orbital",
+        "missile",
+        "interceptor",
+        "test",
+        "america",
+        "top",
+        "general",
+        "pacific"
+      ],
+      "ents": [
+        "details",
+        "china",
+        "orbital",
+        "interceptor",
+        "test",
+        "america",
+        "top",
+        "general",
+        "pacific"
+      ],
+      "title": "Новые подробности об испытаниях китайской орбитальной ракеты-перехватчика от главного американского генерала в Тихом океане",
+      "link": "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general",
+      "msg_id": 60,
+      "score": 5.91,
+      "cat": "Ракеты и ПВО",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The War Zone"
+      ],
+      "sum": "Адмирал Сэм Папаро, командующий ВВС США.",
+      "tags": "#РакетыиПВО #ВоенныеТехнологии #Китай #Космос"
+    },
+    {
+      "t": 1796509909,
+      "tokens": [
+        "hegseth",
+        "calls",
+        "ask",
+        "absolute",
+        "requirement"
+      ],
+      "ents": [
+
+      ],
+      "title": "Хегсет называет $1,5 трлн «абсолютным требованием»",
+      "link": "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/",
+      "msg_id": 61,
+      "score": 5.95,
+      "cat": "Ракеты и ПВО",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Breaking Defense"
+      ],
+      "sum": "\"Производственные линии не будут расширяться. Корпуса подводных лодок не упадут в воду, а ракеты, будь то оборонительные или наступательные, не достигнут наших истребителей или союзников, если этот бюджет не будет принят\", - заявил Хегсет аудитории.",
+      "tags": "#РакетыиПВО #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796512601,
+      "tokens": [
+        "china",
+        "mysterious",
+        "trimaran",
+        "ultra",
+        "modular",
+        "uncrewed",
+        "arsenal",
+        "ship"
+      ],
+      "ents": [
+        "mysterious",
+        "trimaran",
+        "ultra",
+        "modular",
+        "uncrewed",
+        "arsenal",
+        "ship"
+      ],
+      "title": "Таинственный китайский тримаран — ультрамодульный беспилотный корабль-арсенал",
+      "link": "https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons",
+      "msg_id": 62,
+      "score": 5.96,
+      "cat": "Дроны",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The War Zone"
+      ],
+      "sum": "Причудливый военный корабль, который был замечен на верфи в Шанхае, предназначен для размещения на борту как можно большего количества контейнерного оружия и датчиков. Пост «Загадочный китайский тримаран — ультрамодульный корабль-арсенал без экипажа» впервые появился на TWZ.",
+      "tags": "#Дроны #ВоенныеТехнологии #Китай #ВМС"
+    },
+    {
+      "t": 1796515137,
+      "tokens": [
+        "hii",
+        "lays",
+        "keel",
+        "aircraft",
+        "carrier",
+        "doris",
+        "miller",
+        "cvn"
+      ],
+      "ents": [
+        "lays",
+        "keel",
+        "carrier",
+        "doris",
+        "miller",
+        "cvn"
+      ],
+      "title": "HII закладывает киль авианосца Дорис Миллер (CVN 81)",
+      "link": "https://www.navalnews.com/naval-news/2026/12/hii-lays-keel-of-aircraft-carrier-doris-miller-cvn-81/",
+      "msg_id": 63,
+      "score": 4.81,
+      "cat": "Флот",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Naval News"
+      ],
+      "sum": "5 декабря 2026 года компания HII Newport News Shipbuilding заложила киль авианосца ВМС США «Дорис Миллер» (CVN 81), что стало ключевой вехой в строительстве. Пост HII Lays Keel авианосца Doris Miller (CVN 81) появился впервые на Naval News.",
+      "tags": "#Флот #ВоенныеТехнологии #ВМС"
+    },
+    {
+      "t": 1796518677,
+      "tokens": [
+        "laser",
+        "focused",
+        "caudle",
+        "urges",
+        "pentagon",
+        "wide",
+        "directed",
+        "energy",
+        "strategy"
+      ],
+      "ents": [
+        "caudle"
+      ],
+      "title": "Лазерная фокусировка: Кодл призывает к стратегии направленной энергетики в масштабах всего Пентагона",
+      "link": "https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy/",
+      "msg_id": 64,
+      "score": 4.17,
+      "cat": "Стратегия",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Breaking Defense"
+      ],
+      "sum": "Кодл уже давно выступает за более быструю интеграцию лазерного оружия на корабли.",
+      "tags": "#Стратегия #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796523030,
+      "tokens": [
+        "gop",
+        "take",
+        "piecemeal",
+        "approach",
+        "scaling",
+        "budget",
+        "mountain",
+        "calvert"
+      ],
+      "ents": [
+        "calvert"
+      ],
+      "title": "Республиканской партии придется применить «поэтапный» подход к масштабированию бюджетной горы в 1,5 триллиона долларов: Калверт",
+      "link": "https://breakingdefense.com/2026/12/gop-will-have-to-take-piecemeal-approach-on-scaling-1-5t-budget-mountain-calvert/",
+      "msg_id": 65,
+      "score": 5.96,
+      "cat": "Индустрия и контракты",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Breaking Defense"
+      ],
+      "sum": "Чтобы полностью профинансировать оборонные приоритеты, оставшиеся после запроса о примирении, «нам придется в будущем привести аргументы в пользу других ведер денег», - сказал член палаты представителей Кен Калверт, республиканец от Калифорнии.",
+      "tags": "#Индустрияиконтракты #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796525929,
+      "tokens": [
+        "defense",
+        "forum",
+        "hegseth",
+        "outlines",
+        "war",
+        "department",
+        "initiatives"
+      ],
+      "ents": [
+        "forum",
+        "hegseth",
+        "outlines",
+        "war",
+        "initiatives"
+      ],
+      "title": "На оборонном форуме Хегсет обрисовывает инициативы военного ведомства",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4669580/at-defense-forum-hegseth-outlines-war-department-initiatives/",
+      "msg_id": 66,
+      "score": 5.5,
+      "cat": "Оборона",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "US DoD"
+      ],
+      "sum": "США",
+      "tags": "#Оборона #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796529203,
+      "tokens": [
+        "saam",
+        "defend",
+        "malaysia",
+        "corvettes",
+        "south",
+        "china",
+        "sea"
+      ],
+      "ents": [
+        "saam",
+        "defend",
+        "malaysia",
+        "corvettes",
+        "south",
+        "china",
+        "sea"
+      ],
+      "title": "Как K-SAAM защитит новые корветы Малайзии в Южно-Китайском море",
+      "link": "https://defencesecurityasia.com/en/malaysia-k-saam-corvettes-south-china-sea/",
+      "msg_id": 67,
+      "score": 4.81,
+      "cat": "Ракеты и ПВО",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defence Security Asia"
+      ],
+      "sum": "Три малайзийских корвета турецкой постройки опережают запланированные сроки строительства.",
+      "tags": "#РакетыиПВО #ВоенныеТехнологии #Китай #ВМС"
+    },
+    {
+      "t": 1796539401,
+      "tokens": [
+        "trump",
+        "hegseth",
+        "vought",
+        "reagan",
+        "plus",
+        "check",
+        "funding"
+      ],
+      "ents": [
+        "hegseth",
+        "vought",
+        "reagan"
+      ],
+      "title": "Что Трамп, Хегсет и Воут сказали Рейгану, а также проверка венчурного финансирования",
+      "link": "https://breakingdefense.com/2026/12/what-trump-hegseth-and-vought-said-at-reagan-plus-a-check-in-on-vc-funding/",
+      "msg_id": 68,
+      "score": 5.37,
+      "cat": "Оборона",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Breaking Defense"
+      ],
+      "sum": "Аарон Мехта и Эшли Рок из Breaking Defense находят общие нити между речами президента Дональда Трампа, министра обороны Пита Хегсета и директора OMB Расса Воута.",
+      "tags": "#Оборона #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796543868,
+      "tokens": [
+        "shahed",
+        "drones",
+        "iran",
+        "increases",
+        "production"
+      ],
+      "ents": [
+        "drones",
+        "iran",
+        "increases",
+        "production"
+      ],
+      "title": "Дроны «Шахед»: Иран увеличивает производство",
+      "link": "https://euro-sd.com/2026/12/news/air/54943/shahed-drones-iran/",
+      "msg_id": 69,
+      "score": 3.95,
+      "cat": "Дроны",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "European Security & Defence"
+      ],
+      "sum": "По данным израильских источников, Иран расширяет производство своих беспилотников «Шахед» с реактивными двигателями. Более быстрые самолеты создают дополнительные проблемы для… больше… Сообщение «Шахед Дроны: Иран увеличивает производство» впервые появилось на сайте European Security & Defense.",
+      "tags": "#Дроны #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796546668,
+      "tokens": [
+        "omb",
+        "chief",
+        "still",
+        "wants",
+        "defense",
+        "dems",
+        "signal",
+        "realistic"
+      ],
+      "ents": [
+        "dems"
+      ],
+      "title": "Глава OMB все еще хочет 1,5 триллиона долларов на оборону, но демократы сигнализируют, что это «нереально»",
+      "link": "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic/",
+      "msg_id": 70,
+      "score": 3.0,
+      "cat": "Оборона",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Breaking Defense"
+      ],
+      "sum": "«У нас есть возможность добиться чего-то на двухпартийной основе, и если это не удастся, у нас все еще есть возможность закрыть это до конца года», — сказал Расс Воут.",
+      "tags": "#Оборона #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796549844,
+      "tokens": [
+        "air",
+        "force",
+        "diu",
+        "pick",
+        "seven",
+        "contenders",
+        "replace",
+        "reaper",
+        "mma",
+        "program"
+      ],
+      "ents": [
+        "diu",
+        "reaper",
+        "mma"
+      ],
+      "title": "ВВС и DIU выбрали семь претендентов на замену Рипера в программе ММА",
+      "link": "https://breakingdefense.com/2026/12/air-force-diu-pick-seven-contenders-to-replace-reaper-in-mma-program/",
+      "msg_id": 71,
+      "score": 3.0,
+      "cat": "Авиация",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Breaking Defense"
+      ],
+      "sum": "В число лауреатов входят компания General Atomics, производитель Reaper, а также несколько стартапов, которые теперь «продвигают свои проекты-кандидаты к прототипированию».",
+      "tags": "#Авиация #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796553167,
+      "tokens": [
+        "hegseth",
+        "presses",
+        "congress",
+        "trillion"
+      ],
+      "ents": [
+
+      ],
+      "title": "Хегсет требует от Конгресса 1,5 триллиона долларов",
+      "link": "https://defence-blog.com/hegseth-presses-congress-for-1-5-trillion/",
+      "msg_id": 72,
+      "score": 5.93,
+      "cat": "Индустрия и контракты",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defence Blog"
+      ],
+      "sum": "Военный министр Пит Хегсет воспользовался услугами Рейгановского форума национальной обороны в Сими-Вэлли, Калифорния, 2 декабря.",
+      "tags": "#Индустрияиконтракты #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796556337,
+      "tokens": [
+        "india",
+        "develops",
+        "own",
+        "shahed",
+        "type",
+        "drone"
+      ],
+      "ents": [
+        "shahed"
+      ],
+      "title": "Индия разрабатывает собственный беспилотник типа «Шахед»",
+      "link": "https://defence-blog.com/india-develops-its-own-shahed-type-drone/",
+      "msg_id": 73,
+      "score": 5.94,
+      "cat": "Дроны",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defence Blog"
+      ],
+      "sum": "Индийский KAL, ударный дрон с односторонним движением, который, по словам его производителя, может нести полезную нагрузку массой 50 кг (110 фунтов) на расстояние до 1000 км (620 миль) и перемещаться без спутниковых сигналов, прошел новый раунд летных испытаний на полигоне Похран в Раджастане, разработчик IG…",
+      "tags": "#Дроны #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796559265,
+      "tokens": [
+        "china",
+        "pitches",
+        "ldmf",
+        "stealth",
+        "fighter",
+        "successor",
+        "export",
+        "buyers"
+      ],
+      "ents": [
+        "pitches",
+        "ldmf",
+        "stealth",
+        "fighter",
+        "successor",
+        "export",
+        "buyers"
+      ],
+      "title": "Китай представляет истребитель-невидимку LDMF в качестве преемника JF-17 для экспортных покупателей",
+      "link": "https://defencesecurityasia.com/en/china-ldmf-stealth-fighter-jf-17-successor/",
+      "msg_id": 74,
+      "score": 5.68,
+      "cat": "Авиация",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defence Security Asia"
+      ],
+      "sum": "Только одна из двух моделей AVIC LDMF в Чжухае имеет кабину, и эта разница поднимает практический вопрос перед операторами JF-17, обдумывающими будущий истребитель-невидимку: может ли одна эскадрилья позволить себе поддерживать в полете обе версии?",
+      "tags": "#Авиация #ВоенныеТехнологии #Китай"
+    },
+    {
+      "t": 1796563030,
+      "tokens": [
+        "air",
+        "force",
+        "orders",
+        "newest",
+        "dji",
+        "drones",
+        "nuclear",
+        "missile",
+        "base"
+      ],
+      "ents": [
+        "dji"
+      ],
+      "title": "ВВС США заказали новейшие дроны DJI для ядерной ракетной базы",
+      "link": "https://defence-blog.com/u-s-air-force-orders-newest-dji-drones-for-nuclear-missile-base/",
+      "msg_id": 76,
+      "score": 4.92,
+      "cat": "Дроны",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defence Blog"
+      ],
+      "sum": "ВВС США открыли вторую закупку дронов DJI китайского производства для компании F.E.",
+      "tags": "#Дроны #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796566667,
+      "tokens": [
+        "russian",
+        "empty",
+        "tank",
+        "depots",
+        "filling",
+        "again"
+      ],
+      "ents": [
+
+      ],
+      "title": "Пустые нефтебазы в России снова заполняются",
+      "link": "https://defence-blog.com/russian-empty-tank-depots-are-filling-up-again/",
+      "msg_id": 77,
+      "score": 4.32,
+      "cat": "Ракеты и ПВО",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defence Blog"
+      ],
+      "sum": "По словам аналитиков из открытых источников, российские базы хранения, которые были почти полностью уничтожены во время войны на Украине, снова заполняются сотнями новых и отремонтированных танков, боевых машин пехоты и ракетных установок, которые теперь видны на спутниковых изображениях.",
+      "tags": "#РакетыиПВО #ВоенныеТехнологии #Украина"
+    },
+    {
+      "t": 1796569630,
+      "tokens": [
+        "marines",
+        "want",
+        "250",
+        "radars",
+        "madis",
+        "counter",
+        "drone",
+        "vehicles"
+      ],
+      "ents": [
+        "madis"
+      ],
+      "title": "Морские пехотинцы США хотят получить до 250 новых радаров для средств борьбы с дронами MADIS",
+      "link": "https://defence-blog.com/u-s-marines-want-up-to-250-new-radars-for-madis-counter-drone-vehicles/",
+      "msg_id": 78,
+      "score": 3.78,
+      "cat": "Дроны",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defence Blog"
+      ],
+      "sum": "Корпус морской пехоты США хочет получить новый готовый радар для своих систем противодействия дронам MADIS и Light-MADIS и хочет, чтобы это оборудование заработало в течение нескольких недель.",
+      "tags": "#Дроны #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796572344,
+      "tokens": [
+        "india",
+        "rafale",
+        "001",
+        "photographed",
+        "flying",
+        "pakistan",
+        "claimed",
+        "downed"
+      ],
+      "ents": [
+        "rafale",
+        "photographed",
+        "flying",
+        "pakistan",
+        "claimed",
+        "downed"
+      ],
+      "title": "Индийский самолет Rafale BS-001 был сфотографирован в полете после того, как Пакистан заявил, что он был сбит",
+      "link": "https://defencesecurityasia.com/en/india-rafale-bs-001-pakistan-shootdown-claim/",
+      "msg_id": 79,
+      "score": 5.67,
+      "cat": "Оборона",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defence Security Asia"
+      ],
+      "sum": "Маркировка BS-001 появилась на предполагаемых обломках после операции «Синдур» и на индийском Rafale, сфотографированном в полете в августе 2026 года, что ставит под сомнение идентификацию Пакистаном одной из наиболее тщательно изучаемых целей.",
+      "tags": "#Оборона #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796574715,
+      "tokens": [
+        "sudan",
+        "destroyed",
+        "cargo",
+        "plane",
+        "bringing",
+        "arms",
+        "rsf"
+      ],
+      "ents": [
+        "rsf"
+      ],
+      "title": "Судан заявил, что уничтожил грузовой самолет, доставивший оружие для RSF",
+      "link": "https://defence-blog.com/sudan-says-it-destroyed-cargo-plane-bringing-arms-to-rsf/",
+      "msg_id": 80,
+      "score": 3.03,
+      "cat": "Сухопутные войска",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defence Blog"
+      ],
+      "sum": "Суданская армия заявила, что на рассвете в воскресенье она уничтожила грузовой самолет в аэропорту Ньяла в Южном Дарфуре, поразив проармейские источники и средства отслеживания из открытых источников, идентифицированные как связанный с ОАЭ Ил-76, который только что прилетел с военными грузами для оперативной поддержки…",
+      "tags": "#Сухопутныевойска #ВоенныеТехнологии"
+    }
+  ],
+  "seen_links": [
+    "https://defencesecurityasia.com/en/china-avic-light-dual-mode-fighter-zhuhai/",
+    "https://www.twz.com/air/chinas-new-lightweight-stealth-fighter-aimed-at-export-market",
+    "https://www.navalnews.com/naval-news/2026/12/naval-group-and-asmar-sign-mou-to-collaborate-on-naval-autonomous-systems/",
+    "https://euro-sd.com/2026/12/news/sea/54932/naval-group-asmar/",
+    "https://www.c4isrnet.com/battlefield-tech/2026/12/03/us-air-force-cloud-breach-underscores-risks-ahead-of-2027-zero-trust-deadline/",
+    "https://www.defensenews.com/industry/techwatch/2026/12/03/us-air-force-cloud-breach-underscores-risks-ahead-of-2027-zero-trust-deadline/",
+    "https://www.edrmagazine.eu/%e2%96%ba-fincantieri-signs-contract-xith-albanian-ministry-of-defense-for-one-new-naval-vessel",
+    "https://www.navalnews.com/naval-news/2026/12/fincantieri-signs-contract-with-albanian-ministry-of-defence-for-one-new-naval-vessel/",
+    "https://www.defensenews.com/global/asia-pacific/2026/12/04/the-pla-super-sizes-its-weapons-displays-it-at-chinas-biennial-air-show/",
+    "https://www.edrmagazine.eu/flyfocus-secures-first-polaris-reconnaissance-uav-order-from-polish-ministry-of-defence",
+    "https://www.navalnews.com/naval-news/2026/12/uk-norway-type-26-asw-fleet-aw101-plans/",
+    "https://defencesecurityasia.com/en/iran-war-us-drone-losses-mq-9-reaper-hormuz/",
+    "https://www.navalnews.com/naval-news/2026/12/turkish-navy-conducts-siper-1d-qualification-firing-from-tcg-istanbul/",
+    "https://defence-blog.com/europes-u-s-army-arms-orders-drop-by-half-after-two-year-surge/",
+    "https://breakingdefense.com/2026/12/lockheed-eyes-european-partners-for-low-cost-ground-launched-jassm-cruise-missile-exec/",
+    "https://www.twz.com/air/half-price-jassm-cruise-missile-that-can-be-ground-launched-unveiled",
+    "https://ukdefencejournal.org.uk/navantia-uk-opens-graduate-roles-at-four-uk-sites/",
+    "https://ukdefencejournal.org.uk/uk-writes-off-iranian-debt-dating-back-nearly-fifty-years/",
+    "https://www.naval-technology.com/features/forecasts-global-military-simulation-and-training-market-2026-2036/",
+    "https://www.airforce-technology.com/features/forecasts-global-military-simulation-and-training-market-2026-2036/",
+    "https://www.army-technology.com/features/forecasts-global-military-simulation-and-training-market-2026-2036/",
+    "https://www.twz.com/air/chinas-upgraded-j-20a-stealth-fighter-makes-its-zhuhai-debut",
+    "https://www.twz.com/sea/black-tomahawk-cruise-missile-reemerges-as-navy-marks-10000th-delivery",
+    "https://defence-blog.com/raytheon-delivers-10000th-tomahawk-missile-to-u-s-navy/",
+    "https://ukdefencejournal.org.uk/new-munitions-factories-will-not-trigger-offset-obligations/",
+    "https://breakingdefense.com/2026/12/evolving-australias-industrial-ambitions-from-sustainment-to-sovereign-manufacturing/",
+    "https://www.defensenews.com/land/2026/12/04/us-army-to-prioritize-plug-and-play-features-in-spending-on-new-weapons/",
+    "https://breakingdefense.com/2026/12/vcno-kilby-retires-amid-pending-skillman-nomination-in-the-senate/",
+    "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
+    "https://www.twz.com/sea/north-koreas-first-nuclear-submarine-in-final-stage-of-construction-south-korean-intel",
+    "https://defencesecurityasia.com/en/south-korean-intelligence-says-north-koreas-nuclear-submarine-hull-is-in-final-construction-stage/",
+    "https://ukdefencejournal.org.uk/britain-developing-orbital-and-anti-satellite-defences/",
+    "https://ukdefencejournal.org.uk/raf-firefighting-trials-not-dependent-on-airbus-kit-loan/",
+    "https://defensescoop.com/2026/12/04/diu-space-force-tap-3-companies-tactical-c2-prototyping/",
+    "https://www.defenseone.com/business/2026/12/diu-picks-three-companies-project-hydra-connect-space-force-ground-systems/417584/",
+    "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems/",
+    "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/",
+    "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/",
+    "https://defencesecurityasia.com/en/tcg-istanbul-siper-1d-black-sea-missile-test/",
+    "https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record/",
+    "https://defencesecurityasia.com/en/us-f-16-loss-strait-of-hormuz/",
+    "https://www.war.gov/News/News-Stories/Article/Article/4669438/trump-highlights-military-successes-during-defense-forum/",
+    "https://www.defensenews.com/global/europe/2026/12/04/fifth-poseidon-submarine-hunter-lands-in-germany-completing-berlins-first-batch/",
+    "https://www.defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/",
+    "https://defence-blog.com/u-s-army-drone-school-gets-four-upgraded-gray-eagles/",
+    "https://www.defensenews.com/industry/techwatch/2026/12/04/exoskeleton-maker-edgerun-close-to-sales-to-ukraine-and-us-ceo-says/",
+    "https://defencesecurityasia.com/en/spain-halcon-i-eurofighter-first-flight-canary-islands/",
+    "https://www.navalnews.com/naval-news/2026/12/video-kership-unveils-sv70-dc-drone-carrier/",
+    "https://defensescoop.com/2026/12/04/afwerx-counter-drone-analytics-prototype-base-operations/",
+    "https://ukdefencejournal.org.uk/private-cash-to-be-tested-for-renewables-on-defence-estate/",
+    "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow/",
+    "https://defence-blog.com/spanish-firm-develops-laser-guided-micro-missile-for-drones/",
+    "https://defence-blog.com/rheinmetall-to-build-atacms-missiles-in-germany/",
+    "https://defence-blog.com/mach-to-supply-rocket-motors-for-u-s-air-forces-cheap-missile/",
+    "https://defence-blog.com/rare-footage-shows-ukraine-using-u-s-made-dominator-drones/",
+    "https://ukdefencejournal.org.uk/mi6-chief-says-russian-casualties-now-1-6-million-people/",
+    "https://defencesecurityasia.com/en/india-tejas-akash-philippines-brahmos/",
+    "https://defence-blog.com/u-s-navy-corsair-drone-boat-falls-into-iranian-hands/",
+    "https://defence-blog.com/x-bows-sub-100k-buckler-drone-killer-passes-three-test-flights/",
+    "https://www.airandspaceforces.com/now-airmen-guardians-can-access-microsoft-365-on-personal-devices/",
+    "https://www.airandspaceforces.com/robins-air-force-depot-humanoid-robots-faster-aircraft-inspections/",
+    "https://www.twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-218",
+    "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general",
+    "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/",
+    "https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons",
+    "https://www.navalnews.com/naval-news/2026/12/hii-lays-keel-of-aircraft-carrier-doris-miller-cvn-81/",
+    "https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy/",
+    "https://breakingdefense.com/2026/12/gop-will-have-to-take-piecemeal-approach-on-scaling-1-5t-budget-mountain-calvert/",
+    "https://www.war.gov/News/News-Stories/Article/Article/4669580/at-defense-forum-hegseth-outlines-war-department-initiatives/",
+    "https://defencesecurityasia.com/en/malaysia-k-saam-corvettes-south-china-sea/",
+    "https://breakingdefense.com/2026/12/what-trump-hegseth-and-vought-said-at-reagan-plus-a-check-in-on-vc-funding/",
+    "https://euro-sd.com/2026/12/news/air/54943/shahed-drones-iran/",
+    "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic/",
+    "https://breakingdefense.com/2026/12/air-force-diu-pick-seven-contenders-to-replace-reaper-in-mma-program/",
+    "https://defence-blog.com/hegseth-presses-congress-for-1-5-trillion/",
+    "https://defence-blog.com/india-develops-its-own-shahed-type-drone/",
+    "https://defencesecurityasia.com/en/china-ldmf-stealth-fighter-jf-17-successor/",
+    "https://defence-blog.com/u-s-air-force-orders-newest-dji-drones-for-nuclear-missile-base/",
+    "https://defence-blog.com/russian-empty-tank-depots-are-filling-up-again/",
+    "https://defence-blog.com/u-s-marines-want-up-to-250-new-radars-for-madis-counter-drone-vehicles/",
+    "https://defencesecurityasia.com/en/india-rafale-bs-001-pakistan-shootdown-claim/",
+    "https://defence-blog.com/sudan-says-it-destroyed-cargo-plane-bringing-arms-to-rsf/"
+  ],
+  "done": {
+    "poll": "2026-12-06",
+    "digest": "2026-12-05"
+  }
+}
