@@ -21,10 +21,6 @@ TOKEN = (ENV['TELEGRAM_BOT_TOKEN'].to_s.strip.empty? ? JSON.parse(File.read(File
 STATE_FILE = File.join(DIR, 'referrals.json')
 ANNOUNCED_FILE = File.join(DIR, 'referrals.announced')
 CHANNELS = [
-  { 'id' => '@usnewsnow15', 'title' => 'US News Now', 'emoji' => '🇺🇸', 'pitch' => 'top US news every 5 minutes' },
-  { 'id' => '@gamingnewsfeed', 'title' => 'Gaming News Now', 'emoji' => '🎮', 'pitch' => 'the biggest gaming news every 30 minutes' },
-  { 'id' => '@funnyvideoshourly', 'title' => 'Funny Videos Daily', 'emoji' => '😂', 'pitch' => 'a funny video every hour' },
-  { 'id' => '@defensetechwire', 'title' => 'Defense Tech Wire', 'emoji' => '🛡', 'pitch' => 'global defense tech & strategy every 30 minutes' },
   { 'id' => '@voentech_news', 'title' => 'Военные технологии', 'emoji' => '🇷🇺', 'pitch' => 'оборонка мира, России и СНГ каждые 15 минут' }
 ].freeze
 LEADERBOARD_WDAY = 0  # Sunday
@@ -250,8 +246,8 @@ end
 
 def setup
   tg('setMyName', name: 'Invite & Win 🎁') rescue log("name: #{$!.message}")
-  tg('setMyShortDescription', short_description: 'Get your personal invite link to US News Now, Gaming News Now and Funny Videos Daily.') rescue log("short: #{$!.message}")
-  tg('setMyDescription', description: "🎁 Invite friends to our channels and climb the weekly leaderboard.\n\n🇺🇸 US News Now\n🎮 Gaming News Now\n😂 Funny Videos Daily\n🛡 Defense Tech Wire\n🇷🇺 Военные технологии\n\nTap Start to get your personal link.") rescue log("desc: #{$!.message}")
+  tg('setMyShortDescription', short_description: 'Personal invite link to Военные технологии 🛡') rescue log("short: #{$!.message}")
+  tg('setMyDescription', description: "🎁 Invite friends to our channels and climb the weekly leaderboard.\n\n🇷🇺 Военные технологии\n\nTap Start to get your personal link.") rescue log("desc: #{$!.message}")
   tg('setMyCommands', commands: [{ command: 'start', description: 'Get my invite links' }, { command: 'stats', description: 'My invites' }, { command: 'top', description: 'Top inviters' }])
   log "setup done for @#{bot_username}"
 end
