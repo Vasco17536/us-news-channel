@@ -25,7 +25,7 @@ CHANNELS = [
   { 'id' => '@gamingnewsfeed', 'title' => 'Gaming News Now', 'emoji' => '🎮', 'pitch' => 'the biggest gaming news every 30 minutes' },
   { 'id' => '@funnyvideoshourly', 'title' => 'Funny Videos Daily', 'emoji' => '😂', 'pitch' => 'a funny video every hour' },
   { 'id' => '@defensetechwire', 'title' => 'Defense Tech Wire', 'emoji' => '🛡', 'pitch' => 'global defense tech & strategy every 30 minutes' },
-  { 'id' => '@voentech_news', 'title' => 'Военные технологии', 'emoji' => '🇷🇺', 'pitch' => 'мировая оборонка на русском каждые 30 минут' }
+  { 'id' => '@voentech_news', 'title' => 'Военные технологии', 'emoji' => '🇷🇺', 'pitch' => 'оборонка мира, России и СНГ каждые 15 минут' }
 ].freeze
 LEADERBOARD_WDAY = 0  # Sunday
 LEADERBOARD_HOUR = 12 # noon ET

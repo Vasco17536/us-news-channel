@@ -45,7 +45,9 @@ jobs:
         if: ${{ vars.INSTAGRAM == 'on' }}
         run: command -v convert >/dev/null || command -v magick >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick >/dev/null)
 
+      # paused 2026-12-09: only Военные технологии is live; restore a step's condition to switch it back on
       - name: "US News Now (@usnewsnow15)"
+        if: ${{ false }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
@@ -61,7 +63,7 @@ jobs:
       
       # the other channels: switched on with the repo variable EXTRA_CHANNELS=on; scheduled ticks only, each runs even if another failed
       - name: "Gaming News Now (@gamingnewsfeed)"
-        if: ${{ vars.EXTRA_CHANNELS == 'on' && !cancelled() && (inputs.command || 'tick') == 'tick' }}
+        if: ${{ false }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           BOT_CONFIG: channels/games.json
@@ -74,7 +76,7 @@ jobs:
         run: ruby usnews.rb tick
       
       - name: "Funny Videos Daily (@funnyvideoshourly)"
-        if: ${{ vars.EXTRA_CHANNELS == 'on' && !cancelled() && (inputs.command || 'tick') == 'tick' }}
+        if: ${{ false }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           BOT_CONFIG: channels/funny.json
@@ -85,14 +87,14 @@ jobs:
         run: ruby funnyvids.rb tick
 
       - name: "Defense Tech Wire (@defensetechwire)"
-        if: ${{ vars.EXTRA_CHANNELS == 'on' && !cancelled() && (inputs.command || 'tick') == 'tick' }}
+        if: ${{ false }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           BOT_CONFIG: channels/defense.json
         run: ruby usnews.rb tick
 
       - name: "Военные технологии (@voentech_news)"
-        if: ${{ vars.EXTRA_CHANNELS == 'on' && !cancelled() && (inputs.command || 'tick') == 'tick' }}
+        if: ${{ !cancelled() && (inputs.command || 'tick') == 'tick' }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           BOT_CONFIG: channels/defense-ru.json

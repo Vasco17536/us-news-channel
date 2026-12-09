@@ -105,7 +105,14 @@ def fetch_all
   threads = CONFIG['feeds'].map do |f|
     Thread.new do
       begin
-        parse_feed(http_get(f['url']), f['name'])
+        items = parse_feed(http_get(f['url']), f['name'])
+        # general-news feeds (e.g. a national wire) carry a topic filter so only on-topic stories get through
+        if f['filter']
+          re = Regexp.new(f['filter'], Regexp::IGNORECASE)
+          items.select! { |i| i[:title] =~ re }
+        end
+        items.each { |i| i[:boost] = f['boost'].to_f } if f['boost']
+        items
       rescue StandardError => e
         log "feed failed: #{f['name']} #{f['url']} — #{e.class}: #{e.message[0, 80]}"
         []
@@ -190,12 +197,12 @@ def long_date(t = Time.now)
 end
 
 def tokens(title)
-  title.downcase.gsub(/[’']s\b/, '').scan(/[a-z0-9]+/).reject { |w| w.size < 3 || STOP.include?(w) }.to_set
+  title.downcase.gsub(/[’']s\b/, '').scan(/[[:alnum:]]+/).reject { |w| w.size < 3 || STOP.include?(w) }.to_set
 end
 
 def entities(title)
-  title.scan(/[A-Za-z][A-Za-z0-9’']+/).drop(1)
-       .select { |w| w =~ /\A[A-Z]/ && w.size >= 3 && !COMMON_ENT.include?(w) && !STOP.include?(w.downcase) }
+  title.scan(/[[:alpha:]][[:alnum:]’']+/).drop(1)
+       .select { |w| w =~ /\A[[:upper:]]/ && w.size >= 3 && !COMMON_ENT.include?(w) && !STOP.include?(w.downcase) }
        .map { |w| w.downcase.sub(/[’']s\z/, '') }.to_set
 end
 
@@ -206,6 +213,8 @@ def similar?(a, b)
 end
 
 EXCLUDE = CONFIG['exclude_regex'] && Regexp.new(CONFIG['exclude_regex'], Regexp::IGNORECASE)
+# extra score for stories on topics a channel wants more of: [[regex, points], ...]
+TOPIC_BOOSTS = (CONFIG['topic_boosts'] || []).map { |re, pts| [Regexp.new(re, Regexp::IGNORECASE), pts.to_f] }
 
 def hard_news?(i)
   i[:title] !~ SOFT && i[:link] !~ SOFT_LINK && !(EXCLUDE && i[:title] =~ EXCLUDE)
@@ -247,7 +256,9 @@ def clusters(items)
     g[:age_h] = age_h
     g[:ents] = g[:items].map { |i| entities(i[:title]) }.reduce(Set.new, :|)
     g[:breaking] = srcs.size >= 3 && age_h < 1.5 && lead[:title] =~ BREAKING
+    text = "#{lead[:title]} #{lead[:desc]}"
     g[:score] = srcs.size * 3.0 + [3.0 - age_h * 0.5, 0].max + (g[:breaking] ? 2 : 0) +
+                g[:items].map { |i| i[:boost].to_f }.max + TOPIC_BOOSTS.sum { |re, pts| text =~ re ? pts : 0 } +
                 (US_FILTER && "#{lead[:title]} #{lead[:desc]}" =~ US_TERMS ? 0.5 : 0)
   end
   groups.sort_by { |g| -g[:score] }
@@ -278,7 +289,7 @@ def summary(lead)
 end
 
 def hashtags(text, cat)
-  tags = ["##{cat.gsub(/[^[:alnum:]]/, '')}", CONFIG['base_tag'] || '#USNews']
+  tags = ["##{cat.split.map { |w| w[0].upcase + w[1..-1] }.join.gsub(/[^[:alnum:]]/, '')}", CONFIG['base_tag'] || '#USNews']
   if (rules = CONFIG['tag_rules'])
     rules.each { |re, t| tags << t if text =~ Regexp.new(re, Regexp::IGNORECASE) }
     return tags.uniq.first(4).join(' ')
