@@ -577,6 +577,26 @@ begin
   when 'events' then events_post(state)
   when 'setup'  then setup
   when 'check'  then check
+  # long-form posts written outside the bot (e.g. a market analysis): the file holds Telegram HTML, ≤ 4096 visible chars
+  when 'article'
+    path = ARGV[1] or abort 'usage: ruby usnews.rb article FILE.html [--dry-run]'
+    text = File.read(path, encoding: 'UTF-8').strip
+    visible = CGI.unescapeHTML(text.gsub(/<[^>]+>/, ''))
+    abort "article too long: #{visible.size} visible chars (Telegram limit 4096)" if visible.size > 4096
+    title = visible.lines.first.to_s.strip[0, 120]
+    msg = send_html(text, markup: { inline_keyboard: [[{ text: LABELS['share'], url: share_url("#{CONFIG['share_prefix']} #{title}") }]] })
+    (state['articles'] ||= []) << { 't' => Time.now.to_i, 'title' => title, 'msg_id' => msg['message_id'] }
+    log "article posted: #{title}"
+  # what the channel covered lately: rubric counts and the strongest stories (input for choosing an analysis topic)
+  when 'trends'
+    days = (ARGV[1] || 7).to_f
+    recent = state['posted'].select { |p| p['t'] > Time.now.to_i - days * 86_400 }
+    puts "#{recent.size} posts in the last #{days} days"
+    recent.group_by { |p| p['cat'] }.sort_by { |_, v| -v.size }.each { |cat, v| puts format('%4d  %s', v.size, cat) }
+    puts "\nstrongest stories:"
+    recent.sort_by { |p| -p['score'].to_f }.first(25).each { |p| puts format('%5.1f  %-22s %s', p['score'].to_f, p['cat'], p['title']) }
+    puts "\nprevious articles:"
+    (state['articles'] || []).last(10).each { |a| puts "#{Time.at(a['t']).strftime('%d.%m')}  #{a['title']}" }
   when 'bsky-intro'
     abort 'BSKY_HANDLE / BSKY_APP_PASSWORD not set' if BSKY_HANDLE.empty? || BSKY_PASS.empty?
     url = "https://t.me/#{HANDLE}"

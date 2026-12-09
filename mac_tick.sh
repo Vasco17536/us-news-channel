@@ -18,12 +18,17 @@ else
 fi
 before=$(cat state*.json | shasum)
 
-# paused: /usr/bin/ruby usnews.rb tick
-# paused: [ -f "$DIR/channels/.enabled" ] && BOT_CONFIG=channels/games.json /usr/bin/ruby usnews.rb tick
-# paused: [ -f "$DIR/channels/.enabled" ] && BOT_CONFIG=channels/funny.json /usr/bin/ruby funnyvids.rb tick
-# paused: [ -f "$DIR/channels/.enabled" ] && BOT_CONFIG=channels/defense.json /usr/bin/ruby usnews.rb tick
-[ -f "$DIR/channels/.enabled" ] && BOT_CONFIG=channels/defense-ru.json /usr/bin/ruby usnews.rb tick
-[ -f "$DIR/channels/.enabled" ] && BOT_CONFIG=channels/china.json /usr/bin/ruby usnews.rb tick
+if [ $# -gt 0 ]; then
+  # one-off command with the shared history, e.g.: BOT_CONFIG=channels/china.json ./mac_tick.sh article post.html
+  /usr/bin/ruby usnews.rb "$@"
+else
+  # paused: /usr/bin/ruby usnews.rb tick
+  # paused: [ -f "$DIR/channels/.enabled" ] && BOT_CONFIG=channels/games.json /usr/bin/ruby usnews.rb tick
+  # paused: [ -f "$DIR/channels/.enabled" ] && BOT_CONFIG=channels/funny.json /usr/bin/ruby funnyvids.rb tick
+  # paused: [ -f "$DIR/channels/.enabled" ] && BOT_CONFIG=channels/defense.json /usr/bin/ruby usnews.rb tick
+  [ -f "$DIR/channels/.enabled" ] && BOT_CONFIG=channels/defense-ru.json /usr/bin/ruby usnews.rb tick
+  [ -f "$DIR/channels/.enabled" ] && BOT_CONFIG=channels/china.json /usr/bin/ruby usnews.rb tick
+fi
 
 [ "$(cat state*.json | shasum)" = "$before" ] && exit 0
 TMP=$(mktemp -d)

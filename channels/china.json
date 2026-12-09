@@ -1,7 +1,7 @@
 {
   "channel": "@kitay_budushchego",
   "channel_title": "Китай будущего 🇨🇳",
-  "channel_description": "🇨🇳 Как живёт Китай будущего: машины, телефоны, бытовая техника, ИИ и роботы, медицина, курорты и города. Новости каждые 9 минут на русском.",
+  "channel_description": "🇨🇳 Китай будущего: машины, телефоны, техника, роботы, игры, ИИ, медицина, курорты и города. Новости каждые 9 минут и аналитика рынка на русском.",
   "timezone": "Europe/Moscow",
   "us_filter": false,
   "bluesky": false,
@@ -57,6 +57,16 @@
   "exclude_regex": "\\b(taiwan|military|pla|army|navy|missiles?|warships?|sanctions?|xi jinping|communist party|espionage|spy|sentenced|jailed|protests?|war|troops|coast guard|naval|murder\\w*|killing|killed|crimes?|police|cartels?|seiz\\w*|diplomat\\w*|ambassador|urges|bilateral|national guard|wealth|banks?|stocks?|shares|ipo)\\b|(?<![[:alpha:]])(тайван|санкци|войн|военн|арми[яи]|флот|ракетн\\S* удар|шпион)",
   "categories": [
     [
+      "🦾",
+      "Робототехника",
+      "\\b(robots?|robotics|humanoids?|robot dogs?|quadrupeds?|exoskeletons?|robotic arms?|embodied ai|unitree|ubtech|agibot|zhiyuan robotics|fourier intelligence|galbot|leju|engineai|dobot|pudu|keenon|astribot|deep robotics|mech-mind|xpeng iron|walker s)\\b|(?<![[:alpha:]])(робот|гуманоид|экзоскелет|манипулятор|робопс)"
+    ],
+    [
+      "🎮",
+      "Игры",
+      "\\b(games?|gaming|gamers?|esports|consoles?|playstation|xbox|nintendo|steam|gacha|rpgs?|mmo\\w*|mihoyo|hoyoverse|genshin|honkai|zenless|tencent games|timi|lightspeed|netease|game science|black myth|wukong|zhong kui|kuro games|wuthering waves|hypergryph|arknights|papergames|infold|infinity nikki|lilith games|perfect world|seasun|naraka|marvel rivals|delta force|where winds meet|ananta|neverness to everness|eggy party|honor of kings|identity v|path of exile 2)\\b|(?<![[:alpha:]])(игр[аыуеоы]|игров|геймер|киберспорт|консол|геншин|вуконг)"
+    ],
+    [
       "🚗",
       "Машины",
       "\\b(evs?|electric (vehicles?|cars?|suvs?)|cars?|suvs?|sedans?|hatchbacks?|pickups?|phevs?|erevs?|batter(y|ies)|charging|autonomous driving|self-driving|robotaxis?|autos?|automakers?|carmakers?|deliveries|byd|geely|chery|zeekr|nio|xpeng|li auto|changan|great wall|haval|voyah|avatr|aito|catl)\\b|(?<![[:alpha:]])(авто|машин|электромоб|электрокар|кроссовер|седан|внедорожник|гибрид|аккумулятор|зарядк|беспилотн\\S* (такси|авто))"
@@ -108,6 +118,14 @@
     [
       "\\b(cit(y|ies)|metro|subway|high-speed rail|bullet trains?|railways?|skyscrapers?|urban|smart cit(y|ies)|bridges?|airports?|megacit(y|ies)|housing|architecture)\\b|(?<![[:alpha:]])(город|метро|высокоскорост|скоростн\\S* поезд|небоскр[её]б|мост|аэропорт|мегаполис|архитектур|жиль)",
       1.5
+    ],
+    [
+      "\\b(robots?|robotics|humanoids?|robot dogs?|quadrupeds?|exoskeletons?|robotic arms?|embodied ai|unitree|ubtech|agibot|zhiyuan robotics|fourier intelligence|galbot|leju|engineai|dobot|pudu|keenon|astribot|deep robotics|mech-mind|xpeng iron|walker s)\\b|(?<![[:alpha:]])(робот|гуманоид|экзоскелет|манипулятор|робопс)",
+      2
+    ],
+    [
+      "\\b(games?|gaming|gamers?|esports|consoles?|playstation|xbox|nintendo|steam|gacha|rpgs?|mmo\\w*|mihoyo|hoyoverse|genshin|honkai|zenless|tencent games|timi|lightspeed|netease|game science|black myth|wukong|zhong kui|kuro games|wuthering waves|hypergryph|arknights|papergames|infold|infinity nikki|lilith games|perfect world|seasun|naraka|marvel rivals|delta force|where winds meet|ananta|neverness to everness|eggy party|honor of kings|identity v|path of exile 2)\\b|(?<![[:alpha:]])(игр[аыуеоы]|игров|геймер|киберспорт|консол|геншин|вуконг)",
+      2
     ]
   ],
   "tag_rules": {
@@ -122,7 +140,12 @@
     "shanghai|шанха": "#Шанхай",
     "beijing|пекин": "#Пекин",
     "shenzhen|шэньчжэн": "#Шэньчжэнь",
-    "\\bev\\b|electric|электро": "#Электромобили"
+    "\\bev\\b|electric|электро": "#Электромобили",
+    "mihoyo|hoyoverse|genshin|геншин": "#miHoYo",
+    "black myth|wukong|вуконг|чёрный миф|черный миф": "#BlackMyth",
+    "tencent": "#Tencent",
+    "netease": "#NetEase",
+    "unitree": "#Unitree"
   },
   "poll": {
     "ask": "Купили бы такое?",
@@ -148,12 +171,12 @@
     "🚗 Машины: электромобили, автопилот, новинки BYD, Geely, Xiaomi, Zeekr",
     "📱 Телефоны и гаджеты: Huawei, Xiaomi, Honor, Oppo, vivo",
     "🏠 Бытовая техника и умный дом",
-    "🤖 ИИ, роботы, космос и технологии будущего",
+    "🦾 Робототехника: гуманоиды, робопсы, заводы-роботы\n🎮 Игры: miHoYo, Tencent, NetEase, Black Myth и новые хиты\n🤖 ИИ, космос и технологии будущего",
     "🩺 Здоровье и медицина",
     "🏝 Курорты и путешествия: Хайнань, безвиз, новые маршруты",
     "🏙 Города: метро, скоростные поезда, небоскрёбы",
     "",
-    "🌆 <b>20:00 МСК</b> — главное за день",
+    "📈 Аналитика: разборы китайского рынка в самой горячей сфере\n🌆 <b>20:00 МСК</b> — главное за день",
     "📊 Ежедневный опрос",
     "",
     "Каждый пост — перевод со ссылкой на оригинал: SCMP, CnEVPost, CarNewsChina, Gizmochina, Sixth Tone, TechNode, iXBT, 3DNews и другие.",
@@ -184,7 +207,7 @@
     {
       "name": "Gizmochina",
       "url": "https://www.gizmochina.com/feed/",
-      "filter": "\\b(china|chinese|beijing|shanghai|shenzhen|guangzhou|hangzhou|chongqing|chengdu|wuhan|hong kong|macau|hainan|sanya|byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic)\\b"
+      "filter": "\\b(china|chinese|beijing|shanghai|shenzhen|guangzhou|hangzhou|chongqing|chengdu|wuhan|hong kong|macau|hainan|sanya|byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic|mihoyo|hoyoverse|genshin|honkai|zenless|tencent games|timi|lightspeed|netease|game science|black myth|wukong|zhong kui|kuro games|wuthering waves|hypergryph|arknights|papergames|infold|infinity nikki|lilith games|perfect world|seasun|naraka|marvel rivals|delta force|where winds meet|ananta|neverness to everness|eggy party|honor of kings|identity v|path of exile 2|unitree|ubtech|agibot|zhiyuan robotics|fourier intelligence|galbot|leju|engineai|dobot|pudu|keenon|astribot|deep robotics|mech-mind|xpeng iron|walker s)\\b"
     },
     {
       "name": "Huawei Central",
@@ -206,7 +229,7 @@
     {
       "name": "SCMP Tech",
       "url": "https://www.scmp.com/rss/36/feed",
-      "filter": "\\b(china|chinese|beijing|shanghai|shenzhen|guangzhou|hangzhou|chongqing|chengdu|wuhan|hong kong|macau|hainan|sanya|byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic)\\b"
+      "filter": "\\b(china|chinese|beijing|shanghai|shenzhen|guangzhou|hangzhou|chongqing|chengdu|wuhan|hong kong|macau|hainan|sanya|byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic|mihoyo|hoyoverse|genshin|honkai|zenless|tencent games|timi|lightspeed|netease|game science|black myth|wukong|zhong kui|kuro games|wuthering waves|hypergryph|arknights|papergames|infold|infinity nikki|lilith games|perfect world|seasun|naraka|marvel rivals|delta force|where winds meet|ananta|neverness to everness|eggy party|honor of kings|identity v|path of exile 2|unitree|ubtech|agibot|zhiyuan robotics|fourier intelligence|galbot|leju|engineai|dobot|pudu|keenon|astribot|deep robotics|mech-mind|xpeng iron|walker s)\\b"
     },
     {
       "name": "SCMP China",
@@ -221,25 +244,95 @@
     {
       "name": "Travel And Tour World",
       "url": "https://www.travelandtourworld.com/feed/",
-      "filter": "\\b(china|chinese|beijing|shanghai|shenzhen|guangzhou|hangzhou|chongqing|chengdu|wuhan|hong kong|macau|hainan|sanya|byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic)\\b"
+      "filter": "\\b(china|chinese|beijing|shanghai|shenzhen|guangzhou|hangzhou|chongqing|chengdu|wuhan|hong kong|macau|hainan|sanya|byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic|mihoyo|hoyoverse|genshin|honkai|zenless|tencent games|timi|lightspeed|netease|game science|black myth|wukong|zhong kui|kuro games|wuthering waves|hypergryph|arknights|papergames|infold|infinity nikki|lilith games|perfect world|seasun|naraka|marvel rivals|delta force|where winds meet|ananta|neverness to everness|eggy party|honor of kings|identity v|path of exile 2|unitree|ubtech|agibot|zhiyuan robotics|fourier intelligence|galbot|leju|engineai|dobot|pudu|keenon|astribot|deep robotics|mech-mind|xpeng iron|walker s)\\b"
     },
     {
       "name": "iXBT",
       "url": "https://www.ixbt.com/export/news.rss",
-      "filter": "(?<![[:alpha:]])(китай|китайск|кнр|пекин|шанха|шэньчжэн|гуанчжоу|ханчжоу|чунцин|чэнду|ухань|гонконг|макао|хайнан|санья)|\\b(byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic)\\b",
+      "filter": "(?<![[:alpha:]])(китай|китайск|кнр|пекин|шанха|шэньчжэн|гуанчжоу|ханчжоу|чунцин|чэнду|ухань|гонконг|макао|хайнан|санья)|\\b(byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic|mihoyo|hoyoverse|genshin|honkai|zenless|tencent games|timi|lightspeed|netease|game science|black myth|wukong|zhong kui|kuro games|wuthering waves|hypergryph|arknights|papergames|infold|infinity nikki|lilith games|perfect world|seasun|naraka|marvel rivals|delta force|where winds meet|ananta|neverness to everness|eggy party|honor of kings|identity v|path of exile 2|unitree|ubtech|agibot|zhiyuan robotics|fourier intelligence|galbot|leju|engineai|dobot|pudu|keenon|astribot|deep robotics|mech-mind|xpeng iron|walker s)\\b|(?<![[:alpha:]])(геншин|чёрный миф|черный миф|вуконг)",
       "boost": 1
     },
     {
       "name": "3DNews",
       "url": "https://3dnews.ru/news/rss/",
-      "filter": "(?<![[:alpha:]])(китай|китайск|кнр|пекин|шанха|шэньчжэн|гуанчжоу|ханчжоу|чунцин|чэнду|ухань|гонконг|макао|хайнан|санья)|\\b(byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic)\\b",
+      "filter": "(?<![[:alpha:]])(китай|китайск|кнр|пекин|шанха|шэньчжэн|гуанчжоу|ханчжоу|чунцин|чэнду|ухань|гонконг|макао|хайнан|санья)|\\b(byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic|mihoyo|hoyoverse|genshin|honkai|zenless|tencent games|timi|lightspeed|netease|game science|black myth|wukong|zhong kui|kuro games|wuthering waves|hypergryph|arknights|papergames|infold|infinity nikki|lilith games|perfect world|seasun|naraka|marvel rivals|delta force|where winds meet|ananta|neverness to everness|eggy party|honor of kings|identity v|path of exile 2|unitree|ubtech|agibot|zhiyuan robotics|fourier intelligence|galbot|leju|engineai|dobot|pudu|keenon|astribot|deep robotics|mech-mind|xpeng iron|walker s)\\b|(?<![[:alpha:]])(геншин|чёрный миф|черный миф|вуконг)",
       "boost": 1
     },
     {
       "name": "Motor.ru",
       "url": "https://www.motor.ru/export/rss.xml",
-      "filter": "(?<![[:alpha:]])(китай|китайск|кнр|пекин|шанха|шэньчжэн|гуанчжоу|ханчжоу|чунцин|чэнду|ухань|гонконг|макао|хайнан|санья)|\\b(byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic)\\b",
+      "filter": "(?<![[:alpha:]])(китай|китайск|кнр|пекин|шанха|шэньчжэн|гуанчжоу|ханчжоу|чунцин|чэнду|ухань|гонконг|макао|хайнан|санья)|\\b(byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic|mihoyo|hoyoverse|genshin|honkai|zenless|tencent games|timi|lightspeed|netease|game science|black myth|wukong|zhong kui|kuro games|wuthering waves|hypergryph|arknights|papergames|infold|infinity nikki|lilith games|perfect world|seasun|naraka|marvel rivals|delta force|where winds meet|ananta|neverness to everness|eggy party|honor of kings|identity v|path of exile 2|unitree|ubtech|agibot|zhiyuan robotics|fourier intelligence|galbot|leju|engineai|dobot|pudu|keenon|astribot|deep robotics|mech-mind|xpeng iron|walker s)\\b|(?<![[:alpha:]])(геншин|чёрный миф|черный миф|вуконг)",
       "boost": 1
+    },
+    {
+      "name": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/feed",
+      "filter": "\\b(china|chinese|beijing|shanghai|shenzhen|guangzhou|hangzhou|chongqing|chengdu|wuhan|hong kong|macau|hainan|sanya|byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic|mihoyo|hoyoverse|genshin|honkai|zenless|tencent games|timi|lightspeed|netease|game science|black myth|wukong|zhong kui|kuro games|wuthering waves|hypergryph|arknights|papergames|infold|infinity nikki|lilith games|perfect world|seasun|naraka|marvel rivals|delta force|where winds meet|ananta|neverness to everness|eggy party|honor of kings|identity v|path of exile 2|unitree|ubtech|agibot|zhiyuan robotics|fourier intelligence|galbot|leju|engineai|dobot|pudu|keenon|astribot|deep robotics|mech-mind|xpeng iron|walker s)\\b"
+    },
+    {
+      "name": "PocketGamer.biz",
+      "url": "https://www.pocketgamer.biz/rss/",
+      "filter": "\\b(china|chinese|beijing|shanghai|shenzhen|guangzhou|hangzhou|chongqing|chengdu|wuhan|hong kong|macau|hainan|sanya|byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic|mihoyo|hoyoverse|genshin|honkai|zenless|tencent games|timi|lightspeed|netease|game science|black myth|wukong|zhong kui|kuro games|wuthering waves|hypergryph|arknights|papergames|infold|infinity nikki|lilith games|perfect world|seasun|naraka|marvel rivals|delta force|where winds meet|ananta|neverness to everness|eggy party|honor of kings|identity v|path of exile 2|unitree|ubtech|agibot|zhiyuan robotics|fourier intelligence|galbot|leju|engineai|dobot|pudu|keenon|astribot|deep robotics|mech-mind|xpeng iron|walker s)\\b"
+    },
+    {
+      "name": "Siliconera",
+      "url": "https://www.siliconera.com/feed/",
+      "filter": "\\b(china|chinese|beijing|shanghai|shenzhen|guangzhou|hangzhou|chongqing|chengdu|wuhan|hong kong|macau|hainan|sanya|byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic|mihoyo|hoyoverse|genshin|honkai|zenless|tencent games|timi|lightspeed|netease|game science|black myth|wukong|zhong kui|kuro games|wuthering waves|hypergryph|arknights|papergames|infold|infinity nikki|lilith games|perfect world|seasun|naraka|marvel rivals|delta force|where winds meet|ananta|neverness to everness|eggy party|honor of kings|identity v|path of exile 2|unitree|ubtech|agibot|zhiyuan robotics|fourier intelligence|galbot|leju|engineai|dobot|pudu|keenon|astribot|deep robotics|mech-mind|xpeng iron|walker s)\\b"
+    },
+    {
+      "name": "Gematsu",
+      "url": "https://www.gematsu.com/feed",
+      "filter": "\\b(china|chinese|beijing|shanghai|shenzhen|guangzhou|hangzhou|chongqing|chengdu|wuhan|hong kong|macau|hainan|sanya|byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic|mihoyo|hoyoverse|genshin|honkai|zenless|tencent games|timi|lightspeed|netease|game science|black myth|wukong|zhong kui|kuro games|wuthering waves|hypergryph|arknights|papergames|infold|infinity nikki|lilith games|perfect world|seasun|naraka|marvel rivals|delta force|where winds meet|ananta|neverness to everness|eggy party|honor of kings|identity v|path of exile 2|unitree|ubtech|agibot|zhiyuan robotics|fourier intelligence|galbot|leju|engineai|dobot|pudu|keenon|astribot|deep robotics|mech-mind|xpeng iron|walker s)\\b"
+    },
+    {
+      "name": "StopGame",
+      "url": "https://stopgame.ru/rss/rss_news.xml",
+      "filter": "(?<![[:alpha:]])(китай|китайск|кнр|пекин|шанха|шэньчжэн|гуанчжоу|ханчжоу|чунцин|чэнду|ухань|гонконг|макао|хайнан|санья)|\\b(byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic|mihoyo|hoyoverse|genshin|honkai|zenless|tencent games|timi|lightspeed|netease|game science|black myth|wukong|zhong kui|kuro games|wuthering waves|hypergryph|arknights|papergames|infold|infinity nikki|lilith games|perfect world|seasun|naraka|marvel rivals|delta force|where winds meet|ananta|neverness to everness|eggy party|honor of kings|identity v|path of exile 2|unitree|ubtech|agibot|zhiyuan robotics|fourier intelligence|galbot|leju|engineai|dobot|pudu|keenon|astribot|deep robotics|mech-mind|xpeng iron|walker s)\\b|(?<![[:alpha:]])(геншин|чёрный миф|черный миф|вуконг)",
+      "boost": 1
+    },
+    {
+      "name": "Игромания",
+      "url": "https://www.igromania.ru/rss/news.rss",
+      "filter": "(?<![[:alpha:]])(китай|китайск|кнр|пекин|шанха|шэньчжэн|гуанчжоу|ханчжоу|чунцин|чэнду|ухань|гонконг|макао|хайнан|санья)|\\b(byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic|mihoyo|hoyoverse|genshin|honkai|zenless|tencent games|timi|lightspeed|netease|game science|black myth|wukong|zhong kui|kuro games|wuthering waves|hypergryph|arknights|papergames|infold|infinity nikki|lilith games|perfect world|seasun|naraka|marvel rivals|delta force|where winds meet|ananta|neverness to everness|eggy party|honor of kings|identity v|path of exile 2|unitree|ubtech|agibot|zhiyuan robotics|fourier intelligence|galbot|leju|engineai|dobot|pudu|keenon|astribot|deep robotics|mech-mind|xpeng iron|walker s)\\b|(?<![[:alpha:]])(геншин|чёрный миф|черный миф|вуконг)",
+      "boost": 1
+    },
+    {
+      "name": "PlayGround.ru",
+      "url": "https://www.playground.ru/rss/news.xml",
+      "filter": "(?<![[:alpha:]])(китай|китайск|кнр|пекин|шанха|шэньчжэн|гуанчжоу|ханчжоу|чунцин|чэнду|ухань|гонконг|макао|хайнан|санья)|\\b(byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic|mihoyo|hoyoverse|genshin|honkai|zenless|tencent games|timi|lightspeed|netease|game science|black myth|wukong|zhong kui|kuro games|wuthering waves|hypergryph|arknights|papergames|infold|infinity nikki|lilith games|perfect world|seasun|naraka|marvel rivals|delta force|where winds meet|ananta|neverness to everness|eggy party|honor of kings|identity v|path of exile 2|unitree|ubtech|agibot|zhiyuan robotics|fourier intelligence|galbot|leju|engineai|dobot|pudu|keenon|astribot|deep robotics|mech-mind|xpeng iron|walker s)\\b|(?<![[:alpha:]])(геншин|чёрный миф|черный миф|вуконг)",
+      "boost": 1
+    },
+    {
+      "name": "Канобу",
+      "url": "https://kanobu.ru/rss/news.xml",
+      "filter": "(?<![[:alpha:]])(китай|китайск|кнр|пекин|шанха|шэньчжэн|гуанчжоу|ханчжоу|чунцин|чэнду|ухань|гонконг|макао|хайнан|санья)|\\b(byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic|mihoyo|hoyoverse|genshin|honkai|zenless|tencent games|timi|lightspeed|netease|game science|black myth|wukong|zhong kui|kuro games|wuthering waves|hypergryph|arknights|papergames|infold|infinity nikki|lilith games|perfect world|seasun|naraka|marvel rivals|delta force|where winds meet|ananta|neverness to everness|eggy party|honor of kings|identity v|path of exile 2|unitree|ubtech|agibot|zhiyuan robotics|fourier intelligence|galbot|leju|engineai|dobot|pudu|keenon|astribot|deep robotics|mech-mind|xpeng iron|walker s)\\b|(?<![[:alpha:]])(геншин|чёрный миф|черный миф|вуконг)",
+      "boost": 1
+    },
+    {
+      "name": "DTF",
+      "url": "https://dtf.ru/rss/all",
+      "filter": "(?<![[:alpha:]])(китай|китайск|кнр|пекин|шанха|шэньчжэн|гуанчжоу|ханчжоу|чунцин|чэнду|ухань|гонконг|макао|хайнан|санья)|\\b(byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic|mihoyo|hoyoverse|genshin|honkai|zenless|tencent games|timi|lightspeed|netease|game science|black myth|wukong|zhong kui|kuro games|wuthering waves|hypergryph|arknights|papergames|infold|infinity nikki|lilith games|perfect world|seasun|naraka|marvel rivals|delta force|where winds meet|ananta|neverness to everness|eggy party|honor of kings|identity v|path of exile 2|unitree|ubtech|agibot|zhiyuan robotics|fourier intelligence|galbot|leju|engineai|dobot|pudu|keenon|astribot|deep robotics|mech-mind|xpeng iron|walker s)\\b|(?<![[:alpha:]])(геншин|чёрный миф|черный миф|вуконг)",
+      "boost": 1
+    },
+    {
+      "name": "The Robot Report",
+      "url": "https://www.therobotreport.com/feed/",
+      "filter": "\\b(china|chinese|beijing|shanghai|shenzhen|guangzhou|hangzhou|chongqing|chengdu|wuhan|hong kong|macau|hainan|sanya|byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic|mihoyo|hoyoverse|genshin|honkai|zenless|tencent games|timi|lightspeed|netease|game science|black myth|wukong|zhong kui|kuro games|wuthering waves|hypergryph|arknights|papergames|infold|infinity nikki|lilith games|perfect world|seasun|naraka|marvel rivals|delta force|where winds meet|ananta|neverness to everness|eggy party|honor of kings|identity v|path of exile 2|unitree|ubtech|agibot|zhiyuan robotics|fourier intelligence|galbot|leju|engineai|dobot|pudu|keenon|astribot|deep robotics|mech-mind|xpeng iron|walker s)\\b"
+    },
+    {
+      "name": "Robotics & Automation News",
+      "url": "https://roboticsandautomationnews.com/feed/",
+      "filter": "\\b(china|chinese|beijing|shanghai|shenzhen|guangzhou|hangzhou|chongqing|chengdu|wuhan|hong kong|macau|hainan|sanya|byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic|mihoyo|hoyoverse|genshin|honkai|zenless|tencent games|timi|lightspeed|netease|game science|black myth|wukong|zhong kui|kuro games|wuthering waves|hypergryph|arknights|papergames|infold|infinity nikki|lilith games|perfect world|seasun|naraka|marvel rivals|delta force|where winds meet|ananta|neverness to everness|eggy party|honor of kings|identity v|path of exile 2|unitree|ubtech|agibot|zhiyuan robotics|fourier intelligence|galbot|leju|engineai|dobot|pudu|keenon|astribot|deep robotics|mech-mind|xpeng iron|walker s)\\b"
+    },
+    {
+      "name": "IEEE Spectrum Robotics",
+      "url": "https://spectrum.ieee.org/feeds/topic/robotics.rss",
+      "filter": "\\b(china|chinese|beijing|shanghai|shenzhen|guangzhou|hangzhou|chongqing|chengdu|wuhan|hong kong|macau|hainan|sanya|byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic|mihoyo|hoyoverse|genshin|honkai|zenless|tencent games|timi|lightspeed|netease|game science|black myth|wukong|zhong kui|kuro games|wuthering waves|hypergryph|arknights|papergames|infold|infinity nikki|lilith games|perfect world|seasun|naraka|marvel rivals|delta force|where winds meet|ananta|neverness to everness|eggy party|honor of kings|identity v|path of exile 2|unitree|ubtech|agibot|zhiyuan robotics|fourier intelligence|galbot|leju|engineai|dobot|pudu|keenon|astribot|deep robotics|mech-mind|xpeng iron|walker s)\\b"
+    },
+    {
+      "name": "Interesting Engineering",
+      "url": "https://interestingengineering.com/feed",
+      "filter": "\\b(china|chinese|beijing|shanghai|shenzhen|guangzhou|hangzhou|chongqing|chengdu|wuhan|hong kong|macau|hainan|sanya|byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic|mihoyo|hoyoverse|genshin|honkai|zenless|tencent games|timi|lightspeed|netease|game science|black myth|wukong|zhong kui|kuro games|wuthering waves|hypergryph|arknights|papergames|infold|infinity nikki|lilith games|perfect world|seasun|naraka|marvel rivals|delta force|where winds meet|ananta|neverness to everness|eggy party|honor of kings|identity v|path of exile 2|unitree|ubtech|agibot|zhiyuan robotics|fourier intelligence|galbot|leju|engineai|dobot|pudu|keenon|astribot|deep robotics|mech-mind|xpeng iron|walker s)\\b"
     }
   ]
 }
