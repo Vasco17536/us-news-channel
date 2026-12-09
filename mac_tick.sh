@@ -23,6 +23,7 @@ before=$(cat state*.json | shasum)
 # paused: [ -f "$DIR/channels/.enabled" ] && BOT_CONFIG=channels/funny.json /usr/bin/ruby funnyvids.rb tick
 # paused: [ -f "$DIR/channels/.enabled" ] && BOT_CONFIG=channels/defense.json /usr/bin/ruby usnews.rb tick
 [ -f "$DIR/channels/.enabled" ] && BOT_CONFIG=channels/defense-ru.json /usr/bin/ruby usnews.rb tick
+[ -f "$DIR/channels/.enabled" ] && BOT_CONFIG=channels/china.json /usr/bin/ruby usnews.rb tick
 
 [ "$(cat state*.json | shasum)" = "$before" ] && exit 0
 TMP=$(mktemp -d)

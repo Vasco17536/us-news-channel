@@ -21,7 +21,8 @@ TOKEN = (ENV['TELEGRAM_BOT_TOKEN'].to_s.strip.empty? ? JSON.parse(File.read(File
 STATE_FILE = File.join(DIR, 'referrals.json')
 ANNOUNCED_FILE = File.join(DIR, 'referrals.announced')
 CHANNELS = [
-  { 'id' => '@voentech_news', 'title' => 'Военные технологии', 'emoji' => '🇷🇺', 'pitch' => 'оборонка мира, России и СНГ каждые 15 минут' }
+  { 'id' => '@voentech_news', 'title' => 'Военные технологии', 'emoji' => '🇷🇺', 'pitch' => 'оборонка мира, России и СНГ каждые 15 минут' },
+  { 'id' => '@kitay_budushchego', 'title' => 'Китай будущего', 'emoji' => '🇨🇳', 'pitch' => 'машины, гаджеты, медицина и города Китая каждые 30 минут' }
 ].freeze
 LEADERBOARD_WDAY = 0  # Sunday
 LEADERBOARD_HOUR = 12 # noon ET
@@ -246,8 +247,8 @@ end
 
 def setup
   tg('setMyName', name: 'Invite & Win 🎁') rescue log("name: #{$!.message}")
-  tg('setMyShortDescription', short_description: 'Personal invite link to Военные технологии 🛡') rescue log("short: #{$!.message}")
-  tg('setMyDescription', description: "🎁 Invite friends to our channels and climb the weekly leaderboard.\n\n🇷🇺 Военные технологии\n\nTap Start to get your personal link.") rescue log("desc: #{$!.message}")
+  tg('setMyShortDescription', short_description: 'Personal invite links to Военные технологии 🛡 and Китай будущего 🇨🇳') rescue log("short: #{$!.message}")
+  tg('setMyDescription', description: "🎁 Invite friends to our channels and climb the weekly leaderboard.\n\n🇷🇺 Военные технологии\n🇨🇳 Китай будущего\n\nTap Start to get your personal link.") rescue log("desc: #{$!.message}")
   tg('setMyCommands', commands: [{ command: 'start', description: 'Get my invite links' }, { command: 'stats', description: 'My invites' }, { command: 'top', description: 'Top inviters' }])
   log "setup done for @#{bot_username}"
 end

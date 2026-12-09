@@ -1,0 +1,245 @@
+{
+  "channel": "@kitay_budushchego",
+  "channel_title": "Китай будущего 🇨🇳",
+  "channel_description": "🇨🇳 Как живёт Китай будущего: машины, телефоны, бытовая техника, ИИ и роботы, медицина, курорты и города. Новости каждые 30 минут на русском.",
+  "timezone": "Europe/Moscow",
+  "us_filter": false,
+  "bluesky": false,
+  "max_age_hours": 36,
+  "min_gap_minutes": 28,
+  "morning_brief_hour": null,
+  "evening_digest_hour": 20,
+  "poll_hour": 15,
+  "quiet_hours": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "tagline": "Китай будущего каждые 30 минут",
+  "base_tag": "#КитайБудущего",
+  "share_prefix": "🇨🇳",
+  "channel_share_text": "Машины, гаджеты, медицина и города Китая — каждые 30 минут 🇨🇳",
+  "digest_title": "🇨🇳 <b>КИТАЙ ЗА ДЕНЬ</b> — главное",
+  "digest_share_text": "Главное из Китая за день в одном посте 🇨🇳",
+  "default_category": [
+    "🇨🇳",
+    "Китай"
+  ],
+  "breaking_regex": "\\b(unveil\\w*|launch\\w*|world.s first|first-ever|record|breakthrough|debut\\w*)\\b",
+  "soft_patterns": [
+    "podcast",
+    "webinar",
+    "sponsored",
+    "quiz",
+    "black friday",
+    "gift guide",
+    "\\bdeals?\\b on",
+    "coupon",
+    "giveaway",
+    "opinion",
+    "review:"
+  ],
+  "common_entities": [
+    "China",
+    "Chinese",
+    "Beijing",
+    "Shanghai",
+    "Hong",
+    "Kong",
+    "New",
+    "Price",
+    "Launch",
+    "Global"
+  ],
+  "exclude_regex": "\\b(taiwan|military|pla|army|navy|missiles?|warships?|sanctions?|xi jinping|communist party|espionage|spy|sentenced|jailed|protests?|war|troops|coast guard|naval|murder\\w*|killing|killed|crimes?|police|cartels?|seiz\\w*|diplomat\\w*|ambassador|urges|bilateral|national guard|wealth|banks?|stocks?|shares|ipo)\\b|(?<![[:alpha:]])(тайван|санкци|войн|военн|арми[яи]|флот|ракетн\\S* удар|шпион)",
+  "categories": [
+    [
+      "🚗",
+      "Машины",
+      "\\b(evs?|electric (vehicles?|cars?|suvs?)|cars?|suvs?|sedans?|hatchbacks?|pickups?|phevs?|erevs?|batter(y|ies)|charging|autonomous driving|self-driving|robotaxis?|autos?|automakers?|carmakers?|deliveries|byd|geely|chery|zeekr|nio|xpeng|li auto|changan|great wall|haval|voyah|avatr|aito|catl)\\b|(?<![[:alpha:]])(авто|машин|электромоб|электрокар|кроссовер|седан|внедорожник|гибрид|аккумулятор|зарядк|беспилотн\\S* (такси|авто))"
+    ],
+    [
+      "📱",
+      "Телефоны и гаджеты",
+      "\\b(smartphones?|phones?|foldables?|tablets?|laptops?|wearables?|smartwatch\\w*|watch|earbuds|headphones|chips?|chipsets?|processors?|snapdragon|dimensity|kirin|harmonyos|hyperos|android|flagship|camera)\\b|(?<![[:alpha:]])(смартфон|телефон|планшет|ноутбук|часы|наушник|гаджет|чип|процессор|флагман|складн)"
+    ],
+    [
+      "🏠",
+      "Бытовая техника",
+      "\\b(robot vacuums?|vacuums?|air conditioners?|refrigerators?|fridges?|washing machines?|dishwashers?|tvs?|televisions?|appliances?|smart home|air purifiers?|projectors?)\\b|(?<![[:alpha:]])(пылесос|холодильник|стиральн|посудомо|кондиционер|телевизор|бытов\\S* техник|умн\\S* дом|очистител|проектор)"
+    ],
+    [
+      "🩺",
+      "Здоровье и медицина",
+      "\\b(health|healthcare|hospitals?|medical|medicine|drugs?|vaccines?|cancer|surgery|surgeons?|doctors?|patients?|tcm|traditional chinese medicine|biotech\\w*|longevity|clinical|diabetes|dementia|brain-computer)\\b|(?<![[:alpha:]])(здоров|медицин|больниц|клиник|лекарств|вакцин|врач|рак[аеу]?(?![[:alpha:]])|онколог|хирург|пациент|биотех|долголет|диабет)"
+    ],
+    [
+      "🏝",
+      "Курорты и путешествия",
+      "\\b(travel\\w*|touris(m|ts?)|resorts?|hainan|sanya|visa-free|visas?|hotels?|beach\\w*|vacation|holiday\\w*|airlines?|flights?|cruise|scenic|attractions?)\\b|(?<![[:alpha:]])(туризм|турист|курорт|путешеств|хайнан|санья|безвиз|виз[аыу]|отел|пляж|авиа|круиз|отдых)"
+    ],
+    [
+      "🏙",
+      "Города",
+      "\\b(cit(y|ies)|metro|subway|high-speed rail|bullet trains?|railways?|skyscrapers?|urban|smart cit(y|ies)|bridges?|airports?|megacit(y|ies)|housing|architecture)\\b|(?<![[:alpha:]])(город|метро|высокоскорост|скоростн\\S* поезд|небоскр[её]б|мост|аэропорт|мегаполис|архитектур|жиль)"
+    ],
+    [
+      "🤖",
+      "Технологии будущего",
+      "\\b(ai|artificial intelligence|robots?|robotics|humanoids?|quantum|space|rockets?|satellites?|lunar|moon|mars|drones?|flying cars?|evtol|maglev|semiconductors?|fusion|large language models?|llms?)\\b|(?<![[:alpha:]])(ии(?![[:alpha:]])|искусственн|нейросет|робот|гуманоид|квант|космос|космич|ракет|спутник|лун[аеуы]|марс|дрон|летающ|аэротакси|маглев|полупроводник|термояд)"
+    ]
+  ],
+  "topic_boosts": [
+    [
+      "\\b(robot vacuums?|vacuums?|air conditioners?|refrigerators?|fridges?|washing machines?|dishwashers?|tvs?|televisions?|appliances?|smart home|air purifiers?|projectors?)\\b|(?<![[:alpha:]])(пылесос|холодильник|стиральн|посудомо|кондиционер|телевизор|бытов\\S* техник|умн\\S* дом|очистител|проектор)",
+      2
+    ],
+    [
+      "\\b(health|healthcare|hospitals?|medical|medicine|drugs?|vaccines?|cancer|surgery|surgeons?|doctors?|patients?|tcm|traditional chinese medicine|biotech\\w*|longevity|clinical|diabetes|dementia|brain-computer)\\b|(?<![[:alpha:]])(здоров|медицин|больниц|клиник|лекарств|вакцин|врач|рак[аеу]?(?![[:alpha:]])|онколог|хирург|пациент|биотех|долголет|диабет)",
+      2
+    ],
+    [
+      "\\b(travel\\w*|touris(m|ts?)|resorts?|hainan|sanya|visa-free|visas?|hotels?|beach\\w*|vacation|holiday\\w*|airlines?|flights?|cruise|scenic|attractions?)\\b|(?<![[:alpha:]])(туризм|турист|курорт|путешеств|хайнан|санья|безвиз|виз[аыу]|отел|пляж|авиа|круиз|отдых)",
+      2
+    ],
+    [
+      "\\b(cit(y|ies)|metro|subway|high-speed rail|bullet trains?|railways?|skyscrapers?|urban|smart cit(y|ies)|bridges?|airports?|megacit(y|ies)|housing|architecture)\\b|(?<![[:alpha:]])(город|метро|высокоскорост|скоростн\\S* поезд|небоскр[её]б|мост|аэропорт|мегаполис|архитектур|жиль)",
+      1.5
+    ]
+  ],
+  "tag_rules": {
+    "\\bbyd\\b": "#BYD",
+    "\\bxiaomi\\b|\\bredmi\\b": "#Xiaomi",
+    "\\bhuawei\\b|harmonyos": "#Huawei",
+    "\\bgeely\\b|\\bzeekr\\b": "#Geely",
+    "\\bdeepseek\\b": "#DeepSeek",
+    "humanoid|гуманоид": "#Роботы",
+    "hainan|sanya|хайнан|санья": "#Хайнань",
+    "visa-free|безвиз": "#Безвиз",
+    "shanghai|шанха": "#Шанхай",
+    "beijing|пекин": "#Пекин",
+    "shenzhen|шэньчжэн": "#Шэньчжэнь",
+    "\\bev\\b|electric|электро": "#Электромобили"
+  },
+  "poll": {
+    "ask": "Купили бы такое?",
+    "options": [
+      "🔥 Да, хочу",
+      "🤔 Интересно, но дорого",
+      "🙅 Нет, не моё",
+      "🆕 Впервые слышу"
+    ],
+    "fallback_question": "Что из Китая вам интереснее всего?",
+    "fallback_options": [
+      "🚗 Машины",
+      "📱 Телефоны и гаджеты",
+      "🩺 Медицина",
+      "🏝 Курорты и города"
+    ]
+  },
+  "welcome": [
+    "🇨🇳 <b>Добро пожаловать в «Китай будущего»</b>",
+    "",
+    "Как Китай уже живёт в будущем — каждые 30 минут на русском:",
+    "",
+    "🚗 Машины: электромобили, автопилот, новинки BYD, Geely, Xiaomi, Zeekr",
+    "📱 Телефоны и гаджеты: Huawei, Xiaomi, Honor, Oppo, vivo",
+    "🏠 Бытовая техника и умный дом",
+    "🤖 ИИ, роботы, космос и технологии будущего",
+    "🩺 Здоровье и медицина",
+    "🏝 Курорты и путешествия: Хайнань, безвиз, новые маршруты",
+    "🏙 Города: метро, скоростные поезда, небоскрёбы",
+    "",
+    "🌆 <b>20:00 МСК</b> — главное за день",
+    "📊 Ежедневный опрос",
+    "",
+    "Каждый пост — перевод со ссылкой на оригинал: SCMP, CnEVPost, CarNewsChina, Gizmochina, Sixth Tone, TechNode, iXBT, 3DNews и другие.",
+    "",
+    "💬 Комментарии открыты.",
+    "📤 Поделиться: https://t.me/{handle}"
+  ],
+  "translate_to": "ru",
+  "labels": {
+    "breaking": "⚡️ <b>НОВИНКА</b>",
+    "full_story": "📖 Оригинал",
+    "share": "📤 Поделиться",
+    "forward": "📤 Перешлите тому, кому это интересно.",
+    "share_digest": "📤 Поделиться подборкой",
+    "happening_now": "идёт сейчас",
+    "in_days": "через %d дн.",
+    "tomorrow": "завтра"
+  },
+  "feeds": [
+    {
+      "name": "CnEVPost",
+      "url": "https://cnevpost.com/feed/"
+    },
+    {
+      "name": "CarNewsChina",
+      "url": "https://carnewschina.com/feed/"
+    },
+    {
+      "name": "Gizmochina",
+      "url": "https://www.gizmochina.com/feed/",
+      "filter": "\\b(china|chinese|beijing|shanghai|shenzhen|guangzhou|hangzhou|chongqing|chengdu|wuhan|hong kong|macau|hainan|sanya|byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic)\\b"
+    },
+    {
+      "name": "Huawei Central",
+      "url": "https://www.huaweicentral.com/feed/"
+    },
+    {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/feed/"
+    },
+    {
+      "name": "TechNode",
+      "url": "https://technode.com/feed/"
+    },
+    {
+      "name": "Sixth Tone",
+      "url": "https://www.sixthtone.com/rss",
+      "filter": "\\b(evs?|electric (vehicles?|cars?|suvs?)|cars?|suvs?|sedans?|hatchbacks?|pickups?|phevs?|erevs?|batter(y|ies)|charging|autonomous driving|self-driving|robotaxis?|autos?|automakers?|carmakers?|deliveries|byd|geely|chery|zeekr|nio|xpeng|li auto|changan|great wall|haval|voyah|avatr|aito|catl)\\b|(?<![[:alpha:]])(авто|машин|электромоб|электрокар|кроссовер|седан|внедорожник|гибрид|аккумулятор|зарядк|беспилотн\\S* (такси|авто))|\\b(smartphones?|phones?|foldables?|tablets?|laptops?|wearables?|smartwatch\\w*|watch|earbuds|headphones|chips?|chipsets?|processors?|snapdragon|dimensity|kirin|harmonyos|hyperos|android|flagship|camera)\\b|(?<![[:alpha:]])(смартфон|телефон|планшет|ноутбук|часы|наушник|гаджет|чип|процессор|флагман|складн)|\\b(robot vacuums?|vacuums?|air conditioners?|refrigerators?|fridges?|washing machines?|dishwashers?|tvs?|televisions?|appliances?|smart home|air purifiers?|projectors?)\\b|(?<![[:alpha:]])(пылесос|холодильник|стиральн|посудомо|кондиционер|телевизор|бытов\\S* техник|умн\\S* дом|очистител|проектор)|\\b(health|healthcare|hospitals?|medical|medicine|drugs?|vaccines?|cancer|surgery|surgeons?|doctors?|patients?|tcm|traditional chinese medicine|biotech\\w*|longevity|clinical|diabetes|dementia|brain-computer)\\b|(?<![[:alpha:]])(здоров|медицин|больниц|клиник|лекарств|вакцин|врач|рак[аеу]?(?![[:alpha:]])|онколог|хирург|пациент|биотех|долголет|диабет)|\\b(travel\\w*|touris(m|ts?)|resorts?|hainan|sanya|visa-free|visas?|hotels?|beach\\w*|vacation|holiday\\w*|airlines?|flights?|cruise|scenic|attractions?)\\b|(?<![[:alpha:]])(туризм|турист|курорт|путешеств|хайнан|санья|безвиз|виз[аыу]|отел|пляж|авиа|круиз|отдых)|\\b(cit(y|ies)|metro|subway|high-speed rail|bullet trains?|railways?|skyscrapers?|urban|smart cit(y|ies)|bridges?|airports?|megacit(y|ies)|housing|architecture)\\b|(?<![[:alpha:]])(город|метро|высокоскорост|скоростн\\S* поезд|небоскр[её]б|мост|аэропорт|мегаполис|архитектур|жиль)|\\b(ai|artificial intelligence|robots?|robotics|humanoids?|quantum|space|rockets?|satellites?|lunar|moon|mars|drones?|flying cars?|evtol|maglev|semiconductors?|fusion|large language models?|llms?)\\b|(?<![[:alpha:]])(ии(?![[:alpha:]])|искусственн|нейросет|робот|гуманоид|квант|космос|космич|ракет|спутник|лун[аеуы]|марс|дрон|летающ|аэротакси|маглев|полупроводник|термояд)"
+    },
+    {
+      "name": "SCMP Tech",
+      "url": "https://www.scmp.com/rss/36/feed",
+      "filter": "\\b(china|chinese|beijing|shanghai|shenzhen|guangzhou|hangzhou|chongqing|chengdu|wuhan|hong kong|macau|hainan|sanya|byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic)\\b"
+    },
+    {
+      "name": "SCMP China",
+      "url": "https://www.scmp.com/rss/4/feed",
+      "filter": "\\b(evs?|electric (vehicles?|cars?|suvs?)|cars?|suvs?|sedans?|hatchbacks?|pickups?|phevs?|erevs?|batter(y|ies)|charging|autonomous driving|self-driving|robotaxis?|autos?|automakers?|carmakers?|deliveries|byd|geely|chery|zeekr|nio|xpeng|li auto|changan|great wall|haval|voyah|avatr|aito|catl)\\b|(?<![[:alpha:]])(авто|машин|электромоб|электрокар|кроссовер|седан|внедорожник|гибрид|аккумулятор|зарядк|беспилотн\\S* (такси|авто))|\\b(smartphones?|phones?|foldables?|tablets?|laptops?|wearables?|smartwatch\\w*|watch|earbuds|headphones|chips?|chipsets?|processors?|snapdragon|dimensity|kirin|harmonyos|hyperos|android|flagship|camera)\\b|(?<![[:alpha:]])(смартфон|телефон|планшет|ноутбук|часы|наушник|гаджет|чип|процессор|флагман|складн)|\\b(robot vacuums?|vacuums?|air conditioners?|refrigerators?|fridges?|washing machines?|dishwashers?|tvs?|televisions?|appliances?|smart home|air purifiers?|projectors?)\\b|(?<![[:alpha:]])(пылесос|холодильник|стиральн|посудомо|кондиционер|телевизор|бытов\\S* техник|умн\\S* дом|очистител|проектор)|\\b(health|healthcare|hospitals?|medical|medicine|drugs?|vaccines?|cancer|surgery|surgeons?|doctors?|patients?|tcm|traditional chinese medicine|biotech\\w*|longevity|clinical|diabetes|dementia|brain-computer)\\b|(?<![[:alpha:]])(здоров|медицин|больниц|клиник|лекарств|вакцин|врач|рак[аеу]?(?![[:alpha:]])|онколог|хирург|пациент|биотех|долголет|диабет)|\\b(travel\\w*|touris(m|ts?)|resorts?|hainan|sanya|visa-free|visas?|hotels?|beach\\w*|vacation|holiday\\w*|airlines?|flights?|cruise|scenic|attractions?)\\b|(?<![[:alpha:]])(туризм|турист|курорт|путешеств|хайнан|санья|безвиз|виз[аыу]|отел|пляж|авиа|круиз|отдых)|\\b(cit(y|ies)|metro|subway|high-speed rail|bullet trains?|railways?|skyscrapers?|urban|smart cit(y|ies)|bridges?|airports?|megacit(y|ies)|housing|architecture)\\b|(?<![[:alpha:]])(город|метро|высокоскорост|скоростн\\S* поезд|небоскр[её]б|мост|аэропорт|мегаполис|архитектур|жиль)|\\b(ai|artificial intelligence|robots?|robotics|humanoids?|quantum|space|rockets?|satellites?|lunar|moon|mars|drones?|flying cars?|evtol|maglev|semiconductors?|fusion|large language models?|llms?)\\b|(?<![[:alpha:]])(ии(?![[:alpha:]])|искусственн|нейросет|робот|гуманоид|квант|космос|космич|ракет|спутник|лун[аеуы]|марс|дрон|летающ|аэротакси|маглев|полупроводник|термояд)"
+    },
+    {
+      "name": "Global Times",
+      "url": "https://www.globaltimes.cn/rss/outbrain.xml",
+      "filter": "\\b(evs?|electric (vehicles?|cars?|suvs?)|cars?|suvs?|sedans?|hatchbacks?|pickups?|phevs?|erevs?|batter(y|ies)|charging|autonomous driving|self-driving|robotaxis?|autos?|automakers?|carmakers?|deliveries|byd|geely|chery|zeekr|nio|xpeng|li auto|changan|great wall|haval|voyah|avatr|aito|catl)\\b|(?<![[:alpha:]])(авто|машин|электромоб|электрокар|кроссовер|седан|внедорожник|гибрид|аккумулятор|зарядк|беспилотн\\S* (такси|авто))|\\b(smartphones?|phones?|foldables?|tablets?|laptops?|wearables?|smartwatch\\w*|watch|earbuds|headphones|chips?|chipsets?|processors?|snapdragon|dimensity|kirin|harmonyos|hyperos|android|flagship|camera)\\b|(?<![[:alpha:]])(смартфон|телефон|планшет|ноутбук|часы|наушник|гаджет|чип|процессор|флагман|складн)|\\b(robot vacuums?|vacuums?|air conditioners?|refrigerators?|fridges?|washing machines?|dishwashers?|tvs?|televisions?|appliances?|smart home|air purifiers?|projectors?)\\b|(?<![[:alpha:]])(пылесос|холодильник|стиральн|посудомо|кондиционер|телевизор|бытов\\S* техник|умн\\S* дом|очистител|проектор)|\\b(health|healthcare|hospitals?|medical|medicine|drugs?|vaccines?|cancer|surgery|surgeons?|doctors?|patients?|tcm|traditional chinese medicine|biotech\\w*|longevity|clinical|diabetes|dementia|brain-computer)\\b|(?<![[:alpha:]])(здоров|медицин|больниц|клиник|лекарств|вакцин|врач|рак[аеу]?(?![[:alpha:]])|онколог|хирург|пациент|биотех|долголет|диабет)|\\b(travel\\w*|touris(m|ts?)|resorts?|hainan|sanya|visa-free|visas?|hotels?|beach\\w*|vacation|holiday\\w*|airlines?|flights?|cruise|scenic|attractions?)\\b|(?<![[:alpha:]])(туризм|турист|курорт|путешеств|хайнан|санья|безвиз|виз[аыу]|отел|пляж|авиа|круиз|отдых)|\\b(cit(y|ies)|metro|subway|high-speed rail|bullet trains?|railways?|skyscrapers?|urban|smart cit(y|ies)|bridges?|airports?|megacit(y|ies)|housing|architecture)\\b|(?<![[:alpha:]])(город|метро|высокоскорост|скоростн\\S* поезд|небоскр[её]б|мост|аэропорт|мегаполис|архитектур|жиль)|\\b(ai|artificial intelligence|robots?|robotics|humanoids?|quantum|space|rockets?|satellites?|lunar|moon|mars|drones?|flying cars?|evtol|maglev|semiconductors?|fusion|large language models?|llms?)\\b|(?<![[:alpha:]])(ии(?![[:alpha:]])|искусственн|нейросет|робот|гуманоид|квант|космос|космич|ракет|спутник|лун[аеуы]|марс|дрон|летающ|аэротакси|маглев|полупроводник|термояд)"
+    },
+    {
+      "name": "Travel And Tour World",
+      "url": "https://www.travelandtourworld.com/feed/",
+      "filter": "\\b(china|chinese|beijing|shanghai|shenzhen|guangzhou|hangzhou|chongqing|chengdu|wuhan|hong kong|macau|hainan|sanya|byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic)\\b"
+    },
+    {
+      "name": "iXBT",
+      "url": "https://www.ixbt.com/export/news.rss",
+      "filter": "(?<![[:alpha:]])(китай|китайск|кнр|пекин|шанха|шэньчжэн|гуанчжоу|ханчжоу|чунцин|чэнду|ухань|гонконг|макао|хайнан|санья)|\\b(byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic)\\b",
+      "boost": 1
+    },
+    {
+      "name": "3DNews",
+      "url": "https://3dnews.ru/news/rss/",
+      "filter": "(?<![[:alpha:]])(китай|китайск|кнр|пекин|шанха|шэньчжэн|гуанчжоу|ханчжоу|чунцин|чэнду|ухань|гонконг|макао|хайнан|санья)|\\b(byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic)\\b",
+      "boost": 1
+    },
+    {
+      "name": "Motor.ru",
+      "url": "https://www.motor.ru/export/rss.xml",
+      "filter": "(?<![[:alpha:]])(китай|китайск|кнр|пекин|шанха|шэньчжэн|гуанчжоу|ханчжоу|чунцин|чэнду|ухань|гонконг|макао|хайнан|санья)|\\b(byd|geely|chery|haval|great wall|zeekr|li auto|lixiang|nio|xpeng|changan|exeed|omoda|jaecoo|hongqi|voyah|avatr|aito|jetour|tank 300|catl|xiaomi|redmi|poco|huawei|harmonyos|honor|oppo|vivo|iqoo|realme|oneplus|meizu|zte|nubia|tecno|infinix|lenovo|dji|unitree|ubtech|deepseek|qwen|alibaba|tencent|baidu|bytedance|haier|midea|hisense|tcl|gree|dreame|roborock|ecovacs|comac|smic)\\b",
+      "boost": 1
+    }
+  ]
+}

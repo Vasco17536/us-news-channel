@@ -99,6 +99,13 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           BOT_CONFIG: channels/defense-ru.json
         run: ruby usnews.rb tick
+
+      - name: "Китай будущего (@kitay_budushchego)"
+        if: ${{ !cancelled() && (inputs.command || 'tick') == 'tick' }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          BOT_CONFIG: channels/china.json
+        run: ruby usnews.rb tick
       
       - name: Save posting history
         if: always()
