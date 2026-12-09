@@ -528,7 +528,7 @@ def setup
   rescue StandardError => e
     log "description: #{e.message}"
   end
-  msg = send_html(welcome_text, markup: { inline_keyboard: [[{ text: '📤 Share the channel', url: share_url(CONFIG['channel_share_text'] || 'Key US news every 5 minutes, no spam 🇺🇸') }]] })
+  msg = send_html(welcome_text, markup: { inline_keyboard: [[{ text: LABELS['share'], url: share_url(CONFIG['channel_share_text'] || 'Key US news every 5 minutes, no spam 🇺🇸') }]] })
   tg('pinChatMessage', chat_id: CHANNEL, message_id: msg['message_id'], disable_notification: true)
   log 'setup done: title, description, pinned welcome post (set the avatar manually: assets/avatar.png)'
 end

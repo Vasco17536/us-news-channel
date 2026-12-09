@@ -22,7 +22,7 @@ STATE_FILE = File.join(DIR, 'referrals.json')
 ANNOUNCED_FILE = File.join(DIR, 'referrals.announced')
 CHANNELS = [
   { 'id' => '@voentech_news', 'title' => 'Военные технологии', 'emoji' => '🇷🇺', 'pitch' => 'оборонка мира, России и СНГ каждые 15 минут' },
-  { 'id' => '@kitay_budushchego', 'title' => 'Китай будущего', 'emoji' => '🇨🇳', 'pitch' => 'машины, гаджеты, медицина и города Китая каждые 30 минут' }
+  { 'id' => '@kitay_budushchego', 'title' => 'Китай будущего', 'emoji' => '🇨🇳', 'pitch' => 'машины, гаджеты, медицина и города Китая каждые 9 минут' }
 ].freeze
 LEADERBOARD_WDAY = 0  # Sunday
 LEADERBOARD_HOUR = 12 # noon ET

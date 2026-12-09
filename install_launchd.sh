@@ -14,7 +14,7 @@ cat > "$PLIST" <<EOF
   <key>Label</key><string>com.usnews.channel</string>
   <key>ProgramArguments</key><array><string>/bin/bash</string><string>$DIR/mac_tick.sh</string></array>
   <key>WorkingDirectory</key><string>$DIR</string>
-  <key>StartInterval</key><integer>300</integer>
+  <key>StartInterval</key><integer>180</integer>
   <key>StandardOutPath</key><string>$DIR/logs/bot.log</string>
   <key>StandardErrorPath</key><string>$DIR/logs/bot.log</string>
 </dict></plist>
