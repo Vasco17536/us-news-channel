@@ -1,0 +1,4205 @@
+{
+  "posted": [
+    {
+      "t": 1796729525,
+      "tokens": [
+        "germany",
+        "orders",
+        "248",
+        "cavs",
+        "armored",
+        "vehicles",
+        "543m",
+        "deal"
+      ],
+      "ents": [
+        "cavs"
+      ],
+      "title": "Германия заказала еще 248 бронемашин CAVS по сделке на 543 миллиона долларов",
+      "link": "https://defence-blog.com/germany-orders-248-more-cavs-armored-vehicles-in-543m-deal/",
+      "msg_id": 117,
+      "score": 5.94,
+      "cat": "Сухопутные войска",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defence Blog"
+      ],
+      "sum": "Германия заказала еще 248 бронемашин Patria 6×6, включая партию, оснащенную башенным минометом NEMO, на сумму более 500 миллионов евро (около 543 миллионов долларов), сообщил финский производитель во вторник.",
+      "tags": "#Сухопутныевойска #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796733467,
+      "tokens": [
+        "germany",
+        "restores",
+        "army",
+        "air",
+        "defense",
+        "unit",
+        "disbanding",
+        "branch"
+      ],
+      "ents": [
+
+      ],
+      "title": "Германия восстанавливает подразделение ПВО армии спустя 14 лет после расформирования подразделения",
+      "link": "https://www.defensenews.com/global/europe/2026/12/08/germany-restores-army-air-defense-unit-14-years-after-disbanding-the-branch/",
+      "msg_id": 118,
+      "score": 5.97,
+      "cat": "Ракеты и ПВО",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defense News"
+      ],
+      "sum": "На этой неделе Германия восстановила свое специализированное подразделение ПВО армии, примерно через 14 лет после расформирования такого формирования, ожидая, что время покажет, что его возможности устарели.",
+      "tags": "#РакетыиПВО #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796738063,
+      "tokens": [
+        "poland",
+        "fires",
+        "spike",
+        "missiles",
+        "borsuk",
+        "time"
+      ],
+      "ents": [
+        "spike",
+        "borsuk"
+      ],
+      "title": "Польша впервые запустила ракеты Spike из Борсука",
+      "link": "https://defence-blog.com/poland-fires-spike-missiles-from-borsuk-for-the-first-time/",
+      "msg_id": 120,
+      "score": 5.95,
+      "cat": "Ракеты и ПВО",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defence Blog"
+      ],
+      "sum": "Польские солдаты впервые выпустили противотанковые ракеты Spike из новой боевой машины пехоты Borsuk, сообщило во вторник Министерство национальной обороны Польши.",
+      "tags": "#РакетыиПВО #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796741619,
+      "tokens": [
+        "coast",
+        "guard",
+        "cutters",
+        "make",
+        "ever",
+        "visit",
+        "northern",
+        "vietnam"
+      ],
+      "ents": [
+        "guard",
+        "vietnam"
+      ],
+      "title": "Катера береговой охраны США впервые в истории посетили северный Вьетнам",
+      "link": "https://defence-blog.com/u-s-coast-guard-cutters-make-first-ever-visit-to-northern-vietnam/",
+      "msg_id": 121,
+      "score": 5.82,
+      "cat": "Выставки",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defence Blog"
+      ],
+      "sum": "Два катера быстрого реагирования Береговой охраны США стали первыми американскими катерами, когда-либо посетившими порт на севере Вьетнама, пришвартовавшимися в Хайфоне в преддверии третьей Вьетнамской международной оборонной выставки, которая пройдет с 10 по 13 декабря в Ханое. USCGC Кларенс Сатфин-младший.",
+      "tags": "#Выставки #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796745061,
+      "tokens": [
+        "global",
+        "arms",
+        "industry",
+        "grows",
+        "european",
+        "high",
+        "tech",
+        "firms",
+        "reaping",
+        "rewards",
+        "sipri"
+      ],
+      "ents": [
+        "european",
+        "sipri"
+      ],
+      "title": "Мировая оружейная промышленность растет, европейские и высокотехнологичные компании пожинают плоды: SIPRI",
+      "link": "https://breakingdefense.com/2026/12/global-arms-industry-grows-european-and-high-tech-firms-reaping-rewards-sipri/",
+      "msg_id": 122,
+      "score": 5.84,
+      "cat": "Сухопутные войска",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Breaking Defense"
+      ],
+      "sum": "Хотя некоторые американские компании были отмечены за значительный рост, в целом рынок США отстал на шаг по сравнению со своими мировыми конкурентами, обнаружил шведский аналитический центр.",
+      "tags": "#Сухопутныевойска #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796748787,
+      "tokens": [
+        "navy",
+        "accelerates",
+        "ssn",
+        "next",
+        "generation",
+        "nuclear",
+        "attack",
+        "submarine",
+        "program"
+      ],
+      "ents": [
+        "accelerates",
+        "ssn",
+        "next",
+        "generation",
+        "nuclear",
+        "attack",
+        "submarine"
+      ],
+      "title": "ВМС США ускоряют программу создания подводных лодок нового поколения SSN(X)",
+      "link": "https://www.navalnews.com/naval-news/2026/12/us-navy-accelerates-ssnx-attack-submarine-program/",
+      "msg_id": 123,
+      "score": 5.93,
+      "cat": "Флот",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Naval News"
+      ],
+      "sum": "Ударная подводная лодка нового поколения ВМС США SSN(X) на год раньше запланированного срока приближается к одобрению Milestone A, заявили представители службы. Почта США",
+      "tags": "#Флот #ВоенныеТехнологии #ВМС"
+    },
+    {
+      "t": 1796751911,
+      "tokens": [
+        "navy",
+        "successfully",
+        "tests",
+        "adaptable",
+        "deck",
+        "launcher",
+        "essm",
+        "china",
+        "lake"
+      ],
+      "ents": [
+        "successfully",
+        "tests",
+        "adaptable",
+        "deck",
+        "launcher",
+        "essm",
+        "china",
+        "lake"
+      ],
+      "title": "ВМС США испытывают адаптивную палубную пусковую установку с ESSM на Чайна-Лейк",
+      "link": "https://www.navalnews.com/naval-news/2026/12/u-s-navy-tests-adaptable-deck-launcher-with-essm-at-china-lake/",
+      "msg_id": 124,
+      "score": 8.66,
+      "cat": "Флот",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "US DoD",
+        "Naval News"
+      ],
+      "sum": "ВМС США испытали адаптивную палубную пусковую установку BAE Systems с ESSM на Чайна-Лейк для замены пусковых установок MK 29 на авианосцах и десантных кораблях. Сообщение ВМС США испытывает адаптивную палубную пусковую установку с ESSM на Чайна-Лейк впервые появилось на Naval News.",
+      "tags": "#Флот #ВоенныеТехнологии #Китай #ВМС"
+    },
+    {
+      "t": 1796755157,
+      "tokens": [
+        "hanwha",
+        "announces",
+        "mou",
+        "safran",
+        "mbda",
+        "cooperate",
+        "long",
+        "range",
+        "precision",
+        "strike",
+        "aerospace",
+        "partners",
+        "cooperation"
+      ],
+      "ents": [
+        "mou",
+        "safran",
+        "mbda",
+        "aerospace"
+      ],
+      "title": "► Hanwha Aerospace сотрудничает с Safran и MBDA в рамках сотрудничества по высокоточным ударам большой дальности",
+      "link": "https://www.edrmagazine.eu/%e2%96%ba-hanwha-aerospace-partners-with-safran-and-mbda-on-long-range-precision-strike-cooperation",
+      "msg_id": 126,
+      "score": 8.8,
+      "cat": "Оборона",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Breaking Defense",
+        "EDR Magazine"
+      ],
+      "sum": "8 декабря 2026 г. — Hanwha Aerospace подписала меморандум о взаимопонимании (МоВ) с ведущими французскими оборонными компаниями Safran Electronics & Defense. Появилось сообщение ► Партнеры Hanwha Aerospace с Safran и MBDA по сотрудничеству в сфере высокоточного удара большой дальности…",
+      "tags": "#Оборона #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796759103,
+      "tokens": [
+        "peru",
+        "doubles",
+        "order",
+        "fighter",
+        "jets",
+        "deal"
+      ],
+      "ents": [
+
+      ],
+      "title": "Перу удваивает заказ на F-16 до 24 истребителей в рамках сделки на 1,5 миллиарда долларов",
+      "link": "https://defence-blog.com/peru-doubles-f-16-order-to-24-fighter-jets-in-1-5b-deal/",
+      "msg_id": 127,
+      "score": 5.93,
+      "cat": "Флот",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defence Blog"
+      ],
+      "sum": "Перу удвоила заказ на истребители Lockheed Martin F-16 Block 70, подписав второй контракт на еще 12 самолетов, в результате чего запланированный парк самолетов составит 24 самолета. Второй контракт был подписан в понедельник, декабря.",
+      "tags": "#Флот #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796762157,
+      "tokens": [
+        "dod",
+        "acquisition",
+        "reforms",
+        "hindered",
+        "internal",
+        "resistance",
+        "external",
+        "limits",
+        "gao"
+      ],
+      "ents": [
+        "gao"
+      ],
+      "title": "Реформам закупок Министерства обороны препятствует внутреннее сопротивление и внешние ограничения: GAO",
+      "link": "https://breakingdefense.com/2026/12/dod-acquisition-reforms-hindered-by-internal-resistance-external-limits-gao/",
+      "msg_id": 128,
+      "score": 5.98,
+      "cat": "Индустрия и контракты",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Breaking Defense"
+      ],
+      "sum": "Согласно отчету Счетной палаты правительства, продолжающаяся трансформация закупок Пентагона по-прежнему «рискует увековечить традиционные, программно-ориентированные приобретения систем вооружения под новой маркой».",
+      "tags": "#Индустрияиконтракты #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796765345,
+      "tokens": [
+        "autonomous",
+        "black",
+        "hawk",
+        "navigates",
+        "lands",
+        "without",
+        "assistance"
+      ],
+      "ents": [
+        "black",
+        "hawk"
+      ],
+      "title": "Автономный Black Hawk перемещается и приземляется без посторонней помощи",
+      "link": "https://www.defensenews.com/industry/2026/12/08/autonomous-black-hawk-navigates-lands-without-assistance/",
+      "msg_id": 129,
+      "score": 6.0,
+      "cat": "Кибер и РЭБ",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defense News"
+      ],
+      "sum": "Недавняя демонстрация стала «значительным шагом» в усилиях армии по переоборудованию существующих UH-60L Black Hawk в самолеты, способные работать как с пилотами, так и без них.",
+      "tags": "#КибериРЭБ #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796768895,
+      "tokens": [
+        "advancing",
+        "all",
+        "fronts",
+        "international",
+        "weapons",
+        "systems",
+        "defense",
+        "weekly",
+        "full",
+        "episode"
+      ],
+      "ents": [
+        "international",
+        "weekly",
+        "full",
+        "episode"
+      ],
+      "title": "Продвижение по всем фронтам: международные системы вооружений | Еженедельник новостей обороны, полный выпуск 12.8.26",
+      "link": "https://www.c4isrnet.com/videos/2026/12/08/advancing-on-all-fronts-international-weapons-systems-defense-news-weekly-full-episode-12-8-26/",
+      "msg_id": 130,
+      "score": 5.68,
+      "cat": "Дроны",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "C4ISRNET"
+      ],
+      "sum": "Вдоль арктических границ, на высотных траекториях полета и в космосе военные по всему миру добиваются успехов. Плюс: понимание приоритетов многоуровневой защиты США от беспилотников.",
+      "tags": "#Дроны #ВоенныеТехнологии #Космос"
+    },
+    {
+      "t": 1796772581,
+      "tokens": [
+        "space",
+        "force",
+        "working",
+        "speed",
+        "shift",
+        "maneuverable",
+        "sats",
+        "cso",
+        "schiess"
+      ],
+      "ents": [
+        "cso",
+        "schiess"
+      ],
+      "title": "Космические силы работают над ускорением перехода к маневренным спутникам: CSO Schiess",
+      "link": "https://breakingdefense.com/2026/12/space-force-working-to-speed-shift-to-maneuverable-sats-cso-schiess/",
+      "msg_id": 131,
+      "score": 5.79,
+      "cat": "Космос",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Breaking Defense"
+      ],
+      "sum": "Команда Космического штаба по «проектированию зоны миссии» в настоящее время работает над разработкой предлагаемого «проекта сил для устойчивого космического маневра», заявил сегодня начальник управления космических операций генерал Дуг Шисс.",
+      "tags": "#Космос #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796776151,
+      "tokens": [
+        "radio",
+        "frequency",
+        "guided",
+        "anti",
+        "air",
+        "interceptor",
+        "fits",
+        "70mm",
+        "rocket",
+        "pods"
+      ],
+      "ents": [
+        "radio",
+        "frequency",
+        "guided",
+        "anti",
+        "interceptor",
+        "fits",
+        "rocket",
+        "pods"
+      ],
+      "title": "Новый зенитный перехватчик с радиочастотным наведением помещается в 70-мм ракетные блоки",
+      "link": "https://www.twz.com/air/new-radio-frequency-guided-anti-air-interceptor-fits-into-70mm-rocket-pods",
+      "msg_id": 132,
+      "score": 5.84,
+      "cat": "Дроны",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The War Zone"
+      ],
+      "sum": "70-мм перехватчик по принципу «выстрелил и забыл» позволит устранить ключевые ограничения ракет с лазерным наведением, которые стали популярным оружием против дронов. Сообщение «Новый зенитный перехватчик с радиочастотным наведением, помещающийся в 70-мм ракетные блоки» впервые появилось на TWZ.",
+      "tags": "#Дроны #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796781253,
+      "tokens": [
+        "pakistan",
+        "air",
+        "force",
+        "strikes",
+        "afghanistan",
+        "deadly",
+        "reko",
+        "diq",
+        "mine",
+        "attack"
+      ],
+      "ents": [
+        "pakistan",
+        "strikes",
+        "afghanistan",
+        "deadly",
+        "reko",
+        "diq",
+        "mine",
+        "attack"
+      ],
+      "title": "[ВИДЕО] ВВС Пакистана нанесли удар по Афганистану после смертельной атаки на мину Реко-Дик",
+      "link": "https://defencesecurityasia.com/en/pakistan-air-force-afghanistan-strike-reko-diq-mine-attack/",
+      "msg_id": 133,
+      "score": 5.56,
+      "cat": "Авиация",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defence Security Asia"
+      ],
+      "sum": "Убийство восьми рабочих на медно-золотом проекте компании Barrick Reko Diq побудило Пакистан нанести удар через афганскую границу, где Исламабад и Кабул дают совершенно разные версии о погибших в Зарандже.",
+      "tags": "#Авиация #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796785038,
+      "tokens": [
+        "defense",
+        "policy",
+        "bill",
+        "department",
+        "renaming",
+        "iran",
+        "restrictions"
+      ],
+      "ents": [
+        "iran"
+      ],
+      "title": "В законопроекте об оборонной политике стоимостью 1,1 трлн долларов нет переименования Министерства обороны или ограничений в отношении Ирана.",
+      "link": "https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions/",
+      "msg_id": 134,
+      "score": 5.69,
+      "cat": "Оборона",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Breaking Defense"
+      ],
+      "sum": "Высокопоставленный демократ HASC, член Палаты представителей от Вашингтона Адам Смит в своем заявлении дал понять, что он не будет голосовать за законопроект в его нынешнем виде.",
+      "tags": "#Оборона #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796789965,
+      "tokens": [
+        "air",
+        "force",
+        "cyber",
+        "boss",
+        "details",
+        "tools",
+        "threats"
+      ],
+      "ents": [
+        "cyber",
+        "boss",
+        "details",
+        "tools",
+        "threats"
+      ],
+      "title": "Кибербосс ВВС подробно рассказал об инструментах и ​​угрозах искусственного интеллекта",
+      "link": "https://www.airandspaceforces.com/air-force-cyber-boss-ai-tools-threats/",
+      "msg_id": 135,
+      "score": 5.91,
+      "cat": "Кибер и РЭБ",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Air & Space Forces"
+      ],
+      "sum": "Главный киберкомандующий ВВС хочет использовать инструменты искусственного интеллекта для защиты цифровой позиции службы, но он также предупредил, что многие киберинициативы, начатые до недавнего взрыва инструментов искусственного интеллекта, должны быть переоценены.",
+      "tags": "#КибериРЭБ #ВоенныеТехнологии #Космос"
+    },
+    {
+      "t": 1796795955,
+      "tokens": [
+        "fire",
+        "forget",
+        "apkws",
+        "drone",
+        "killing",
+        "rockets",
+        "coming",
+        "under",
+        "145",
+        "million",
+        "deal"
+      ],
+      "ents": [
+        "fire",
+        "forget’",
+        "apkws",
+        "drone",
+        "killing",
+        "rockets",
+        "coming",
+        "under",
+        "million",
+        "deal"
+      ],
+      "title": "Новые ракеты APKWS для уничтожения дронов по принципу «выстрелил и забыл» продаются по цене менее 145 миллионов долларов",
+      "link": "https://www.airandspaceforces.com/new-fire-and-forget-variant-apkws-rockets-145-million-deal/",
+      "msg_id": 136,
+      "score": 4.58,
+      "cat": "Дроны",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Air & Space Forces"
+      ],
+      "sum": "Пентагон 8 декабря согласился заключить сделку с BAE Systems на приобретение более совершенных ракет для уничтожения дронов, что является важным потенциалом, поскольку силы США и их союзников стремятся защититься от односторонних ударных дронов, особенно на Ближнем Востоке.",
+      "tags": "#Дроны #ВоенныеТехнологии #Космос"
+    },
+    {
+      "t": 1796802066,
+      "tokens": [
+        "south",
+        "korea",
+        "approves",
+        "basic",
+        "acquisition",
+        "strategy",
+        "jangbogo",
+        "nuclear",
+        "powered",
+        "submarine"
+      ],
+      "ents": [
+        "korea",
+        "approves",
+        "basic",
+        "acquisition",
+        "strategy",
+        "jangbogo",
+        "nuclear",
+        "powered",
+        "submarine"
+      ],
+      "title": "Южная Корея утвердила базовую стратегию приобретения атомной подводной лодки Jangbogo-N",
+      "link": "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-jangbogo-n-nuclear-submarine-strategy/",
+      "msg_id": 137,
+      "score": 5.4,
+      "cat": "Флот",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Naval News"
+      ],
+      "sum": "Южнокорейское DAPA утвердило базовую стратегию приобретения для программы атомных подводных лодок Jangbogo-N, предусматривающую запуск в 2027 году и ввод в эксплуатацию в конце 2030-х годов.",
+      "tags": "#Флот #ВоенныеТехнологии #ВМС"
+    },
+    {
+      "t": 1796809188,
+      "tokens": [
+        "patria",
+        "renk",
+        "diehl",
+        "defence",
+        "plan",
+        "develop",
+        "heavy",
+        "unmanned",
+        "ground",
+        "vehicle",
+        "technology",
+        "capabilities"
+      ],
+      "ents": [
+        "renk",
+        "diehl"
+      ],
+      "title": "► Patria, RENK и Diehl Defence планируют развивать возможности тяжелых беспилотных наземных транспортных средств",
+      "link": "https://www.edrmagazine.eu/%e2%96%ba-patria-renk-and-diehl-defence-plan-to-develop-heavy-unmanned-ground-vehicle-technology-capabilities",
+      "msg_id": 138,
+      "score": 5.95,
+      "cat": "Дроны",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "EDR Magazine"
+      ],
+      "sum": "Patria, RENK Group AG (RENK) и Diehl Defense подписали соглашение о совместной разработке тяжелых беспилотных наземных транспортных средств. Пост ► План Patria, RENK и Diehl Defence по разработке технологических возможностей тяжелых беспилотных наземных транспортных средств впервые появился на EDR…",
+      "tags": "#Дроны #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796820519,
+      "tokens": [
+        "denmark",
+        "adjusts",
+        "defense",
+        "investments",
+        "fewer",
+        "tanks",
+        "drones",
+        "army",
+        "hybrid",
+        "naval",
+        "fleet",
+        "acquires",
+        "orca",
+        "usvs",
+        "step",
+        "toward"
+      ],
+      "ents": [
+        "fewer",
+        "acquires",
+        "orca",
+        "usvs",
+        "step",
+        "toward",
+        "hybrid",
+        "naval",
+        "fleet"
+      ],
+      "title": "Дания приобретает USV ORCA как первый шаг к созданию гибридного военно-морского флота",
+      "link": "https://www.navalnews.com/naval-news/2026/12/denmark-acquires-orca-usvs-hybrid-naval-fleet-seo-title/",
+      "msg_id": 140,
+      "score": 8.09,
+      "cat": "Дроны",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Breaking Defense",
+        "Naval News"
+      ],
+      "sum": "Дания решила приобрести отечественные USV ORCA у Copenhagen Global для Королевского военно-морского флота Дании в качестве первого шага к созданию гибридного флота. Сообщение «Дания приобретает USV ORCA как первый шаг к гибридному военно-морскому флоту» впервые появилось на Naval News.",
+      "tags": "#Дроны #ВоенныеТехнологии #ВМС"
+    },
+    {
+      "t": 1796826100,
+      "tokens": [
+        "army",
+        "showcases",
+        "self",
+        "navigating",
+        "black",
+        "hawk",
+        "helicopter"
+      ],
+      "ents": [
+        "black",
+        "hawk",
+        "showcases",
+        "self",
+        "navigating",
+        "helicopter"
+      ],
+      "title": "Армия продемонстрировала самонавигающийся вертолет Black Hawk",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4671455/army-showcases-self-navigating-black-hawk-helicopter/",
+      "msg_id": 142,
+      "score": 6.83,
+      "cat": "Дроны",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "EDR Magazine",
+        "US DoD"
+      ],
+      "sum": "Армия завершила демонстрационный полет Responsive Uncrewed Capability-60, стандартного вертолета UH-60L Black Hawk, оснащенного четырехосным автопилотом, интеллектуальным компьютерным «мозгом» и усовершенствованными датчиками лазерного зрения.",
+      "tags": "#Дроны #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796827816,
+      "tokens": [
+        "saab",
+        "signs",
+        "contract",
+        "continued",
+        "training",
+        "support",
+        "marine",
+        "corps",
+        "wins",
+        "292m",
+        "sustain",
+        "systems"
+      ],
+      "ents": [
+        "marine",
+        "corps"
+      ],
+      "title": "Saab подписывает контракт на продолжение обучения с Корпусом морской пехоты США",
+      "link": "https://www.edrmagazine.eu/saab-signs-contract-for-continued-live-training-support-with-u-s-marine-corps",
+      "msg_id": 143,
+      "score": 6.55,
+      "cat": "Сухопутные войска",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "EDR Magazine",
+        "Naval Technology"
+      ],
+      "sum": "Saab подписала долгосрочный контракт на поддержку, модернизацию и поддержку операций системы тактических приборов Корпуса морской пехоты США.",
+      "tags": "#Сухопутныевойска #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796829805,
+      "tokens": [
+        "kongsberg",
+        "partners",
+        "vard",
+        "norway",
+        "standardized",
+        "vessels",
+        "fincantieri",
+        "vanguard",
+        "exports",
+        "team",
+        "pursue",
+        "standardised",
+        "program",
+        "jointly",
+        "international",
+        "opportunities"
+      ],
+      "ents": [
+        "partners",
+        "vard",
+        "norway",
+        "standardized",
+        "vessels",
+        "fincantieri",
+        "vanguard",
+        "exports",
+        "kongsberg"
+      ],
+      "title": "Kongsberg сотрудничает с VARD для норвежских стандартизированных судов и Fincantieri для Vanguard Exports",
+      "link": "https://www.navalnews.com/naval-news/2026/12/kongsberg-vard-standardized-vessels-fincantieri-vanguard/",
+      "msg_id": 144,
+      "score": 8.96,
+      "cat": "Флот",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Naval News",
+        "EDR Magazine"
+      ],
+      "sum": "Норвежская оборонная группа Kongsberg и судостроительная компания VARD объединились для реализации норвежской программы стандартизации судов, а Kongsberg и итальянский судостроительный гигант Fincantieri подписали отдельное соглашение о сотрудничестве для продвижения на рынок судов на базе Vanguard...",
+      "tags": "#Флот #ВоенныеТехнологии #ВМС"
+    },
+    {
+      "t": 1796831664,
+      "tokens": [
+        "dirks",
+        "defence",
+        "awarded",
+        "manufacturing",
+        "contract",
+        "patria",
+        "under",
+        "cavs",
+        "programme",
+        "build",
+        "deal",
+        "german"
+      ],
+      "ents": [
+        "patria",
+        "cavs",
+        "german"
+      ],
+      "title": "► DIRKS Defense заключила производственный контракт с Patria в рамках программы CAVS",
+      "link": "https://www.edrmagazine.eu/%e2%96%ba-dirks-defence-awarded-manufacturing-contract-by-patria-under-the-cavs-programme",
+      "msg_id": 145,
+      "score": 6.0,
+      "cat": "Индустрия и контракты",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "EDR Magazine",
+        "Army Technology"
+      ],
+      "sum": "Производство ключевых конструкций автомобиля для Patria 6x6 будет проходить в парке обороны в Эмдене The Defense Сообщение ► DIRKS Defense заключило контракт на производство с Patria в рамках программы CAVS, впервые появилось в журнале EDR Magazine.",
+      "tags": "#Индустрияиконтракты #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796833523,
+      "tokens": [
+        "proposes",
+        "nuclear",
+        "cruise",
+        "missiles",
+        "british",
+        "subs"
+      ],
+      "ents": [
+        "british"
+      ],
+      "title": "В докладе предлагаются ядерные крылатые ракеты для британских подводных лодок",
+      "link": "https://ukdefencejournal.org.uk/report-proposes-nuclear-cruise-missiles-for-british-subs/",
+      "msg_id": 146,
+      "score": 5.79,
+      "cat": "Ракеты и ПВО",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "UK Defence Journal"
+      ],
+      "sum": "По данным Policy Exchange, будущие британские ударные подводные лодки SSN-AUKUS смогут нести ядерные крылатые ракеты, но только если Королевский флот получит все двенадцать лодок. Сообщение «Доклад», в котором предлагается наличие ядерных крылатых ракет для британских подводных лодок, впервые появилось в UK Defense Journal.",
+      "tags": "#РакетыиПВО #ВоенныеТехнологии #ВМС"
+    },
+    {
+      "t": 1796835378,
+      "tokens": [
+        "royal",
+        "navy",
+        "tomahawk",
+        "upgrade",
+        "making",
+        "good",
+        "progress"
+      ],
+      "ents": [
+        "tomahawk"
+      ],
+      "title": "Модернизация «Томагавка» Королевского флота продвигается успешно",
+      "link": "https://ukdefencejournal.org.uk/royal-navy-tomahawk-upgrade-making-good-progress/",
+      "msg_id": 147,
+      "score": 5.79,
+      "cat": "Ракеты и ПВО",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "UK Defence Journal"
+      ],
+      "sum": "По словам Люка Полларда, Королевский военно-морской флот модернизирует свои наземные ударные ракеты Tomahawk до стандарта Block V и продвигается успешно. Модернизация «Томагавка» Королевского военно-морского флота, продвигающаяся вперед, впервые появилась в UK Defense Journal.",
+      "tags": "#РакетыиПВО #ВоенныеТехнологии #ВМС"
+    },
+    {
+      "t": 1796836303,
+      "tokens": [
+        "фсб",
+        "сорвала",
+        "операцию",
+        "гур",
+        "угону",
+        "вертолета",
+        "воронежской",
+        "области",
+        "сообщила",
+        "срыве",
+        "операции",
+        "киева"
+      ],
+      "ents": [
+        "гур",
+        "воронежской",
+        "киева",
+        "россии",
+        "фсб"
+      ],
+      "title": "ФСБ сорвала операцию ГУР по угону вертолета Ми-8 в Воронежской области",
+      "link": "https://www.ng.ru/news/852579.html",
+      "msg_id": 149,
+      "score": 18.0,
+      "cat": "Авиация",
+      "sources": 5,
+      "breaking": false,
+      "srcs": [
+        "Независимая газета",
+        "Коммерсантъ",
+        "Sputnik Казахстан",
+        "Sputnik Беларусь"
+      ],
+      "sum": "Сотрудники ФСБ России сорвали готовившуюся военной разведкой Украины операцию по угону многоцелевого вертолета Ми-8 в Воронежской области, задержан пособник, вербовавший российского летчика за полмиллиона долларов и возможность переехать в Европу.",
+      "tags": "#Авиация #ВоенныеТехнологии #Россия #Украина"
+    },
+    {
+      "t": 1796837217,
+      "tokens": [
+        "восемь",
+        "человек",
+        "погибли",
+        "при",
+        "ракетной",
+        "атаке",
+        "всу",
+        "таганрог",
+        "пострадали"
+      ],
+      "ents": [
+        "всу",
+        "таганрог",
+        "бпла"
+      ],
+      "title": "Восемь человек погибли и 77 пострадали при ракетной атаке на Таганрог",
+      "link": "https://www.interfax.ru/russia/1134512",
+      "msg_id": 150,
+      "score": 20.97,
+      "cat": "Ракеты и ПВО",
+      "sources": 5,
+      "breaking": false,
+      "srcs": [
+        "Коммерсантъ",
+        "Интерфакс",
+        "Известия",
+        "РБК"
+      ],
+      "sum": "Около 80 человек обратились за медпомощью в результате массированной ракетной атаки на Таганрог, восемь человек погибли, сообщил губернатор Ростовской области Юрий Слюсарь.\"По уточненной информации, на данный момент восемь человек погибли и 77 обратились за…",
+      "tags": "#РакетыИПВО #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796838163,
+      "tokens": [
+        "kyodo",
+        "узнало",
+        "планах",
+        "японии",
+        "разрешить",
+        "ввоз",
+        "ядерного",
+        "оружия",
+        "предложили",
+        "особых",
+        "случаях",
+        "япония",
+        "планирует",
+        "киодо"
+      ],
+      "ents": [
+        "японии",
+        "киодо"
+      ],
+      "title": "Япония планирует разрешить ввоз ядерного оружия в особых случаях — Киодо",
+      "link": "https://www.ng.ru/news/852603.html",
+      "msg_id": 151,
+      "score": 17.45,
+      "cat": "Оборона",
+      "sources": 4,
+      "breaking": false,
+      "srcs": [
+        "РБК",
+        "Коммерсантъ",
+        "Независимая газета",
+        "Report.az"
+      ],
+      "sum": "Власти Японии намерены добавить ряд исключений в действующий запрет на ввоз на территорию страны ядерного оружия. Об этом сообщило агентство Киодо. В его распоряжении оказался черновик обновленной версии документов по безопасности страны.",
+      "tags": "#Оборона #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796839117,
+      "tokens": [
+        "госдума",
+        "приняла",
+        "первом",
+        "чтении",
+        "законопроект",
+        "усилении",
+        "уголовной",
+        "ответственности",
+        "призывы",
+        "массовым",
+        "беспорядкам",
+        "проект",
+        "увеличении",
+        "срока",
+        "поддержала",
+        "ужесточение",
+        "терроризму",
+        "одобрила",
+        "ужесточении",
+        "наказания"
+      ],
+      "ents": [
+
+      ],
+      "title": "Госдума приняла в первом чтении законопроект об усилении уголовной ответственности за призывы к массовым беспорядкам",
+      "link": "https://www.ng.ru/news/852641.html",
+      "msg_id": 154,
+      "score": 14.57,
+      "cat": "Оборона",
+      "sources": 3,
+      "breaking": false,
+      "srcs": [
+        "Независимая газета",
+        "Ведомости",
+        "Коммерсантъ"
+      ],
+      "sum": "На заседании в среду Госдума приняла в первом чтении законопроект об усилении уголовной ответственности за призывы к массовым беспорядкам или участию в них, а равно и за призывы к насилию над гражданами.",
+      "tags": "#Оборона #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796840067,
+      "tokens": [
+        "путин",
+        "поручил",
+        "продолжать",
+        "удары",
+        "опк",
+        "логистике",
+        "украины",
+        "велел",
+        "продолжить",
+        "оборонно",
+        "промышленному",
+        "комплексу",
+        "впк"
+      ],
+      "ents": [
+        "опк",
+        "украины",
+        "впк"
+      ],
+      "title": "Путин поручил продолжить удары по ВПК и логистике Украины",
+      "link": "https://www.kommersant.ru/doc/9167032",
+      "msg_id": 155,
+      "score": 14.5,
+      "cat": "Заявления",
+      "sources": 3,
+      "breaking": false,
+      "srcs": [
+        "Sputnik Беларусь",
+        "Sputnik Армения",
+        "Коммерсантъ"
+      ],
+      "sum": "Российским вооруженным силам необходимо продолжить удары по ВПК Украины и по логистике, которая обеспечивает функционирование ВСУ. Об этом заявил президент Владимир Путин на встрече с главой Генштаба Валерием Герасимовым.",
+      "tags": "#Заявления #ВоенныеТехнологии #Россия #Украина"
+    },
+    {
+      "t": 1796841018,
+      "tokens": [
+        "франция",
+        "передала",
+        "киеву",
+        "несколько",
+        "истребителей",
+        "mirage",
+        "украине",
+        "дополнительные",
+        "истребители"
+      ],
+      "ents": [
+        "киеву",
+        "mirage",
+        "украине"
+      ],
+      "title": "Франция передала Киеву несколько истребителей Mirage",
+      "link": "https://tvzvezda.ru/news/20261292121-WHWIC.html",
+      "msg_id": 156,
+      "score": 14.93,
+      "cat": "Закупки и тендеры",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Звезда",
+        "Известия"
+      ],
+      "sum": "Франция передала боевикам киевского режима несколько истребителей Mirage и боеприпасы к ним. Об этом сообщается в Telegram-канале украинского министерства обороны.",
+      "tags": "#ЗакупкиИТендеры #ВоенныеТехнологии #Россия #Украина"
+    },
+    {
+      "t": 1796841954,
+      "tokens": [
+        "турция",
+        "получила",
+        "сша",
+        "позитивный",
+        "ответ",
+        "закупке",
+        "глава",
+        "минобороны"
+      ],
+      "ents": [
+        "сша",
+        "минобороны",
+        "турция"
+      ],
+      "title": "Турция получила от США позитивный ответ по закупке F-35",
+      "link": "https://vpk.name/news/1178303_turciya_poluchila_ot_ssha_pozitivnyi_otvet_po_zakupke_f-35.html",
+      "msg_id": 157,
+      "score": 13.0,
+      "cat": "Закупки и тендеры",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "ВПК.name",
+        "Sputnik Армения"
+      ],
+      "sum": "Гюлер: Пентагон дал согласие на возвращение Турции в программу F-35 Министр национальной обороны Турции Яшар Гюлер заявил о получении позитивного ответа Вашингтона на просьбу Анкары о покупке истребителей F-35 во время визита в США.",
+      "tags": "#ЗакупкиИТендеры #ВоенныеТехнологии #F35 #Закупки"
+    },
+    {
+      "t": 1796842895,
+      "tokens": [
+        "сша",
+        "планируют",
+        "испытать",
+        "космический",
+        "перехватчик",
+        "ракет",
+        "2027",
+        "году",
+        "reuters",
+        "провести",
+        "испытания",
+        "оружия",
+        "космосе"
+      ],
+      "ents": [
+        "сша"
+      ],
+      "title": "Reuters: США планируют провести испытания оружия в космосе в 2027 году",
+      "link": "https://tass.ru/kosmos/28401085",
+      "msg_id": 159,
+      "score": 14.43,
+      "cat": "Учения и испытания",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Report.az",
+        "ТАСС"
+      ],
+      "sum": "Вашингтон решил ускорить проведение испытаний космического перехватчика после появления сведений о том, что Китай недавно впервые в мире осуществил запуск снаряда с орбиты, сообщило агентство",
+      "tags": "#УченияИИспытания #ВоенныеТехнологии #Испытания"
+    },
+    {
+      "t": 1796843840,
+      "tokens": [
+        "контракт",
+        "службе",
+        "россии",
+        "заключили",
+        "2026",
+        "году",
+        "более",
+        "392",
+        "тысяч",
+        "человек"
+      ],
+      "ents": [
+        "россии"
+      ],
+      "title": "Контракт о службе в ВС России заключили в 2026 году более 392 тысяч человек",
+      "link": "https://vpk.name/news/1178225_kontrakt_o_sluzhbe_v_vs_rossii_zaklyuchili_v_2026_godu_bolee_392_tysyach_chelovek.html",
+      "msg_id": 160,
+      "score": 12.5,
+      "cat": "Закупки и тендеры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "ВПК.name"
+      ],
+      "sum": "Медведев: более 392 тыс человек заключили контракт Минобороны с начала года Контракт о прохождении службы в ВС РФ с начала 2026 года заключили более 392 тысяч человек, более 30 тысяч отправились на фронт добровольцами, сообщил зампред Совбеза РФ Дмитрий…",
+      "tags": "#ЗакупкиИТендеры #ВоенныеТехнологии #Россия #Закупки"
+    },
+    {
+      "t": 1796844775,
+      "tokens": [
+        "индия",
+        "заявила",
+        "планах",
+        "увеличить",
+        "ежегодный",
+        "экспорт",
+        "оружия",
+        "млрд",
+        "долл",
+        "2029",
+        "году"
+      ],
+      "ents": [
+
+      ],
+      "title": "Индия заявила о планах увеличить ежегодный экспорт оружия до 5,38 млрд. долл. к 2029 году",
+      "link": "https://vpk.name/news/1178141_indiya_zayavila_o_planah_uvelichit_ezhegodnyi_eksport_oruzhiya_do_538_mlrd_doll_k_2029_godu.html",
+      "msg_id": 161,
+      "score": 12.5,
+      "cat": "Закупки и тендеры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "ВПК.name"
+      ],
+      "sum": "Министр обороны Индии Раджнатх Сингх 7 декабря выступил на Invest Telangana Global Summit 2026. Об этом, как сообщает ИА \"Красная весна\", пишет газета The Hindu.",
+      "tags": "#ЗакупкиИТендеры #ВоенныеТехнологии #Закупки #Заявления"
+    },
+    {
+      "t": 1796845717,
+      "tokens": [
+        "силы",
+        "пво",
+        "ночь",
+        "сбили",
+        "125",
+        "беспилотников",
+        "над",
+        "россией",
+        "бпла",
+        "уничтожили",
+        "украинских"
+      ],
+      "ents": [
+        "пво",
+        "россией",
+        "бпла",
+        "ростовской"
+      ],
+      "title": "Силы ПВО РФ за ночь сбили 125 беспилотников",
+      "link": "https://www.ng.ru/news/852578.html",
+      "msg_id": 162,
+      "score": 12.0,
+      "cat": "Дроны",
+      "sources": 3,
+      "breaking": false,
+      "srcs": [
+        "Независимая газета",
+        "Коммерсантъ",
+        "Ведомости"
+      ],
+      "sum": "Российские средства ПВО за прошедшую ночь перехватили и уничтожили над регионами страны 125 украинских БПЛА самолетного типа. Об этом сообщили в Минобороны России.",
+      "tags": "#Дроны #ВоенныеТехнологии #Россия #Украина"
+    },
+    {
+      "t": 1796846661,
+      "tokens": [
+        "данія",
+        "має",
+        "leopard",
+        "2a7dk",
+        "більше",
+        "танки",
+        "купувати",
+        "буде",
+        "але",
+        "достатньо",
+        "просто",
+        "придбати",
+        "бпла",
+        "щоб",
+        "врахувати",
+        "досвід",
+        "зсу"
+      ],
+      "ents": [
+        "leopard",
+        "a7dk",
+        "бпла",
+        "зсу"
+      ],
+      "title": "Дания имеет 44 Leopard 2A7DK и больше танки покупать не будет, но достаточно ли просто приобрести БПЛА, чтобы учесть опыт ВСУ",
+      "link": "https://defence-ua.com/army_and_war/danija_maje_44_leopard_2a7dk_i_bilshe_tanki_kupuvati_ne_bude_ale_chi_dostatno_prosto_pridbati_bpla_schob_vrahuvati_dosvid_zsu-24977.html",
+      "msg_id": 163,
+      "score": 11.87,
+      "cat": "Закупки и тендеры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defense Express"
+      ],
+      "sum": "Когда Дания купила свои Leopard 2, было ли известно о планах получить новые танки и способны ли дроны сами по себе дать рост боевых возможностей армии.",
+      "tags": "#ЗакупкиИТендеры #ВоенныеТехнологии #Украина #Закупки"
+    },
+    {
+      "t": 1796847609,
+      "tokens": [
+        "герасимов",
+        "армия",
+        "россии",
+        "взяла",
+        "под",
+        "контроль",
+        "орехов",
+        "запорожской",
+        "области",
+        "территории",
+        "запорожья"
+      ],
+      "ents": [
+        "россии",
+        "орехов",
+        "запорожской",
+        "запорожья"
+      ],
+      "title": "Герасимов: армия России взяла под контроль 85% территории Запорожья",
+      "link": "https://www.kommersant.ru/doc/9167028",
+      "msg_id": 164,
+      "score": 11.5,
+      "cat": "Заявления",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Ведомости",
+        "Коммерсантъ"
+      ],
+      "sum": "Президент России Владимир Путин провел встречу с начальником Генштаба ВС РФ Валерием Герасимовым. Тот доложил главе государства об установлении контроля над 85% территории Запорожской области.",
+      "tags": "#Заявления #ВоенныеТехнологии #Россия"
+    },
+    {
+      "t": 1796848558,
+      "tokens": [
+        "госсекретарь",
+        "сша",
+        "заявил",
+        "нехватке",
+        "ракет",
+        "перехватчиков",
+        "для",
+        "киева"
+      ],
+      "ents": [
+        "сша",
+        "киева"
+      ],
+      "title": "Госсекретарь США заявил о нехватке ракет-перехватчиков для Киева",
+      "link": "https://www.interfax.ru/world/1134547",
+      "msg_id": 165,
+      "score": 11.93,
+      "cat": "Закупки и тендеры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Интерфакс"
+      ],
+      "sum": "Ракеты-перехватчики американского производства востребованы не только на Украине, поэтому их поставки Киеву не всегда физически возможны, заявил государственный секретарь США Марко Рубио на пресс-конференции в Вашингтоне.\"То, о чем просит Украина, - просят…",
+      "tags": "#ЗакупкиИТендеры #ВоенныеТехнологии #Украина #Закупки"
+    },
+    {
+      "t": 1796849509,
+      "tokens": [
+        "південь",
+        "спростувало",
+        "заяви",
+        "генштабу",
+        "про",
+        "просування",
+        "окупантів",
+        "запоріжжя"
+      ],
+      "ents": [
+        "південь",
+        "генштабу",
+        "запоріжжя"
+      ],
+      "title": "УВ \"Юг\" опровергло заявления Генштаба РФ о продвижении оккупантов в Запорожье",
+      "link": "https://interfax.com.ua/news/general/1249859.html",
+      "msg_id": 166,
+      "score": 11.44,
+      "cat": "Заявления",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Интерфакс-Украина"
+      ],
+      "sum": "Группировка войск \"Юг\" опровергла заявления начальника Генерального штаба РФ Валерия Герасимова о якобы продвижении российских войск в Запорожье.",
+      "tags": "#Заявления #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796850319,
+      "tokens": [
+        "военная",
+        "операция",
+        "украине",
+        "онлайн"
+      ],
+      "ents": [
+        "украине",
+        "онлайн"
+      ],
+      "title": "Военная операция на Украине. Онлайн",
+      "link": "https://www.rbc.ru/textonlines/18/04/2025/6216fb4d9a79474dc80e8821",
+      "msg_id": 167,
+      "score": 11.96,
+      "cat": "Оборона",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "ТАСС",
+        "РБК"
+      ],
+      "sum": "Президент России Владимир Путин 24 февраля 2022 года объявил о начале спецоперации по «демилитаризации» и «денацификации» Украины.",
+      "tags": "#Оборона #ВоенныеТехнологии #Россия #Украина"
+    },
+    {
+      "t": 1796851405,
+      "tokens": [
+        "сержант",
+        "дударев",
+        "сбил",
+        "дрон",
+        "атаковавший",
+        "группу",
+        "подвоза",
+        "боеприпасов",
+        "гвардии",
+        "уничтожил",
+        "fpv",
+        "всу",
+        "защитил",
+        "снабжения"
+      ],
+      "ents": [
+        "дударев",
+        "fpv",
+        "всу"
+      ],
+      "title": "Гвардии сержант Дударев уничтожил FPV-дрон ВСУ и защитил группу снабжения",
+      "link": "https://iz.ru/2216471/2026-12-10/gvardii-serzhant-dudarev-unichtozhil-fpv-dron-vsu-i-zashchitil-gruppu-snabzheniia-izi",
+      "msg_id": 168,
+      "score": 11.84,
+      "cat": "Дроны",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "ТАСС",
+        "Известия"
+      ],
+      "sum": "Гвардии сержант Иван Дударев уничтожил FPV-дрон Вооруженных сил Украины (ВСУ), атаковавший группу доставки боеприпасов для артиллерийской батареи.",
+      "tags": "#Дроны #ВоенныеТехнологии #Россия #Украина"
+    },
+    {
+      "t": 1796852349,
+      "tokens": [
+        "австрия",
+        "увеличит",
+        "срок",
+        "обязательной",
+        "военной",
+        "службы",
+        "девяти",
+        "месяцев",
+        "австрии",
+        "армии",
+        "увеличат",
+        "шести"
+      ],
+      "ents": [
+
+      ],
+      "title": "Австрия увеличит срок обязательной военной службы до девяти месяцев",
+      "link": "https://report.az/ru/drugie-strany/avstriya-uvelichit-srok-obyazatelnoj-voennoj-sluzhby-do-devyati-mesyacev",
+      "msg_id": 169,
+      "score": 11.65,
+      "cat": "Оборона",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Report.az",
+        "ERR Эстония"
+      ],
+      "sum": "Парламент Австрии одобрил увеличение срока обязательной военной службы с шести до девяти месяцев на фоне ухудшения ситуации с безопасностью в Европе и продолжающегося российско-украинского конфликта.",
+      "tags": "#Оборона #ВоенныеТехнологии #Россия #Украина"
+    },
+    {
+      "t": 1796854592,
+      "tokens": [
+        "киев",
+        "планирует",
+        "обогнать",
+        "россию",
+        "производстве",
+        "дронов",
+        "перехватить",
+        "инициативу"
+      ],
+      "ents": [
+        "россию"
+      ],
+      "title": "Киев планирует обогнать Россию в производстве дронов и перехватить инициативу",
+      "link": "https://vpk.name/news/1178670_kiev_planiruet_obognat_rossiyu_v_proizvodstve_dronov_i_perehvatit_iniciativu.html",
+      "msg_id": 170,
+      "score": 14.86,
+      "cat": "Заявления",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "ВПК.name",
+        "Военное обозрение"
+      ],
+      "sum": "Украина в следующем году планирует увеличить производство беспилотников и превзойти по объёмам выпуска и поставок дронов в войска Россию. С таким заявлением выступил украинский министр обороны Евгений Хмара в ходе пресс-конференции для представителей СМИ.",
+      "tags": "#Заявления #ВоенныеТехнологии #Россия #Украина"
+    },
+    {
+      "t": 1796855527,
+      "tokens": [
+        "вмс",
+        "сша",
+        "япония",
+        "заказали",
+        "lockheed",
+        "martin",
+        "сонары",
+        "млн",
+        "долларов"
+      ],
+      "ents": [
+        "сша",
+        "япония",
+        "lockheed",
+        "martin"
+      ],
+      "title": "ВМС США и Япония заказали у Lockheed Martin сонары на 40,8 млн долларов",
+      "link": "https://vpk.name/news/1178523_vms_ssha_i_yaponiya_zakazali_u_lockheed_martin_sonary_na_408_mln_dollarov.html",
+      "msg_id": 171,
+      "score": 12.23,
+      "cat": "Закупки и тендеры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "ВПК.name"
+      ],
+      "sum": "The Defence Blog: Lockheed Martin получила заказ ВМС США на 40,8 млн долларов Компания Lockheed Martin получила контракт ВМС США на 40,8 млн долларов на выпуск буксируемых гидроакустических антенн TB-37A, часть суммы по программе иностранных военных продаж…",
+      "tags": "#ЗакупкиИТендеры #ВоенныеТехнологии #Закупки"
+    },
+    {
+      "t": 1796858922,
+      "tokens": [
+        "эстонии",
+        "предупредили",
+        "что",
+        "страны",
+        "нато",
+        "выдержат",
+        "российские",
+        "авиаудары",
+        "лишь",
+        "неделю",
+        "financial",
+        "times",
+        "великобритания"
+      ],
+      "ents": [
+        "нато",
+        "financial",
+        "times",
+        "великобритания"
+      ],
+      "title": "В Эстонии предупредили, что страны НАТО выдержат российские авиаудары лишь неделю (Financial Times, Великобритания)",
+      "link": "https://vpk.name/news/1178470_v_estonii_predupredili_chto_strany_nato_vyderzhat_rossiiskie_aviaudary_lish_nedelyu_financial_times_velikobritaniya.html",
+      "msg_id": 172,
+      "score": 11.76,
+      "cat": "Закупки и тендеры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "ВПК.name"
+      ],
+      "sum": "FT: Эстония призвала НАТО искать дешевые средства борьбы с беспилотниками В Европе все чаще говорят о российской угрозе, но признают, что защититься от массированных атак будет непросто, пишет FT.",
+      "tags": "#ЗакупкиИТендеры #ВоенныеТехнологии #Россия #Закупки"
+    },
+    {
+      "t": 1796860380,
+      "tokens": [
+        "японии",
+        "спустили",
+        "воду",
+        "прототип",
+        "вспомогательного",
+        "многоцелевого",
+        "безэкипажного",
+        "катера"
+      ],
+      "ents": [
+
+      ],
+      "title": "В Японии спустили на воду прототип вспомогательного многоцелевого безэкипажного катера",
+      "link": "https://vpk.name/news/1178654_v_yaponii_spustili_na_vodu_prototip_vspomogatelnogo_mnogocelevogo_bezekipazhnogo_katera.html",
+      "msg_id": 173,
+      "score": 11.56,
+      "cat": "Закупки и тендеры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "ВПК.name"
+      ],
+      "sum": "В среду, 9 декабря, на верфи Mirai Shipbuilding в городе Кесеннума (префектура Мияги) спустили на воду прототип вспомогательного многоцелевого безэкипажного судна, предназначенного для ВМС Японии.",
+      "tags": "#ЗакупкиИТендеры #ВоенныеТехнологии #ВМС #Закупки"
+    },
+    {
+      "t": 1796861312,
+      "tokens": [
+        "неизвестный",
+        "компьютерный",
+        "вирус",
+        "похитил",
+        "данные",
+        "сотен",
+        "военных",
+        "всу"
+      ],
+      "ents": [
+        "всу"
+      ],
+      "title": "Неизвестный компьютерный вирус похитил данные сотен военных ВСУ",
+      "link": "https://tvzvezda.ru/news/20261210254-0X8Nk.html",
+      "msg_id": 174,
+      "score": 11.43,
+      "cat": "Заявления",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Звезда"
+      ],
+      "sum": "С компьютеров сотен украинских боевиков были похищены конфиденциальные данные. Это произошло из-за массового скачивания вредоносного ПО.",
+      "tags": "#Заявления #ВоенныеТехнологии #Украина"
+    },
+    {
+      "t": 1796862241,
+      "tokens": [
+        "elbit",
+        "systems",
+        "получила",
+        "заказы",
+        "поставку",
+        "тактических",
+        "радиостанций",
+        "инозаказчикам"
+      ],
+      "ents": [
+
+      ],
+      "title": "Elbit Systems получила заказы на поставку тактических радиостанций инозаказчикам",
+      "link": "https://vpk.name/news/1178606_elbit_systems_poluchila_zakazy_na_postavku_takticheskih_radiostancii_inozakazchikam.html",
+      "msg_id": 175,
+      "score": 11.3,
+      "cat": "Закупки и тендеры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "ВПК.name"
+      ],
+      "sum": "Компания Elbit Systems Ltd. 8 декабря объявила о подписании контрактов на общую сумму около 150 млн. долл.в, предусматривающих поставку современных решений в области тактической связи неназванному зарубежному заказчику.",
+      "tags": "#ЗакупкиИТендеры #ВоенныеТехнологии #Закупки"
+    },
+    {
+      "t": 1796869816,
+      "tokens": [
+        "hercules",
+        "остаётся",
+        "строю",
+        "почему",
+        "американская",
+        "армия",
+        "отказалась",
+        "новой",
+        "брэм"
+      ],
+      "ents": [
+        "почему",
+        "брэм"
+      ],
+      "title": "Hercules остаётся в строю. Почему американская армия отказалась от новой БРЭМ",
+      "link": "https://topwar.ru/294610-hercules-ostaetsja-v-stroju-pochemu-amerikanskaja-armija-otkazalas-ot-novoj-brjem.html",
+      "msg_id": 176,
+      "score": 12.16,
+      "cat": "Закупки и тендеры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Военное обозрение"
+      ],
+      "sum": "M88A3 проектировали, чтобы одна машина могла эвакуировать танк массой до 80 американских коротких тонн. Армия США закрыла программу и продолжила закупать и восстанавливать M88A2. Что это даст ремонтным частям и сколько стоит вернуть Hercules в строй?",
+      "tags": "#ЗакупкиИТендеры #ВоенныеТехнологии #Закупки"
+    },
+    {
+      "t": 1796876749,
+      "tokens": [
+        "нетаньяху",
+        "потребовали",
+        "освободить",
+        "свой",
+        "кабинет",
+        "уже",
+        "сегодня"
+      ],
+      "ents": [
+        "нетаньяху"
+      ],
+      "title": "От Нетаньяху потребовали освободить свой кабинет уже сегодня",
+      "link": "https://topwar.ru/294962-ot-netanjahu-potrebovali-osvobodit-svoj-kabinet-uzhe-segodnja.html",
+      "msg_id": 178,
+      "score": 12.11,
+      "cat": "Заявления",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Военное обозрение"
+      ],
+      "sum": "Его вероятный сменщик точно не относится к «голубям мира», как и сам Нетаньяху",
+      "tags": "#Заявления #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796881958,
+      "tokens": [
+        "беспилотник",
+        "атаковал",
+        "вертолет",
+        "президента",
+        "колумбии",
+        "дрон",
+        "вертолёт",
+        "есть",
+        "погибшие",
+        "неизвестный",
+        "попытался",
+        "атаковать"
+      ],
+      "ents": [
+        "колумбии"
+      ],
+      "title": "Неизвестный дрон попытался атаковать вертолет президента Колумбии",
+      "link": "https://tvzvezda.ru/news/20261210453-dgVu2.html",
+      "msg_id": 179,
+      "score": 15.82,
+      "cat": "Дроны",
+      "sources": 3,
+      "breaking": false,
+      "srcs": [
+        "Ведомости",
+        "Военное обозрение",
+        "Звезда"
+      ],
+      "sum": "Президент Колумбии Абелардо де ла Эсприэлья, предположительно, подвергся нападению со стороны неизвестных боевиков. Нападающие совершили покушение с использованием дрона. Об этом он сам рассказал в видеообращении, опубликованном на его странице в соцсети X.",
+      "tags": "#Дроны #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796887109,
+      "tokens": [
+        "президент",
+        "колумбии",
+        "заявил",
+        "попытке",
+        "покушения",
+        "его",
+        "жизнь",
+        "помощью",
+        "бпла",
+        "него",
+        "сообщил",
+        "покушении"
+      ],
+      "ents": [
+        "колумбии",
+        "бпла"
+      ],
+      "title": "Президент Колумбии заявил о попытке покушения на его жизнь с помощью БПЛА",
+      "link": "https://belta.by/world/view/prezident-kolumbii-zajavil-o-popytke-pokushenija-na-ego-zhizn-s-pomoschjju-bpla-814814-2026/",
+      "msg_id": 180,
+      "score": 14.76,
+      "cat": "Дроны",
+      "sources": 3,
+      "breaking": false,
+      "srcs": [
+        "БелТА",
+        "Sputnik Казахстан",
+        "Коммерсантъ"
+      ],
+      "sum": "По словам президента, за терактом, вероятнее всего, стоит вооруженная группировка \"Западный блок имени командующего Хакобо Аренаса\", созданная бывшими членами распущенной повстанческой организации \"Революционные вооруженные силы Колумбии\".",
+      "tags": "#Дроны #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796889115,
+      "tokens": [
+        "германия",
+        "заказала",
+        "около",
+        "400",
+        "ракет",
+        "patriot",
+        "киеву",
+        "достанется",
+        "только",
+        "часть",
+        "последний",
+        "момент",
+        "них",
+        "украине"
+      ],
+      "ents": [
+        "patriot",
+        "киеву",
+        "украине"
+      ],
+      "title": "Германия в последний момент заказала 400 ракет Patriot, часть из них достанется Украине",
+      "link": "https://www.rbc.ua/ukr/news/nimechchina-ostanniy-moment-zamovila-400-1796852227.html",
+      "msg_id": 181,
+      "score": 15.69,
+      "cat": "Закупки и тендеры",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Военное обозрение",
+        "РБК-Украина"
+      ],
+      "sum": "Бюджетный комитет Бундестага согласовал заказы около 400 ракет для систем Patriot на 2,4 млрд евро. Боеприпасы получит не только Бундесвер, но и другие партнеры НАТО и Украины.",
+      "tags": "#ЗакупкиИТендеры #ВоенныеТехнологии #Украина #Закупки"
+    },
+    {
+      "t": 1796896235,
+      "tokens": [
+        "путин",
+        "поручил",
+        "усилить",
+        "военную",
+        "составляющую",
+        "калининградской",
+        "области",
+        "оборону",
+        "для",
+        "обороны",
+        "калининграда"
+      ],
+      "ents": [
+        "калининградской",
+        "калининграда"
+      ],
+      "title": "Путин: мы усилим военную составляющую обороны Калининграда",
+      "link": "https://tvzvezda.ru/news/202612101224-mDG3G.html",
+      "msg_id": 182,
+      "score": 26.45,
+      "cat": "Заявления",
+      "sources": 6,
+      "breaking": false,
+      "srcs": [
+        "Независимая газета",
+        "Коммерсантъ",
+        "РБК",
+        "Ведомости"
+      ],
+      "sum": "Россия примет дополнительные меры для обеспечения военной безопасности Калининграда. Об этом президент Владимир Путин заявил в ходе программы «Итоги года с Владимиром Путиным» .",
+      "tags": "#Заявления #ВоенныеТехнологии #Россия #Украина"
+    },
+    {
+      "t": 1796897133,
+      "tokens": [
+        "путин",
+        "ответил",
+        "вопрос",
+        "сроках",
+        "завершения",
+        "сво",
+        "когда",
+        "закончится",
+        "военная",
+        "операция",
+        "заявил",
+        "необходимости",
+        "освобождения",
+        "днр",
+        "россия",
+        "посмотрит",
+        "что",
+        "делать",
+        "дальше",
+        "после"
+      ],
+      "ents": [
+        "сво",
+        "днр",
+        "путин",
+        "россия"
+      ],
+      "title": "Путин на вопрос о сроках СВО заявил о необходимости освобождения ДНР // Путин: Россия посмотрит, что делать дальше после освобождения ДНР",
+      "link": "https://www.kommersant.ru/doc/9167911",
+      "msg_id": 183,
+      "score": 23.48,
+      "cat": "Заявления",
+      "sources": 5,
+      "breaking": false,
+      "srcs": [
+        "Sputnik Беларусь",
+        "РБК",
+        "Коммерсантъ",
+        "Sputnik Таджикистан"
+      ],
+      "sum": "Когда вся территория Донецкой народной республики будет полностью взята под контроль, встанет вопрос, нужно ли будет продолжать СВО, заявил президент Владимир Путин на прямой линии.",
+      "tags": "#Заявления #ВоенныеТехнологии #Россия"
+    },
+    {
+      "t": 1796899102,
+      "tokens": [
+        "арсенал",
+        "тактического",
+        "ядерного",
+        "оружия",
+        "россии",
+        "разы",
+        "больше",
+        "чем",
+        "нато",
+        "путин",
+        "российский",
+        "тяо",
+        "совокупного",
+        "потенциала",
+        "всех",
+        "стран",
+        "отметил",
+        "что"
+      ],
+      "ents": [
+        "россии",
+        "нато",
+        "путин",
+        "тяо"
+      ],
+      "title": "Путин отметил, что арсенал тактического ядерного оружия РФ в разы больше потенциала стран НАТО",
+      "link": "https://www.interfax.ru/russia/1134665",
+      "msg_id": 184,
+      "score": 23.38,
+      "cat": "Заявления",
+      "sources": 5,
+      "breaking": false,
+      "srcs": [
+        "Sputnik Кыргызстан",
+        "Sputnik Беларусь",
+        "Интерфакс",
+        "РБК"
+      ],
+      "sum": "Россия располагает таким арсеналом тактического ядерного оружия, который по совокупности в разы больше потенциала всех стран НАТО, заявил президент РФ Владимир Путин в четверг.\"Российская Федерация располагает таким арсеналом ядерного оружия, тактического…",
+      "tags": "#Заявления #ВоенныеТехнологии #Россия"
+    },
+    {
+      "t": 1796901785,
+      "tokens": [
+        "возможно",
+        "сейчас",
+        "путин",
+        "преобразовании",
+        "пво",
+        "отдельный",
+        "род",
+        "войск",
+        "сказал",
+        "что",
+        "многие",
+        "считают",
+        "выделение",
+        "нецелесообразным",
+        "назвал",
+        "целесообразным",
+        "преобразование"
+      ],
+      "ents": [
+        "путин",
+        "пво"
+      ],
+      "title": "Путин сказал, что многие считают выделение ПВО в отдельный род войск нецелесообразным сейчас",
+      "link": "https://www.interfax.ru/russia/1134700",
+      "msg_id": 185,
+      "score": 26.44,
+      "cat": "Заявления",
+      "sources": 6,
+      "breaking": false,
+      "srcs": [
+        "Sputnik Беларусь",
+        "Интерфакс",
+        "Ведомости",
+        "Известия"
+      ],
+      "sum": "Президент России Владимир Путин полагает, что сегодня выделять систему противовоздушной обороны в отдельный род войск нецелесообразно.\"Что касается преобразования ПВО в отдельный род войск, это обсуждается, действительно, и не только мной, но и специалистами,…",
+      "tags": "#Заявления #ВоенныеТехнологии #Россия"
+    },
+    {
+      "t": 1796907569,
+      "tokens": [
+        "путин",
+        "россия",
+        "предлагала",
+        "поставить",
+        "ирану",
+        "свои",
+        "системы",
+        "пво",
+        "тегеран",
+        "отказался",
+        "рассказал",
+        "что",
+        "свое",
+        "время",
+        "как",
+        "иран",
+        "отказывался",
+        "покупать",
+        "россии"
+      ],
+      "ents": [
+        "россия",
+        "ирану",
+        "пво",
+        "тегеран",
+        "иран",
+        "россии"
+      ],
+      "title": "Путин рассказал, что РФ предлагала Ирану в свое время системы ПВО",
+      "link": "https://www.ng.ru/news/852683.html",
+      "msg_id": 186,
+      "score": 24.4,
+      "cat": "Закупки и тендеры",
+      "sources": 4,
+      "breaking": false,
+      "srcs": [
+        "Военное обозрение",
+        "Независимая газета",
+        "РБК",
+        "Ведомости"
+      ],
+      "sum": "Президент России Владимир Путин на «Итогах года» рассказал, что Москва в свое время предлагала Тегерану свои системы ПВО, но Иран на тот момент посчитал нецелесообразным их приобретение.",
+      "tags": "#ЗакупкиИТендеры #ВоенныеТехнологии #Россия #Закупки"
+    },
+    {
+      "t": 1796913042,
+      "tokens": [
+        "reuters",
+        "погибшие",
+        "сарове",
+        "ученые",
+        "работали",
+        "над",
+        "экспериментальными",
+        "системами",
+        "для",
+        "минобороны",
+        "ядерном",
+        "центре",
+        "погибли",
+        "разработчики",
+        "систем"
+      ],
+      "ents": [
+        "сарове",
+        "минобороны",
+        "reuters"
+      ],
+      "title": "Reuters: погибшие в Сарове ученые работали над экспериментальными системами для Минобороны РФ",
+      "link": "https://rus.err.ee/1610220769/reuters-pogibshie-v-sarove-uchenye-rabotali-nad-jeksperimentalnymi-sistemami-dlja-minoborony-rf",
+      "msg_id": 188,
+      "score": 17.67,
+      "cat": "Закупки и тендеры",
+      "sources": 3,
+      "breaking": false,
+      "srcs": [
+        "ERR Эстония",
+        "Delfi Латвия",
+        "РБК-Украина"
+      ],
+      "sum": "Сотрудники Российского федерального ядерного центра в Сарове, погибшие в результате взрыва 3 декабря, с 2022 года занимались разработкой экспериментальных систем для Минобороны РФ.",
+      "tags": "#ЗакупкиИТендеры #ВоенныеТехнологии #Россия #Закупки"
+    },
+    {
+      "t": 1796913986,
+      "tokens": [
+        "путин",
+        "главной",
+        "задачей",
+        "сво",
+        "остается",
+        "полное",
+        "освобождение",
+        "днр",
+        "назвал"
+      ],
+      "ents": [
+        "главной",
+        "сво",
+        "днр",
+        "путин"
+      ],
+      "title": "Путин назвал полное освобождение ДНР главной задачей СВО",
+      "link": "https://www.kommersant.ru/doc/9167884",
+      "msg_id": 189,
+      "score": 14.97,
+      "cat": "Заявления",
+      "sources": 3,
+      "breaking": false,
+      "srcs": [
+        "Sputnik Узбекистан",
+        "Sputnik Кыргызстан",
+        "Коммерсантъ"
+      ],
+      "sum": "Президент России Владимир Путин на прямой линии заявил, что взятие под контроль всей территории Донецкой народной республики — главная задача специальной военной операции.",
+      "tags": "#Заявления #ВоенныеТехнологии #Россия"
+    },
+    {
+      "t": 1796914927,
+      "tokens": [
+        "каже",
+        "іран",
+        "неї",
+        "начебто",
+        "купив",
+        "вживаних",
+        "перші",
+        "них",
+        "уже",
+        "літають",
+        "там",
+        "так"
+      ],
+      "ents": [
+        "іран"
+      ],
+      "title": "РФ говорит, что Иран у нее вроде бы купил 12 подержанных Су-30, и первые из них уже летают, что там не так",
+      "link": "https://defence-ua.com/people_and_company/rf_kazhe_scho_iran_v_neji_nachebto_kupiv_12_vzhivanih_su_30_i_pershi_z_nih_uzhe_litajut_scho_tam_ne_tak-24984.html",
+      "msg_id": 190,
+      "score": 12.69,
+      "cat": "Закупки и тендеры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defense Express"
+      ],
+      "sum": "Неужели российский ВПК смог поставить рекорд и передать первые Су-30 уже через 3 месяца после заказа, имеем ли здесь дело с довольно специфическим \"вбросом\"",
+      "tags": "#ЗакупкиИТендеры #ВоенныеТехнологии #Закупки"
+    },
+    {
+      "t": 1796915863,
+      "tokens": [
+        "путин",
+        "необходимости",
+        "призывать",
+        "женщин",
+        "военную",
+        "службу",
+        "нет",
+        "россии",
+        "отличие",
+        "украины"
+      ],
+      "ents": [
+        "украины",
+        "путин"
+      ],
+      "title": "Путин: необходимости призывать женщин на военную службу нет",
+      "link": "https://www.kommersant.ru/doc/9168051",
+      "msg_id": 191,
+      "score": 12.48,
+      "cat": "Заявления",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Коммерсантъ",
+        "Sputnik Кыргызстан"
+      ],
+      "sum": "В России нет ограничений для призыва женщин на военную службу, однако и необходимости в этом нет. Об этом во время Прямой линии заявил президент Владимир Путин.",
+      "tags": "#Заявления #ВоенныеТехнологии #Россия"
+    },
+    {
+      "t": 1796916812,
+      "tokens": [
+        "британский",
+        "экс",
+        "командующий",
+        "израиль",
+        "приносит",
+        "сша",
+        "триллион",
+        "долларов",
+        "год"
+      ],
+      "ents": [
+        "израиль",
+        "сша"
+      ],
+      "title": "Британский экс-командующий: Израиль приносит США триллион долларов в год",
+      "link": "https://topwar.ru/295013-britanskij-jeks-komandujuschij-izrail-prinosit-ssha-trillion-dollarov-v-god.html",
+      "msg_id": 192,
+      "score": 12.36,
+      "cat": "Заявления",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Военное обозрение"
+      ],
+      "sum": "Высказался сегодня по поводу Израиля и Дональд Трамп",
+      "tags": "#Заявления #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796917753,
+      "tokens": [
+        "трамп",
+        "объяснил",
+        "почему",
+        "сша",
+        "выгоден",
+        "вывод",
+        "войск",
+        "европы",
+        "американских",
+        "укрепит",
+        "безопасность",
+        "сокращение",
+        "рубежом",
+        "повысит"
+      ],
+      "ents": [
+        "сша",
+        "европы",
+        "трамп"
+      ],
+      "title": "Сокращение американских войск за рубежом повысит безопасность США - Трамп",
+      "link": "https://belta.by/world/view/sokraschenie-amerikanskih-vojsk-za-rubezhom-povysit-bezopasnost-ssha-tramp-814941-2026/",
+      "msg_id": 193,
+      "score": 20.42,
+      "cat": "Заявления",
+      "sources": 4,
+      "breaking": false,
+      "srcs": [
+        "РБК",
+        "Ведомости",
+        "БелТА",
+        "Sputnik Беларусь"
+      ],
+      "sum": "\"Во многом это может укрепить нашу безопасность. Это защита нашей страны. У нас есть войска по всему миру, и во многих случаях эти страны (в которых находятся войска США. - Прим.",
+      "tags": "#Заявления #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796918689,
+      "tokens": [
+        "bae",
+        "systems",
+        "deliver",
+        "dual",
+        "mode",
+        "apkws",
+        "counter",
+        "drone",
+        "rockets",
+        "receives",
+        "second",
+        "air",
+        "force",
+        "order",
+        "germany",
+        "revives",
+        "army",
+        "defense",
+        "threat"
+      ],
+      "ents": [
+        "deliver",
+        "dual",
+        "mode",
+        "apkws",
+        "counter",
+        "drone",
+        "rockets",
+        "revives",
+        "threat"
+      ],
+      "title": "BAE Systems поставит двухрежимные ракеты APKWS для борьбы с дронами",
+      "link": "https://theaviationist.com/2026/12/09/bae-systems-dual-mode-apkws-counter-drone-rockets/",
+      "msg_id": 194,
+      "score": 12.0,
+      "cat": "Закупки и тендеры",
+      "sources": 3,
+      "breaking": false,
+      "srcs": [
+        "The Aviationist",
+        "Airforce Technology",
+        "The War Zone"
+      ],
+      "sum": "ВВС США заказали прототипы нового варианта APKWS, сочетающего лазерное и инфракрасное наведение, предназначенного для обеспечения более высокой скорострельности и сокращения времени лазерного наведения. BAE Systems получила второй заказ на поставку из США.",
+      "tags": "#ЗакупкиИТендеры #ВоенныеТехнологии #Дроны #Закупки"
+    },
+    {
+      "t": 1796919631,
+      "tokens": [
+        "трамп",
+        "допустил",
+        "укрепление",
+        "безопасности",
+        "сша",
+        "при",
+        "выводе",
+        "войск",
+        "других",
+        "стран",
+        "вероятном",
+        "шатдауне",
+        "нет",
+        "никакого",
+        "смысла",
+        "поддерживать",
+        "оборону",
+        "рубио"
+      ],
+      "ents": [
+        "сша",
+        "рубио"
+      ],
+      "title": "Трамп допустил укрепление безопасности США при выводе войск из других стран",
+      "link": "https://iz.ru/2217217/tramp-zaiavil-ob-ukreplenii-bezopasnosti-ssha-pri-vyvode-voisk-iz-drugikh-stran-izi",
+      "msg_id": 195,
+      "score": 13.89,
+      "cat": "Заявления",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Известия",
+        "Независимая газета"
+      ],
+      "sum": "Сокращение американского военного присутствия за рубежом во многом укрепило бы безопасность США . Об этом 10 декабря заявил американский лидер Дональд Трамп . «Во многих случаях это, наоборот, ее (национальную безопасность США.",
+      "tags": "#Заявления #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796920577,
+      "tokens": [
+        "украина",
+        "утвердила",
+        "бюджет",
+        "рекордными",
+        "расходами",
+        "оборону",
+        "верховная",
+        "рада",
+        "приняла",
+        "украины",
+        "2027",
+        "год",
+        "108",
+        "млрд"
+      ],
+      "ents": [
+        "рада",
+        "украины"
+      ],
+      "title": "Украина утвердила бюджет с рекордными расходами на оборону",
+      "link": "https://www.rbc.ru/politics/10/12/2026/6b1acab6e902d8930c91a992",
+      "msg_id": 196,
+      "score": 11.75,
+      "cat": "Оборона",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "РБК",
+        "Report.az"
+      ],
+      "sum": "Расходы Киева на оборону в 2027 году достигнут рекордных 43,5% ВВП, или $108,5 млрд. По сравнению с текщим годом они вырастут почти на 13%. Премьер Корецкий назвал принятый документ бюджетом воюющей страны",
+      "tags": "#Оборона #ВоенныеТехнологии #Украина"
+    },
+    {
+      "t": 1796921513,
+      "tokens": [
+        "число",
+        "жертв",
+        "ракетной",
+        "атаки",
+        "таганрог",
+        "возросло",
+        "всу",
+        "выросло"
+      ],
+      "ents": [
+        "таганрог",
+        "всу"
+      ],
+      "title": "Число жертв ракетной атаки ВСУ на Таганрог выросло до 14",
+      "link": "https://www.rbc.ru/politics/10/12/2026/6b1ad0763b517e48943ef74d",
+      "msg_id": 197,
+      "score": 11.94,
+      "cat": "Ракеты и ПВО",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Sputnik Беларусь",
+        "РБК"
+      ],
+      "sum": "Глава Ростовской области сообщил, что в настоящий момент на лечении остаются 69 человек. При этом состояние 9 пациентов врачи оценивают как тяжелое. Судьба еще 9 человек остается неизвестной",
+      "tags": "#РакетыИПВО #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796922459,
+      "tokens": [
+        "израиле",
+        "намерены",
+        "ослабить",
+        "военный",
+        "политический",
+        "потенциал",
+        "хамас"
+      ],
+      "ents": [
+        "хамас"
+      ],
+      "title": "В Израиле намерены ослабить военный и политический потенциал ХАМАС",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28405635",
+      "msg_id": 199,
+      "score": 11.03,
+      "cat": "Заявления",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "ТАСС"
+      ],
+      "sum": "Лидер партии \"Яшар\" Гади Айзенкот отметил, что еврейское государство привержено мирному плану из 20 пунктов для сектора Газа американского лидера Дональда Трампа",
+      "tags": "#Заявления #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796923404,
+      "tokens": [
+        "евросоюзе",
+        "согласовали",
+        "правила",
+        "военного",
+        "шенгена",
+        "депутаты",
+        "европарламента",
+        "новые"
+      ],
+      "ents": [
+        "шенгена",
+        "европарламента"
+      ],
+      "title": "В Евросоюзе согласовали правила \"военного Шенгена\"",
+      "link": "https://belta.by/world/view/v-evrosojuze-soglasovali-pravila-voennogo-shengena-814959-2026/",
+      "msg_id": 200,
+      "score": 11.85,
+      "cat": "Оборона",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "БелТА",
+        "Sputnik Беларусь"
+      ],
+      "sum": "Новые правила военной мобильности приняты, чтобы значительно ускорить и упростить способность вооруженных сил стран ЕС перемещать войска, военную технику, товары и оборудование по территории Евросоюза и через его внешние границы.",
+      "tags": "#Оборона #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796924342,
+      "tokens": [
+        "трамп",
+        "заверил",
+        "что",
+        "иран",
+        "никогда",
+        "получит",
+        "ядерное",
+        "оружие"
+      ],
+      "ents": [
+        "иран"
+      ],
+      "title": "Трамп заверил, что Иран никогда не получит ядерное оружие",
+      "link": "https://www.interfax.ru/world/1134812",
+      "msg_id": 201,
+      "score": 10.6,
+      "cat": "Заявления",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Интерфакс"
+      ],
+      "sum": "Президент США Дональд Трамп заявил, что доволен ходом событий в иранском конфликте.\"В выпусках новостей не любят говорить об этом, но у нас дела идут очень хорошо в Иране, потому что Иран никогда не получит доступа к ядерному оружию\", - сказал он на церемонии…",
+      "tags": "#Заявления #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796925289,
+      "tokens": [
+        "иностранные",
+        "хакеры",
+        "взломали",
+        "системы",
+        "киберкомандования",
+        "вооруженных",
+        "сил",
+        "сша",
+        "сми",
+        "nbc",
+        "атаковали",
+        "киберкомандование"
+      ],
+      "ents": [
+        "вооруженных",
+        "сша",
+        "сми"
+      ],
+      "title": "Иностранные хакеры взломали системы киберкомандования Вооруженных сил США - СМИ ",
+      "link": "https://belta.by/world/view/inostrannye-hakery-vzlomali-sistemy-kiberkomandovanija-vooruzhennyh-sil-ssha-smi-814967-2026/",
+      "msg_id": 202,
+      "score": 11.95,
+      "cat": "Кибер и РЭБ",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "БелТА",
+        "Коммерсантъ"
+      ],
+      "sum": "\"Киберкомандование ВС США недавно подверглось хакерской атаке со стороны иностранного противника, что стало очередным взломом систем федеральных ведомств США за последние недели\", - говорится в публикации телеканала.",
+      "tags": "#КиберИРЭБ #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796926239,
+      "tokens": [
+        "зеленский",
+        "украина",
+        "поразила",
+        "завод",
+        "производству",
+        "деталей",
+        "для",
+        "ракет",
+        "искандер"
+      ],
+      "ents": [
+        "украина",
+        "искандер"
+      ],
+      "title": "Зеленский: Украина поразила завод РФ по производству деталей для ракет \"Искандер\"",
+      "link": "https://report.az/ru/drugie-strany/zelenskij-ukraina-porazila-zavod-rf-po-proizvodstvu-detalej-dlya-raket-iskander",
+      "msg_id": 203,
+      "score": 10.23,
+      "cat": "Заявления",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Report.az"
+      ],
+      "sum": "Украинские военные нанесли удары по одному из ключевых российских заводов, производящих заряды для двигателей баллистических ракет \"Искандер\".",
+      "tags": "#Заявления #ВоенныеТехнологии #Россия #Украина"
+    },
+    {
+      "t": 1796927179,
+      "tokens": [
+        "air",
+        "force",
+        "restricts",
+        "software",
+        "delivery",
+        "platform",
+        "discovering",
+        "chinese",
+        "code",
+        "sources",
+        "say"
+      ],
+      "ents": [
+        "chinese"
+      ],
+      "title": "Источники сообщают, что ВВС США ограничивают платформу доставки программного обеспечения после обнаружения китайского кода",
+      "link": "https://www.c4isrnet.com/electronic-warfare/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/",
+      "msg_id": 204,
+      "score": 11.98,
+      "cat": "Закупки и тендеры",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "C4ISRNET",
+        "Defense News"
+      ],
+      "sum": "Это второй раз за два месяца, когда ВВС вынуждены ограничивать доступ к крупной ИТ-программе из-за проблем с кибербезопасностью.",
+      "tags": "#ЗакупкиИТендеры #ВоенныеТехнологии #Закупки"
+    },
+    {
+      "t": 1796928119,
+      "tokens": [
+        "япония",
+        "разместила",
+        "ракетные",
+        "комплексы",
+        "острове",
+        "хоккайдо",
+        "тип",
+        "гиперзвуковые",
+        "ракеты",
+        "близ",
+        "курил"
+      ],
+      "ents": [
+        "хоккайдо",
+        "тип",
+        "курил"
+      ],
+      "title": "Япония разместила ракетные комплексы «Тип-25» на Хоккайдо",
+      "link": "https://www.kommersant.ru/doc/9168460",
+      "msg_id": 205,
+      "score": 14.91,
+      "cat": "Ракеты и ПВО",
+      "sources": 3,
+      "breaking": false,
+      "srcs": [
+        "Sputnik Беларусь",
+        "Коммерсантъ",
+        "РБК"
+      ],
+      "sum": "",
+      "tags": "#РакетыИПВО #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796929064,
+      "tokens": [
+        "тасс",
+        "силовики",
+        "вычислили",
+        "поставщиков",
+        "дронов",
+        "всу",
+        "для",
+        "ударов",
+        "приграничью"
+      ],
+      "ents": [
+        "всу"
+      ],
+      "title": "ТАСС: силовики РФ вычислили поставщиков дронов ВСУ для ударов по приграничью",
+      "link": "https://tass.ru/armiya-i-opk/28405925",
+      "msg_id": 206,
+      "score": 11.77,
+      "cat": "Закупки и тендеры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "ТАСС"
+      ],
+      "sum": "Одной из передовых организаций по закупке FPV-дронов для подразделений ВСУ в Черниговской области является фонд \"Волонтеры Пивнич\"",
+      "tags": "#ЗакупкиИТендеры #ВоенныеТехнологии #Закупки"
+    },
+    {
+      "t": 1796930001,
+      "tokens": [
+        "макрон",
+        "сообщил",
+        "проведении",
+        "декабря",
+        "встречи",
+        "интересах",
+        "пво",
+        "украины"
+      ],
+      "ents": [
+        "пво",
+        "украины"
+      ],
+      "title": "Макрон сообщил о проведении 16 декабря встречи в интересах ПВО Украины",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28405989",
+      "msg_id": 207,
+      "score": 11.46,
+      "cat": "Заявления",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "ТАСС"
+      ],
+      "sum": "Президент Франции также заявил, что провел переговоры с Владимиром Зеленским, в ходе которых заверил его в продолжении поддержки со стороны республики в конфликте с Россией",
+      "tags": "#Заявления #ВоенныеТехнологии #Россия #Украина"
+    },
+    {
+      "t": 1796930938,
+      "tokens": [
+        "новак",
+        "назвал",
+        "главное",
+        "испытание",
+        "для",
+        "опек",
+        "лет"
+      ],
+      "ents": [
+        "опек"
+      ],
+      "title": "Новак назвал главное испытание для ОПЕК+ за 10 лет",
+      "link": "https://tass.ru/ekonomika/28405871",
+      "msg_id": 208,
+      "score": 10.77,
+      "cat": "Учения и испытания",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "ТАСС"
+      ],
+      "sum": "Речь идет о пандемии коронавируса",
+      "tags": "#УченияИИспытания #ВоенныеТехнологии #Испытания"
+    },
+    {
+      "t": 1796931882,
+      "tokens": [
+        "anduril",
+        "picked",
+        "build",
+        "apache",
+        "loyal",
+        "wingman",
+        "drones",
+        "selects",
+        "drone",
+        "project"
+      ],
+      "ents": [
+        "apache",
+        "anduril"
+      ],
+      "title": "Компания Anduril UK выбрана для создания верных ведомых дронов Apache",
+      "link": "https://ukdefencejournal.org.uk/anduril-uk-picked-to-build-apache-loyal-wingman-drones/",
+      "msg_id": 209,
+      "score": 11.96,
+      "cat": "Закупки и тендеры",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "UK Defence Journal",
+        "Breaking Defense"
+      ],
+      "sum": "Компания Anduril UK выиграла контракт Project NYX стоимостью 27 миллионов фунтов стерлингов на создание автономных дронов, которые будут летать впереди Апачей британской армии, и их возможности должны быть введены в эксплуатацию в 2030 году. Должность, которую Anduril UK выбрала для создания верных ведомых дронов Apache, впервые появилась в UK Defense Journal.",
+      "tags": "#ЗакупкиИТендеры #ВоенныеТехнологии #Дроны #Закупки"
+    },
+    {
+      "t": 1796932819,
+      "tokens": [
+        "польше",
+        "провели",
+        "первые",
+        "испытания",
+        "системы",
+        "пво",
+        "san"
+      ],
+      "ents": [
+        "пво",
+        "san"
+      ],
+      "title": "В Польше провели первые испытания системы ПВО SAN",
+      "link": "https://report.az/ru/drugie-strany/v-polshe-proveli-pervye-ispytaniya-sistemy-pvo-san",
+      "msg_id": 210,
+      "score": 11.41,
+      "cat": "Учения и испытания",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Report.az"
+      ],
+      "sum": "На центральном полигоне ВВС Польши в Устке состоялись первые испытания отдельных компонентов польской системы противовоздушной обороны SAN с применением боевых средств поражения.",
+      "tags": "#УченияИИспытания #ВоенныеТехнологии #Испытания"
+    },
+    {
+      "t": 1796933759,
+      "tokens": [
+        "турнир",
+        "новогодний",
+        "драйв",
+        "pinco",
+        "казино",
+        "250",
+        "000",
+        "главной",
+        "зимней",
+        "гонке"
+      ],
+      "ents": [
+        "новогодний",
+        "pinco"
+      ],
+      "title": "Турнир Новогодний драйв в PINCO казино: 250 000 000 ₽ в главной зимней гонке",
+      "link": "https://vpk.name/news/1178731_turnir_novogodnii_draiv_v_pinco_kazino_250_000_000__v_glavnoi_zimnei_gonke.html",
+      "msg_id": 211,
+      "score": 10.0,
+      "cat": "Закупки и тендеры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "ВПК.name"
+      ],
+      "sum": "Декабрь всегда летит на бешеной скорости. Не успел оглянуться — пора закупать мандарины, искать подарки и подводить итоги года.",
+      "tags": "#ЗакупкиИТендеры #ВоенныеТехнологии #Закупки"
+    },
+    {
+      "t": 1796934702,
+      "tokens": [
+        "бпла",
+        "врезался",
+        "многоэтажный",
+        "дом",
+        "брянске",
+        "центре",
+        "брянска",
+        "этажный"
+      ],
+      "ents": [
+        "брянске",
+        "брянска",
+        "бпла"
+      ],
+      "title": "БПЛА врезался в многоэтажный дом в Брянске",
+      "link": "https://www.kommersant.ru/doc/9168514",
+      "msg_id": 212,
+      "score": 11.95,
+      "cat": "Дроны",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Коммерсантъ",
+        "ТАСС"
+      ],
+      "sum": "Беспилотник врезался в 16-этажный жилой дом в центре Брянска, сообщил губернатор области Егор Ковальчук. По предварительным данным, повреждены несколько десятков квартир.",
+      "tags": "#Дроны #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796935638,
+      "tokens": [
+        "калашников",
+        "отгрузил",
+        "заказчику",
+        "боевые",
+        "пояса",
+        "зтмс"
+      ],
+      "ents": [
+        "зтмс"
+      ],
+      "title": "«Калашников» отгрузил заказчику боевые пояса ЗТМС",
+      "link": "https://vpk.name/news/1178682_kalashnikov_otgruzil_zakazchiku_boevye_poyasa_ztms.html",
+      "msg_id": 213,
+      "score": 10.0,
+      "cat": "Закупки и тендеры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "ВПК.name"
+      ],
+      "sum": "«Калашников» отгрузил заказчику партию боевых поясов из комплекта ЗТМС Научно-производственная фирма «Техинком» (концерн «Калашников») отгрузила постоянному заказчику партию боевых поясов, которые входят в комплект защитно-транспортной модульной системы…",
+      "tags": "#ЗакупкиИТендеры #ВоенныеТехнологии #Закупки #Грузия"
+    },
+    {
+      "t": 1796936576,
+      "tokens": [
+        "над",
+        "мешхедом",
+        "тегеран",
+        "мог",
+        "получить",
+        "российские",
+        "истребители",
+        "раньше",
+        "срока"
+      ],
+      "ents": [
+        "мешхедом",
+        "тегеран"
+      ],
+      "title": "Су-30 над Мешхедом: Тегеран мог получить российские истребители раньше срока",
+      "link": "https://topwar.ru/294994-su-30-nad-meshhedom-tegeran-mog-poluchit-rossijskie-istrebiteli-ranshe-sroka.html",
+      "msg_id": 214,
+      "score": 10.0,
+      "cat": "Закупки и тендеры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Военное обозрение"
+      ],
+      "sum": "Поставка 12 машин намечалась на середину 2027 года",
+      "tags": "#ЗакупкиИТендеры #ВоенныеТехнологии #Россия #Закупки"
+    },
+    {
+      "t": 1796937523,
+      "tokens": [
+        "чому",
+        "замість",
+        "знищених",
+        "миг",
+        "сирія",
+        "хоче",
+        "купити",
+        "катару",
+        "mirage",
+        "2000",
+        "потрібні",
+        "зсу",
+        "нові",
+        "літаки"
+      ],
+      "ents": [
+        "миг",
+        "сирія",
+        "катару",
+        "mirage",
+        "зсу"
+      ],
+      "title": "Почему вместо уничтоженных МиГ-29 и Су-24 Сирия хочет купить в Катаре Mirage 2000 нужны ВСУ, а не новые самолеты в РФ",
+      "link": "https://defence-ua.com/army_and_war/chomu_zamist_znischenih_mig_29_ta_su_24_sirija_hoche_kupiti_v_kataru_mirage_2000_potribni_zsu_a_ne_novi_litaki_v_rf-24981.html",
+      "msg_id": 215,
+      "score": 10.0,
+      "cat": "Закупки и тендеры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Defense Express"
+      ],
+      "sum": "Сирийцы пока имеют только восстановленные Су-22, L-39 и Мы-24, теперь при поддержке французов хотят купить \"Миражи\", как здесь россияне \"оказались за бортом\"",
+      "tags": "#ЗакупкиИТендеры #ВоенныеТехнологии #Украина #Закупки"
+    },
+    {
+      "t": 1796940015,
+      "tokens": [
+        "путин",
+        "рассвет",
+        "нарастят",
+        "2027",
+        "году",
+        "система",
+        "эффективна",
+        "уже",
+        "сейчас"
+      ],
+      "ents": [
+        "рассвет"
+      ],
+      "title": "Путин: «Рассвет» нарастят в 2027 году, но система эффективна уже сейчас",
+      "link": "https://vpk.name/news/1178943_putin_rassvet_narastyat_v_2027_godu_no_sistema_effektivna_uzhe_seichas.html",
+      "msg_id": 216,
+      "score": 15.0,
+      "cat": "Заявления",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "ВПК.name",
+        "Военное обозрение"
+      ],
+      "sum": "Владимир Путин на прямой линии 10 декабря заявил о планах существенно нарастить спутниковую группировку «Рассвет» уже в следующем году.",
+      "tags": "#Заявления #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796944759,
+      "tokens": [
+        "рубио",
+        "украина",
+        "страны",
+        "ближнего",
+        "востока",
+        "конкурируют",
+        "ракеты",
+        "перехватчики"
+      ],
+      "ents": [
+        "украина",
+        "ближнего",
+        "востока"
+      ],
+      "title": "Рубио: Украина и страны Ближнего Востока конкурируют за ракеты-перехватчики",
+      "link": "https://vpk.name/news/1178781_rubio_ukraina_i_strany_blizhnego_vostoka_konkuriruyut_za_rakety-perehvatchiki.html",
+      "msg_id": 218,
+      "score": 11.84,
+      "cat": "Закупки и тендеры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "ВПК.name"
+      ],
+      "sum": "Украина конкурирует за поставки ракет-перехватчиков со странами Ближнего Востока, которые также нуждаются в них.",
+      "tags": "#ЗакупкиИТендеры #ВоенныеТехнологии #Украина #Закупки"
+    },
+    {
+      "t": 1796948818,
+      "tokens": [
+        "собянин",
+        "сообщил",
+        "двух",
+        "сбитых",
+        "бпла",
+        "глава",
+        "ставропольского",
+        "края",
+        "падении",
+        "городах"
+      ],
+      "ents": [
+        "бпла",
+        "ставропольского"
+      ],
+      "title": "Глава Ставропольского края сообщил о падении БПЛА в двух городах",
+      "link": "https://www.kommersant.ru/doc/9167591",
+      "msg_id": 219,
+      "score": 11.37,
+      "cat": "Дроны",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "ТАСС",
+        "Коммерсантъ"
+      ],
+      "sum": "Обломки БПЛА упали в Невинномысске и Михайловске, сообщил губернатор Ставропольского края Владимир Владимиров. По предварительным данным, никто не пострадал.",
+      "tags": "#Дроны #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796961305,
+      "tokens": [
+        "мид",
+        "кндр",
+        "объявил",
+        "сша",
+        "южную",
+        "корею",
+        "целями",
+        "для",
+        "своих",
+        "ядерных",
+        "сил",
+        "подтвердила",
+        "нацеленность",
+        "своего",
+        "ядерного",
+        "оружия",
+        "назвали",
+        "потенциальными"
+      ],
+      "ents": [
+        "кндр",
+        "сша",
+        "южную",
+        "корею"
+      ],
+      "title": "КНДР подтвердила нацеленность своего ядерного оружия на Южную Корею и США",
+      "link": "https://www.kommersant.ru/doc/9168559",
+      "msg_id": 222,
+      "score": 14.74,
+      "cat": "Оборона",
+      "sources": 3,
+      "breaking": false,
+      "srcs": [
+        "Ведомости",
+        "Коммерсантъ",
+        "Sputnik Казахстан"
+      ],
+      "sum": "МИД КНДР назвал США и Южную Корею «постоянными целями» для ядерных сил Пхеньяна. Заявление стало ответом на «стремления США и Южной Кореи добиться денуклеаризации Корейского полуострова».",
+      "tags": "#Оборона #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796966761,
+      "tokens": [
+        "глава",
+        "ленобласти",
+        "сообщил",
+        "пожаре",
+        "порту",
+        "усть",
+        "луга",
+        "после",
+        "атаки",
+        "бпла",
+        "районе",
+        "порта",
+        "начался",
+        "пожар",
+        "дрозденко",
+        "дронов"
+      ],
+      "ents": [
+        "ленобласти",
+        "усть",
+        "луга",
+        "бпла"
+      ],
+      "title": "В районе порта Усть-Луга в Ленобласти начался пожар после атаки БПЛА",
+      "link": "https://www.kommersant.ru/doc/9168582",
+      "msg_id": 223,
+      "score": 14.49,
+      "cat": "Дроны",
+      "sources": 3,
+      "breaking": false,
+      "srcs": [
+        "Интерфакс",
+        "Коммерсантъ",
+        "РБК"
+      ],
+      "sum": "Пожар начался в районе порта Усть-Луга в Ленинградской области после атаки БПЛА, сообщил губернатор Александр Дрозденко. По его информации, с начала суток над регионом сбили 69 беспилотников.",
+      "tags": "#Дроны #ВоенныеТехнологии"
+    },
+    {
+      "t": 1796968157,
+      "tokens": [
+        "над",
+        "смоленской",
+        "областью",
+        "сбили",
+        "бпла",
+        "новгородской",
+        "калужской",
+        "ночью"
+      ],
+      "ents": [
+        "смоленской",
+        "бпла",
+        "новгородской",
+        "калужской",
+        "тульской",
+        "пво",
+        "ленинградской"
+      ],
+      "title": "Три беспилотника сбили ночью над Тульской областью",
+      "link": "https://www.interfax.ru/russia/1134893",
+      "msg_id": 224,
+      "score": 14.96,
+      "cat": "Дроны",
+      "sources": 3,
+      "breaking": false,
+      "srcs": [
+        "ТАСС",
+        "Интерфакс",
+        "Коммерсантъ"
+      ],
+      "sum": "Три беспилотника ВСУ сбито над территорией Тульской области, сообщает губернатор региона Дмитрий Миляев в пятницу.\"Прошедшей ночью, в период беспилотной опасности, подразделениями ПВО Минобороны России уничтожены 3 украинских беспилотника\", - говорится в…",
+      "tags": "#Дроны #ВоенныеТехнологии #Россия #Украина"
+    },
+    {
+      "t": 1796979854,
+      "tokens": [
+        "системы",
+        "пво",
+        "ночь",
+        "сбили",
+        "482",
+        "дрона",
+        "всу",
+        "над",
+        "россией",
+        "средства",
+        "беспилотника"
+      ],
+      "ents": [
+        "пво",
+        "всу",
+        "россией"
+      ],
+      "title": "Средства ПВО РФ за ночь сбили 482 беспилотника",
+      "link": "https://www.ng.ru/news/852741.html",
+      "msg_id": 226,
+      "score": 13.91,
+      "cat": "Дроны",
+      "sources": 3,
+      "breaking": false,
+      "srcs": [
+        "Коммерсантъ",
+        "Независимая газета",
+        "Ведомости"
+      ],
+      "sum": "Российские средства ПВО за прошедшую ночь перехватили и уничтожили над регионами страны, а также над акваториями Черного и Азовского морей 482 украинских беспилотника. Об этом сообщили в Минобороны России.",
+      "tags": "#Дроны #ВоенныеТехнологии #Россия #Украина"
+    },
+    {
+      "t": 1796985754,
+      "tokens": [
+        "российские",
+        "военные",
+        "освободили",
+        "тихий",
+        "бор",
+        "харьковской",
+        "области",
+        "российская",
+        "армия",
+        "освободила",
+        "войска",
+        "взяли",
+        "под",
+        "контроль"
+      ],
+      "ents": [
+        "тихий",
+        "бор",
+        "харьковской",
+        "бугаевке"
+      ],
+      "title": "Российские войска взяли под контроль Тихий Бор в Харьковской области",
+      "link": "https://tvzvezda.ru/news/20261211126-PFTSJ.html",
+      "msg_id": 227,
+      "score": 18.91,
+      "cat": "Дроны",
+      "sources": 4,
+      "breaking": false,
+      "srcs": [
+        "Sputnik Узбекистан",
+        "Sputnik Беларусь",
+        "Звезда",
+        "Военное обозрение"
+      ],
+      "sum": "Минобороны России сообщило о взятии под контроль Тихого Бора на территории Харьковской области. Это сделали подразделения группировки войск «Север».",
+      "tags": "#Дроны #ВоенныеТехнологии #Россия #Украина"
+    },
+    {
+      "t": 1796990730,
+      "tokens": [
+        "число",
+        "пострадавших",
+        "при",
+        "ударе",
+        "бпла",
+        "дому",
+        "брянске",
+        "выросло",
+        "шести",
+        "многоэтажке",
+        "повреждения",
+        "получили",
+        "100",
+        "квартир"
+      ],
+      "ents": [
+        "бпла",
+        "брянске"
+      ],
+      "title": "При ударе БПЛА по многоэтажке в Брянске повреждения получили 100 квартир",
+      "link": "https://www.kommersant.ru/doc/9182564",
+      "msg_id": 228,
+      "score": 11.98,
+      "cat": "Дроны",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "ТАСС",
+        "Коммерсантъ"
+      ],
+      "sum": "Около 100 квартир получили повреждения после попадания украинского беспилотника в 16-этажный дом в Брянске. Специалисты восстанавливают тепловой контур в квартирах, где были выбиты окна.",
+      "tags": "#Дроны #ВоенныеТехнологии #Украина"
+    },
+    {
+      "t": 1796996526,
+      "tokens": [
+        "еще",
+        "полторы",
+        "тысячи",
+        "fpv",
+        "дронов",
+        "поехали",
+        "фронт",
+        "киев",
+        "передал",
+        "новую",
+        "партию",
+        "техники",
+        "бойцам",
+        "нгу",
+        "народный",
+        "автомобилей",
+        "участникам",
+        "сво"
+      ],
+      "ents": [
+        "fpv",
+        "киев",
+        "нгу",
+        "сво"
+      ],
+      "title": "Народный фронт передал партию автомобилей и дронов участникам СВО",
+      "link": "https://tvzvezda.ru/news/202612111344-0f6ig.html",
+      "msg_id": 230,
+      "score": 14.25,
+      "cat": "Закупки и тендеры",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "РБК-Украина",
+        "Звезда"
+      ],
+      "sum": "Народный фронт в рамках проекта «Все для Победы» передал российским военнослужащим новую партию транспорта и специального оборудования. Средства на закупку техники собрали сотрудники Министерства транспорта России.",
+      "tags": "#ЗакупкиИТендеры #ВоенныеТехнологии #Россия #Закупки"
+    },
+    {
+      "t": 1797002195,
+      "tokens": [
+        "хренин",
+        "число",
+        "учений",
+        "нато",
+        "границе",
+        "беларусью",
+        "уменьшилось"
+      ],
+      "ents": [
+        "нато",
+        "беларусью"
+      ],
+      "title": "Хренин: число учений НАТО на границе с Беларусью уменьшилось",
+      "link": "https://sputnik.by/20261211/khrenin-chislo-ucheniy-nato-na-granitse-s-belarusyu-umenshilos-1113652934.html",
+      "msg_id": 232,
+      "score": 13.66,
+      "cat": "Учения и испытания",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Sputnik Беларусь"
+      ],
+      "sum": "Глава оборонного ведомства в пятницу на совещании доложил белорусскому лидеру обстановку вокруг республики.",
+      "tags": "#УченияИИспытания #ВоенныеТехнологии #Учения #Беларусь"
+    },
+    {
+      "t": 1797007911,
+      "tokens": [
+        "минобороны",
+        "белоруссии",
+        "фиксирует",
+        "снижение",
+        "количества",
+        "учений",
+        "нато",
+        "соседних",
+        "странах",
+        "фиксируют"
+      ],
+      "ents": [
+        "белоруссии",
+        "нато"
+      ],
+      "title": "Минобороны Белоруссии фиксирует снижение количества учений НАТО в соседних странах",
+      "link": "https://www.ng.ru/news/852781.html",
+      "msg_id": 233,
+      "score": 16.4,
+      "cat": "Учения и испытания",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Независимая газета",
+        "ТАСС"
+      ],
+      "sum": "Количество мероприятий оперативной и боевой подготовки в странах НАТО, граничащих с Белоруссией, уменьшилось. В то же время обстановка вокруг республики характеризуется как стабильно напряженная, заявил министр обороны Белоруссии Виктор Хренин.",
+      "tags": "#УченияИИспытания #ВоенныеТехнологии #Учения #Беларусь"
+    },
+    {
+      "t": 1797012792,
+      "tokens": [
+        "число",
+        "сбитых",
+        "пути",
+        "москве",
+        "бпла",
+        "увеличилось",
+        "подлете",
+        "беспилотников",
+        "достигло"
+      ],
+      "ents": [
+        "москве",
+        "бпла"
+      ],
+      "title": "На подлете к Москве сбили 10 беспилотников",
+      "link": "https://www.kommersant.ru/doc/9182815",
+      "msg_id": 235,
+      "score": 14.77,
+      "cat": "Дроны",
+      "sources": 3,
+      "breaking": false,
+      "srcs": [
+        "Интерфакс",
+        "Коммерсантъ",
+        "ТАСС"
+      ],
+      "sum": "Силы ПВО сбили 10 беспилотников, которые летели в сторону Москвы. Специалисты экстренных служб работают на месте падения обломков.",
+      "tags": "#Дроны #ВоенныеТехнологии"
+    },
+    {
+      "t": 1797018084,
+      "tokens": [
+        "путин",
+        "трамп",
+        "договорились",
+        "новогоднем",
+        "перемирии",
+        "всей",
+        "линии",
+        "фронта"
+      ],
+      "ents": [
+        "трамп"
+      ],
+      "title": "Путин и Трамп договорились о новогоднем перемирии по всей линии фронта",
+      "link": "https://topwar.ru/295079-putin-i-tramp-dogovorilis-o-novogodnem-peremirii-po-vsej-linii-fronta.html",
+      "msg_id": 236,
+      "score": 11.61,
+      "cat": "Заявления",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Военное обозрение"
+      ],
+      "sum": "Главный вопрос: а Киев его точно будет соблюдать?",
+      "tags": "#Заявления #ВоенныеТехнологии"
+    },
+    {
+      "t": 1797022331,
+      "tokens": [
+        "army",
+        "awards",
+        "carnegie",
+        "robotics",
+        "606m",
+        "develop",
+        "autonomous",
+        "logistics",
+        "vehicles",
+        "wins",
+        "605",
+        "deal",
+        "convoy",
+        "trucks"
+      ],
+      "ents": [
+        "carnegie",
+        "robotics"
+      ],
+      "title": "Carnegie Robotics выиграла сделку на $605,7 млн ​​на поставку автономных грузовиков для конвоев армии США",
+      "link": "https://defence-blog.com/carnegie-robotics-wins-605-7m-deal-for-u-s-army-autonomous-convoy-trucks/",
+      "msg_id": 237,
+      "score": 11.55,
+      "cat": "Закупки и тендеры",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Breaking Defense",
+        "Defence Blog"
+      ],
+      "sum": "Армия США заключила с базирующейся в Питтсбурге компанией Carnegie Robotics контракт на сумму до 605,7 млн ​​долларов на производство и поддержку автономной транспортной системы — комплекта, который служба выставляет на вооружение, чтобы позволить тяжелым логистическим грузовикам самостоятельно ездить в колоннах.",
+      "tags": "#ЗакупкиИТендеры #ВоенныеТехнологии #Закупки"
+    },
+    {
+      "t": 1797025872,
+      "tokens": [
+        "медведев",
+        "военные",
+        "расходы",
+        "европы",
+        "приблизились",
+        "уровню",
+        "кануна",
+        "второй",
+        "мировой"
+      ],
+      "ents": [
+        "европы",
+        "второй"
+      ],
+      "title": "Медведев: военные расходы Европы приблизились к уровню кануна Второй мировой",
+      "link": "https://tass.ru/politika/28410233",
+      "msg_id": 238,
+      "score": 10.39,
+      "cat": "Заявления",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "ТАСС"
+      ],
+      "sum": "Зампред Совбеза РФ обратил внимание, что при этом европейские лидеры заявляют, что не участвуют ни в какой войне, а наращивание военных расходов объясняют якобы существующей угрозой нападения России",
+      "tags": "#Заявления #ВоенныеТехнологии #Россия"
+    },
+    {
+      "t": 1797029457,
+      "tokens": [
+        "орбана",
+        "его",
+        "сына",
+        "заподозрили",
+        "причастности",
+        "военной",
+        "миссии",
+        "чаде",
+        "венгрии",
+        "расследуют",
+        "причастность"
+      ],
+      "ents": [
+        "чаде",
+        "орбана"
+      ],
+      "title": "Орбана и его сына заподозрили в причастности к военной миссии в Чаде",
+      "link": "https://www.rbc.ru/politics/12/12/2026/6b1c7c93a7f9f1800da2ffe3",
+      "msg_id": 239,
+      "score": 11.95,
+      "cat": "Оборона",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "РБК",
+        "ТАСС"
+      ],
+      "sum": "Мадьяр сообщил, что бывшего премьер-министра Венгрии и его сына подозревают в злоупотреблении служебным положением и совершении других преступлений",
+      "tags": "#Оборона #ВоенныеТехнологии"
+    },
+    {
+      "t": 1797033033,
+      "tokens": [
+        "ксир",
+        "сообщил",
+        "захвате",
+        "трех",
+        "американских",
+        "беспилотников",
+        "red",
+        "dragon",
+        "иран",
+        "заявил",
+        "перехвате",
+        "ударных"
+      ],
+      "ents": [
+        "red",
+        "dragon"
+      ],
+      "title": "КСИР сообщил о захвате трех американских беспилотников Red Dragon",
+      "link": "https://tvzvezda.ru/news/20261212121-iwkQJ.html",
+      "msg_id": 240,
+      "score": 14.28,
+      "cat": "Дроны",
+      "sources": 3,
+      "breaking": false,
+      "srcs": [
+        "Звезда",
+        "Ведомости",
+        "ТАСС"
+      ],
+      "sum": "Силы Корпуса стражей исламской революции (КСИР, часть Вооруженных сил Ирана) захватили и посадили три ударных БПЛА Red Dragon OWA армии США на юге Исламской Республики. Об этом сообщает пресс-служба сухопутных сил КСИР.",
+      "tags": "#Дроны #ВоенныеТехнологии"
+    },
+    {
+      "t": 1797036699,
+      "tokens": [
+        "все",
+        "дойдем",
+        "победы",
+        "путин",
+        "сказал",
+        "когда",
+        "закончится",
+        "сво"
+      ],
+      "ents": [
+        "путин",
+        "сво"
+      ],
+      "title": "Мы все дойдем до победы: Путин сказал, когда закончится СВО",
+      "link": "https://sputnik-georgia.ru/20261211/302174427.html",
+      "msg_id": 241,
+      "score": 11.5,
+      "cat": "Заявления",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Sputnik Грузия",
+        "Sputnik Таджикистан"
+      ],
+      "sum": "Разговор на \"Итогах года\" с президентом России шел жесткий, серьезный – и по существу",
+      "tags": "#Заявления #ВоенныеТехнологии #Россия"
+    },
+    {
+      "t": 1797043274,
+      "tokens": [
+        "постпред",
+        "сша",
+        "при",
+        "нато",
+        "допустил",
+        "заключение",
+        "соглашения",
+        "украине",
+        "ближайшие",
+        "месяцы",
+        "уитакер",
+        "соглашение",
+        "может",
+        "быть",
+        "заключено",
+        "более",
+        "широкую",
+        "сделку"
+      ],
+      "ents": [
+        "сша",
+        "нато",
+        "украине",
+        "уитакер"
+      ],
+      "title": "Постпред США при НАТО допустил заключение соглашения по Украине в ближайшие месяцы // Уитакер: соглашение по Украине может быть заключено в ближайшие месяцы",
+      "link": "https://www.kommersant.ru/doc/9183328",
+      "msg_id": 243,
+      "score": 11.22,
+      "cat": "Стратегия",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Коммерсантъ",
+        "ТАСС"
+      ],
+      "sum": "Постоянный представитель США при НАТО Мэттью Уитакер считает, что договоренность между Россией и Украиной об установлении режима прекращения огня в новогодние праздники может стать основой для более широкого соглашения.",
+      "tags": "#Стратегия #ВоенныеТехнологии #Россия #Украина"
+    },
+    {
+      "t": 1797048818,
+      "tokens": [
+        "крыму",
+        "расширяют",
+        "набор",
+        "молодых",
+        "специалистов",
+        "войска",
+        "беспилотных",
+        "систем"
+      ],
+      "ents": [
+
+      ],
+      "title": "В Крыму расширяют набор молодых специалистов в войска беспилотных систем",
+      "link": "https://tvzvezda.ru/news/20261212115-qd9nv.html",
+      "msg_id": 244,
+      "score": 13.93,
+      "cat": "Учения и испытания",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Звезда"
+      ],
+      "sum": "Все больше молодых людей из Крыма изъявляют желание служить в войсках беспилотных систем. Такую тенденцию отмечают специалисты республиканского пункта отбора военнослужащих по контракту.",
+      "tags": "#УченияИИспытания #ВоенныеТехнологии #Закупки"
+    },
+    {
+      "t": 1797054407,
+      "tokens": [
+        "мощных",
+        "взрывов",
+        "оборонном",
+        "предприятии",
+        "сербии",
+        "пострадали",
+        "несколько",
+        "человек",
+        "серия",
+        "прогремела",
+        "заводе",
+        "произошла"
+      ],
+      "ents": [
+        "сербии",
+        "белграде"
+      ],
+      "title": "В Сербии произошла серия взрывов на оборонном предприятии",
+      "link": "https://iz.ru/2218164/v-serbii-proizoshla-seriia-vzryvov-na-oboronnom-predpriiatii-izi",
+      "msg_id": 245,
+      "score": 18.98,
+      "cat": "Оборона",
+      "sources": 4,
+      "breaking": false,
+      "srcs": [
+        "Report.az",
+        "Tengrinews",
+        "Известия",
+        "Военное обозрение"
+      ],
+      "sum": "В районе сербского города Барича к юго-западу от Белграда прогремели мощные взрывы, предположительно, на территории предприятия «Прва искра». Об этом 12 декабря сообщил портал Republika .",
+      "tags": "#Оборона #ВоенныеТехнологии"
+    },
+    {
+      "t": 1797058955,
+      "tokens": [
+        "кто",
+        "заказал",
+        "взрыв",
+        "киеве",
+        "кому",
+        "была",
+        "выгодна",
+        "гибель",
+        "генерала",
+        "сирченко"
+      ],
+      "ents": [
+        "киеве",
+        "сирченко"
+      ],
+      "title": "Кто заказал взрыв в Киеве и кому была выгодна гибель генерала Сирченко?",
+      "link": "https://topwar.ru/295090-pervyj-pogibshij-general-vsu-za-chetyre-goda-chto-izvestno-o-vzryve-v-kieve.html",
+      "msg_id": 246,
+      "score": 12.05,
+      "cat": "Закупки и тендеры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Военное обозрение"
+      ],
+      "sum": "СБУ указала на Россию. Депутат Рады Марьяна Безуглая вспомнила о приказах главкома ВСУ. А меня заинтересовала одна подробность в рассказе Зеленского. Предполагаемый организатор взрыва пересёк границу с Польшей, а из Польши его вывезли.",
+      "tags": "#ЗакупкиИТендеры #ВоенныеТехнологии #Россия #Закупки"
+    },
+    {
+      "t": 1797065353,
+      "tokens": [
+        "последствия",
+        "взрыва",
+        "оборонном",
+        "заводе",
+        "первая",
+        "искра",
+        "под",
+        "белградом",
+        "пожарный",
+        "погиб",
+        "результате",
+        "blic",
+        "при",
+        "взрыве",
+        "предприятии"
+      ],
+      "ents": [
+        "первая",
+        "искра",
+        "белградом"
+      ],
+      "title": "Несколько сотен человек доставлены в больницы после взрывов на оборонном заводе под Белградом",
+      "link": "https://www.interfax.ru/world/1135166",
+      "msg_id": 247,
+      "score": 17.84,
+      "cat": "Оборона",
+      "sources": 4,
+      "breaking": false,
+      "srcs": [
+        "РБК",
+        "ТАСС",
+        "Интерфакс",
+        "24.kg"
+      ],
+      "sum": "Не менее 300 пострадавших поступили первоначально в центры скорой помощи после взрывов на оборонном предприятии \"Прва искра\" под Белградом, сообщил в субботу в эфире сербского телерадиоканала РТС один из медиков.\"Первоначально доставлены около 300 пациентов.",
+      "tags": "#Оборона #ВоенныеТехнологии"
+    },
+    {
+      "t": 1797069817,
+      "tokens": [
+        "белгородской",
+        "области",
+        "мужчина",
+        "пострадал",
+        "при",
+        "ударе",
+        "fpv",
+        "дрона",
+        "атаке",
+        "всу",
+        "человек",
+        "ранен",
+        "машине"
+      ],
+      "ents": [
+        "fpv",
+        "всу",
+        "белгородской",
+        "белоруссии",
+        "брянской"
+      ],
+      "title": "В Белгородской области мужчина пострадал при ударе FPV-дрона",
+      "link": "https://www.kommersant.ru/doc/9183412",
+      "msg_id": 248,
+      "score": 14.57,
+      "cat": "Дроны",
+      "sources": 3,
+      "breaking": false,
+      "srcs": [
+        "Коммерсантъ",
+        "ТАСС",
+        "Интерфакс"
+      ],
+      "sum": "В Борисовском округе Белгородской области в результате удара беспилотника ранения получил местный житель. Инцидент произошел в селе Грузское, сообщила региональная оперативная служба в субботу.",
+      "tags": "#Дроны #ВоенныеТехнологии"
+    },
+    {
+      "t": 1797073509,
+      "tokens": [
+        "ещё",
+        "одном",
+        "оборонном",
+        "заводе",
+        "сербии",
+        "вспыхнул",
+        "пожар",
+        "власти",
+        "исключили",
+        "диверсию",
+        "министра",
+        "обороны",
+        "исключил"
+      ],
+      "ents": [
+        "сербии"
+      ],
+      "title": "Власти Сербии не исключили диверсию на оборонном заводе",
+      "link": "https://www.kommersant.ru/doc/9183420",
+      "msg_id": 249,
+      "score": 17.21,
+      "cat": "Заявления",
+      "sources": 3,
+      "breaking": false,
+      "srcs": [
+        "Tengrinews",
+        "Коммерсантъ",
+        "ТАСС"
+      ],
+      "sum": "Сербские власти рассматривают версию преднамеренной диверсии в качестве одной из возможных причин взрывов на предприятии по производству взрывчатых веществ Prva Iskra Namenska в поселке Барич под Белградом.",
+      "tags": "#Заявления #ВоенныеТехнологии"
+    }
+  ],
+  "seen_links": [
+    "https://defencesecurityasia.com/en/china-avic-light-dual-mode-fighter-zhuhai/",
+    "https://www.twz.com/air/chinas-new-lightweight-stealth-fighter-aimed-at-export-market",
+    "https://www.navalnews.com/naval-news/2026/12/naval-group-and-asmar-sign-mou-to-collaborate-on-naval-autonomous-systems/",
+    "https://euro-sd.com/2026/12/news/sea/54932/naval-group-asmar/",
+    "https://www.c4isrnet.com/battlefield-tech/2026/12/03/us-air-force-cloud-breach-underscores-risks-ahead-of-2027-zero-trust-deadline/",
+    "https://www.defensenews.com/industry/techwatch/2026/12/03/us-air-force-cloud-breach-underscores-risks-ahead-of-2027-zero-trust-deadline/",
+    "https://www.edrmagazine.eu/%e2%96%ba-fincantieri-signs-contract-xith-albanian-ministry-of-defense-for-one-new-naval-vessel",
+    "https://www.navalnews.com/naval-news/2026/12/fincantieri-signs-contract-with-albanian-ministry-of-defence-for-one-new-naval-vessel/",
+    "https://www.defensenews.com/global/asia-pacific/2026/12/04/the-pla-super-sizes-its-weapons-displays-it-at-chinas-biennial-air-show/",
+    "https://www.edrmagazine.eu/flyfocus-secures-first-polaris-reconnaissance-uav-order-from-polish-ministry-of-defence",
+    "https://www.navalnews.com/naval-news/2026/12/uk-norway-type-26-asw-fleet-aw101-plans/",
+    "https://defencesecurityasia.com/en/iran-war-us-drone-losses-mq-9-reaper-hormuz/",
+    "https://www.navalnews.com/naval-news/2026/12/turkish-navy-conducts-siper-1d-qualification-firing-from-tcg-istanbul/",
+    "https://defence-blog.com/europes-u-s-army-arms-orders-drop-by-half-after-two-year-surge/",
+    "https://breakingdefense.com/2026/12/lockheed-eyes-european-partners-for-low-cost-ground-launched-jassm-cruise-missile-exec/",
+    "https://www.twz.com/air/half-price-jassm-cruise-missile-that-can-be-ground-launched-unveiled",
+    "https://ukdefencejournal.org.uk/navantia-uk-opens-graduate-roles-at-four-uk-sites/",
+    "https://ukdefencejournal.org.uk/uk-writes-off-iranian-debt-dating-back-nearly-fifty-years/",
+    "https://www.naval-technology.com/features/forecasts-global-military-simulation-and-training-market-2026-2036/",
+    "https://www.airforce-technology.com/features/forecasts-global-military-simulation-and-training-market-2026-2036/",
+    "https://www.army-technology.com/features/forecasts-global-military-simulation-and-training-market-2026-2036/",
+    "https://www.twz.com/air/chinas-upgraded-j-20a-stealth-fighter-makes-its-zhuhai-debut",
+    "https://www.twz.com/sea/black-tomahawk-cruise-missile-reemerges-as-navy-marks-10000th-delivery",
+    "https://defence-blog.com/raytheon-delivers-10000th-tomahawk-missile-to-u-s-navy/",
+    "https://ukdefencejournal.org.uk/new-munitions-factories-will-not-trigger-offset-obligations/",
+    "https://breakingdefense.com/2026/12/evolving-australias-industrial-ambitions-from-sustainment-to-sovereign-manufacturing/",
+    "https://www.defensenews.com/land/2026/12/04/us-army-to-prioritize-plug-and-play-features-in-spending-on-new-weapons/",
+    "https://breakingdefense.com/2026/12/vcno-kilby-retires-amid-pending-skillman-nomination-in-the-senate/",
+    "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
+    "https://www.twz.com/sea/north-koreas-first-nuclear-submarine-in-final-stage-of-construction-south-korean-intel",
+    "https://defencesecurityasia.com/en/south-korean-intelligence-says-north-koreas-nuclear-submarine-hull-is-in-final-construction-stage/",
+    "https://ukdefencejournal.org.uk/britain-developing-orbital-and-anti-satellite-defences/",
+    "https://ukdefencejournal.org.uk/raf-firefighting-trials-not-dependent-on-airbus-kit-loan/",
+    "https://defensescoop.com/2026/12/04/diu-space-force-tap-3-companies-tactical-c2-prototyping/",
+    "https://www.defenseone.com/business/2026/12/diu-picks-three-companies-project-hydra-connect-space-force-ground-systems/417584/",
+    "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems/",
+    "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/",
+    "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/",
+    "https://defencesecurityasia.com/en/tcg-istanbul-siper-1d-black-sea-missile-test/",
+    "https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record/",
+    "https://defencesecurityasia.com/en/us-f-16-loss-strait-of-hormuz/",
+    "https://www.war.gov/News/News-Stories/Article/Article/4669438/trump-highlights-military-successes-during-defense-forum/",
+    "https://www.defensenews.com/global/europe/2026/12/04/fifth-poseidon-submarine-hunter-lands-in-germany-completing-berlins-first-batch/",
+    "https://www.defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/",
+    "https://defence-blog.com/u-s-army-drone-school-gets-four-upgraded-gray-eagles/",
+    "https://www.defensenews.com/industry/techwatch/2026/12/04/exoskeleton-maker-edgerun-close-to-sales-to-ukraine-and-us-ceo-says/",
+    "https://defencesecurityasia.com/en/spain-halcon-i-eurofighter-first-flight-canary-islands/",
+    "https://www.navalnews.com/naval-news/2026/12/video-kership-unveils-sv70-dc-drone-carrier/",
+    "https://defensescoop.com/2026/12/04/afwerx-counter-drone-analytics-prototype-base-operations/",
+    "https://ukdefencejournal.org.uk/private-cash-to-be-tested-for-renewables-on-defence-estate/",
+    "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow/",
+    "https://defence-blog.com/spanish-firm-develops-laser-guided-micro-missile-for-drones/",
+    "https://defence-blog.com/rheinmetall-to-build-atacms-missiles-in-germany/",
+    "https://defence-blog.com/mach-to-supply-rocket-motors-for-u-s-air-forces-cheap-missile/",
+    "https://defence-blog.com/rare-footage-shows-ukraine-using-u-s-made-dominator-drones/",
+    "https://ukdefencejournal.org.uk/mi6-chief-says-russian-casualties-now-1-6-million-people/",
+    "https://defencesecurityasia.com/en/india-tejas-akash-philippines-brahmos/",
+    "https://defence-blog.com/u-s-navy-corsair-drone-boat-falls-into-iranian-hands/",
+    "https://defence-blog.com/x-bows-sub-100k-buckler-drone-killer-passes-three-test-flights/",
+    "https://www.airandspaceforces.com/now-airmen-guardians-can-access-microsoft-365-on-personal-devices/",
+    "https://www.airandspaceforces.com/robins-air-force-depot-humanoid-robots-faster-aircraft-inspections/",
+    "https://www.twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-218",
+    "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general",
+    "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/",
+    "https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons",
+    "https://www.navalnews.com/naval-news/2026/12/hii-lays-keel-of-aircraft-carrier-doris-miller-cvn-81/",
+    "https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy/",
+    "https://breakingdefense.com/2026/12/gop-will-have-to-take-piecemeal-approach-on-scaling-1-5t-budget-mountain-calvert/",
+    "https://www.war.gov/News/News-Stories/Article/Article/4669580/at-defense-forum-hegseth-outlines-war-department-initiatives/",
+    "https://defencesecurityasia.com/en/malaysia-k-saam-corvettes-south-china-sea/",
+    "https://breakingdefense.com/2026/12/what-trump-hegseth-and-vought-said-at-reagan-plus-a-check-in-on-vc-funding/",
+    "https://euro-sd.com/2026/12/news/air/54943/shahed-drones-iran/",
+    "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic/",
+    "https://breakingdefense.com/2026/12/air-force-diu-pick-seven-contenders-to-replace-reaper-in-mma-program/",
+    "https://defence-blog.com/hegseth-presses-congress-for-1-5-trillion/",
+    "https://defence-blog.com/india-develops-its-own-shahed-type-drone/",
+    "https://defencesecurityasia.com/en/china-ldmf-stealth-fighter-jf-17-successor/",
+    "https://defence-blog.com/u-s-air-force-orders-newest-dji-drones-for-nuclear-missile-base/",
+    "https://defence-blog.com/russian-empty-tank-depots-are-filling-up-again/",
+    "https://defence-blog.com/u-s-marines-want-up-to-250-new-radars-for-madis-counter-drone-vehicles/",
+    "https://defencesecurityasia.com/en/india-rafale-bs-001-pakistan-shootdown-claim/",
+    "https://defence-blog.com/sudan-says-it-destroyed-cargo-plane-bringing-arms-to-rsf/",
+    "https://defence-blog.com/u-s-approves-aim-9x-sidewinder-sale-to-qatar/",
+    "https://theaviationist.com/2026/12/06/chinas-shiyan-33-reportedly-fired-an-interceptor-at-a-missile/",
+    "https://www.defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports/",
+    "https://ukdefencejournal.org.uk/nato-supply-lines-exposed-at-suwalki-gap-think-tank-warns/",
+    "https://defencesecurityasia.com/en/china-df-17-hypersonic-missile-us-japan-missile-defences/",
+    "https://www.airandspaceforces.com/us-fighter-jet-accidentally-shot-down-f-16-iran-pentagon/",
+    "https://www.asianmilitaryreview.com/2026/12/taiwan-introduces-its-largest-ocean-going-coast-guard-ship-foc/",
+    "https://defence-blog.com/u-s-military-blames-own-aircraft-for-f-16-loss-near-hormuz/",
+    "https://defencesecurityasia.com/en/malaysia-drops-us-chaos-for-atmaca-on-five-littoral-combat-ships/",
+    "https://defence-blog.com/russia-shows-s-71-drone-missiles-at-chinas-biggest-airshow/",
+    "https://euro-sd.com/2026/12/news/exclusive-news/54950/uplift360/",
+    "https://www.navalnews.com/naval-news/2026/12/us-navy-chief-reviews-blackbeard-hypersonic-missile/",
+    "https://defence-blog.com/u-s-navy-chief-tours-blackbeard-hypersonic-missile-maker/",
+    "https://www.defensenews.com/global/asia-pacific/2026/12/07/the-long-reach-of-the-us-armys-multi-domain-task-forces-explained/",
+    "https://ukdefencejournal.org.uk/royal-navy-signs-talon-deal-for-carrier-drone-trial/",
+    "https://www.navalnews.com/naval-news/2026/12/royal-navy-northrop-grumman-talon-cca-carrier-trials-2027/",
+    "https://defencesecurityasia.com/en/china-cs-200-cs-500-attack-drone-production/",
+    "https://www.c4isrnet.com/videos/2026/12/07/refining-layered-drone-defense-commanders-discuss-how-to-stop-the-swarm/",
+    "https://www.defensenews.com/news/2026/12/07/refining-layered-drone-defense-commanders-discuss-how-to-stop-the-swarm/",
+    "https://www.twz.com/air/give-fighter-aircraft-automatic-gun-engagement-software-to-shoot-down-drones-and-cruise-missiles",
+    "https://ukdefencejournal.org.uk/australian-firms-shortlisted-for-ssn-aukus-tooling-work/",
+    "https://ukdefencejournal.org.uk/knds-plans-major-expansion-of-munich-armoured-vehicle-site/",
+    "https://www.airandspaceforces.com/air-force-confirms-seven-firms-picked-to-advance-reaper-replacement-design/",
+    "https://defence-blog.com/u-s-air-force-taps-7-firms-to-design-reaper-successor-drone/",
+    "https://www.defenseone.com/policy/2026/12/armys-panama-jungle-school-trains-soldiers-operate-south-america-and-beyond/417611/",
+    "https://defensescoop.com/2026/12/07/adjustment-disorder-military-service-members-ai/",
+    "https://ukdefencejournal.org.uk/fifty-thousand-defence-opportunities-a-year-for-young-people/",
+    "https://www.airandspaceforces.com/x-bat-vertical-take-off-fighter-drone-nears-first-flight/",
+    "https://www.twz.com/air/x-bat-vtol-fighter-drone-nears-first-flight",
+    "https://www.airandspaceforces.com/afas-free-ged-program-airmen-guardians-spouses-kids/",
+    "https://defencesecurityasia.com/en/black-shark-torpedo-scorpene-type-218sg/",
+    "https://ukdefencejournal.org.uk/mod-plan-to-help-small-firms-to-be-refreshed-next-year/",
+    "https://ukdefencejournal.org.uk/ajax-fixes-after-titan-storm-still-under-trial-says-pollard/",
+    "https://defencesecurityasia.com/en/us-japan-patriot-missile-production/",
+    "https://ukdefencejournal.org.uk/over-a-hundred-mod-staff-sacked-for-poor-performance/",
+    "https://www.armadainternational.com/2026/12/searching-for-secure-ai-foc/",
+    "https://defencesecurityasia.com/en/bangladesh-air-defence-nine-suspected-indian-drones/",
+    "https://defence-blog.com/germany-orders-248-more-cavs-armored-vehicles-in-543m-deal/",
+    "https://www.defensenews.com/global/europe/2026/12/08/germany-restores-army-air-defense-unit-14-years-after-disbanding-the-branch/",
+    "https://defence-blog.com/poland-fires-spike-missiles-from-borsuk-for-the-first-time/",
+    "https://defence-blog.com/u-s-coast-guard-cutters-make-first-ever-visit-to-northern-vietnam/",
+    "https://breakingdefense.com/2026/12/global-arms-industry-grows-european-and-high-tech-firms-reaping-rewards-sipri/",
+    "https://www.navalnews.com/naval-news/2026/12/us-navy-accelerates-ssnx-attack-submarine-program/",
+    "https://www.war.gov/News/News-Stories/Article/Article/4671238/navy-successfully-tests-adaptable-deck-launcher/",
+    "https://www.navalnews.com/naval-news/2026/12/u-s-navy-tests-adaptable-deck-launcher-with-essm-at-china-lake/",
+    "https://breakingdefense.com/2026/12/hanwha-announces-mou-with-safran-and-mbda-to-cooperate-on-long-range-precision-strike/",
+    "https://www.edrmagazine.eu/%e2%96%ba-hanwha-aerospace-partners-with-safran-and-mbda-on-long-range-precision-strike-cooperation",
+    "https://defence-blog.com/peru-doubles-f-16-order-to-24-fighter-jets-in-1-5b-deal/",
+    "https://breakingdefense.com/2026/12/dod-acquisition-reforms-hindered-by-internal-resistance-external-limits-gao/",
+    "https://www.defensenews.com/industry/2026/12/08/autonomous-black-hawk-navigates-lands-without-assistance/",
+    "https://www.c4isrnet.com/videos/2026/12/08/advancing-on-all-fronts-international-weapons-systems-defense-news-weekly-full-episode-12-8-26/",
+    "https://breakingdefense.com/2026/12/space-force-working-to-speed-shift-to-maneuverable-sats-cso-schiess/",
+    "https://www.twz.com/air/new-radio-frequency-guided-anti-air-interceptor-fits-into-70mm-rocket-pods",
+    "https://defencesecurityasia.com/en/pakistan-air-force-afghanistan-strike-reko-diq-mine-attack/",
+    "https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions/",
+    "https://www.airandspaceforces.com/air-force-cyber-boss-ai-tools-threats/",
+    "https://www.airandspaceforces.com/new-fire-and-forget-variant-apkws-rockets-145-million-deal/",
+    "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-jangbogo-n-nuclear-submarine-strategy/",
+    "https://www.edrmagazine.eu/%e2%96%ba-patria-renk-and-diehl-defence-plan-to-develop-heavy-unmanned-ground-vehicle-technology-capabilities",
+    "https://breakingdefense.com/2026/12/denmark-adjusts-defense-investments-fewer-tanks-more-drones-for-army-and-hybrid-naval-fleet/",
+    "https://www.navalnews.com/naval-news/2026/12/denmark-acquires-orca-usvs-hybrid-naval-fleet-seo-title/",
+    "https://www.edrmagazine.eu/army-showcases-self-navigating-black-hawk-helicopter",
+    "https://www.war.gov/News/News-Stories/Article/Article/4671455/army-showcases-self-navigating-black-hawk-helicopter/",
+    "https://www.edrmagazine.eu/saab-signs-contract-for-continued-live-training-support-with-u-s-marine-corps",
+    "https://www.naval-technology.com/news/saab-us-marine-corps-training-contract/",
+    "https://www.navalnews.com/naval-news/2026/12/kongsberg-vard-standardized-vessels-fincantieri-vanguard/",
+    "https://www.edrmagazine.eu/%e2%96%ba-kongsberg-and-vard-team-up-to-pursue-standardised-vessels-program-in-norway-kongsberg-and-fincantieri-to-jointly-pursue-international-opportunities-for-vanguard-vessels",
+    "https://www.edrmagazine.eu/%e2%96%ba-dirks-defence-awarded-manufacturing-contract-by-patria-under-the-cavs-programme",
+    "https://www.army-technology.com/news/dirks-defence-awarded-build-deal-for-german-cavs-programme/",
+    "https://ukdefencejournal.org.uk/report-proposes-nuclear-cruise-missiles-for-british-subs/",
+    "https://ukdefencejournal.org.uk/royal-navy-tomahawk-upgrade-making-good-progress/",
+    "https://www.ng.ru/news/852579.html",
+    "https://www.kommersant.ru/doc/9166681",
+    "https://ru.sputnik.kz/20261209/fsb-sorvala-operatsiyu-kieva-po-ugonu-vertoleta-mi-8--69204461.html",
+    "https://sputnik.by/20261209/fsb-sorvala-operatsiyu-kieva-po-ugonu-iz-rossii-vertoleta-mi-8-1113535533.html",
+    "https://am.sputniknews.ru/20261209/sorvana-operatsiya-kieva-po-ugonu-za-granitsu-iz-rossii-voennogo-vertoleta-mi-8--fsb-110225939.html",
+    "https://www.kommersant.ru/doc/9167474",
+    "https://www.interfax.ru/russia/1134512",
+    "https://iz.ru/2216406/vosem-chelovek-pogibli-pri-ukrainskoi-atake-na-taganrog-izi",
+    "https://www.rbc.ru/politics/09/12/2026/6b198bac83593483bcae7842",
+    "https://report.az/ru/drugie-strany/v-taganroge-27-chelovek-postradali-pri-ukrainskoj-atake",
+    "https://www.kommersant.ru/doc/9166580",
+    "https://www.rbc.ru/politics/09/12/2026/6b1957761527412268a9c841",
+    "https://www.kommersant.ru/doc/9167240",
+    "https://www.ng.ru/news/852603.html",
+    "https://report.az/ru/drugie-strany/v-yaponii-predlozhili-razreshit-vvoz-yadernogo-oruzhiya-v-ekstrennyh-sluchayah",
+    "https://www.ng.ru/news/852641.html",
+    "https://www.vedomosti.ru/politics/news/2026/12/09/1419309-prizivi-k-besporyadkam",
+    "https://www.kommersant.ru/doc/9167101",
+    "https://sputnik.by/20261209/putin-poruchil-prodolzhat-udary-po-opk-i-logistike-ukrainy--1113551499.html",
+    "https://am.sputniknews.ru/20261209/putin-velel-prodolzhit-udary-po-logistike-i-oboronno-promyshlennomu-kompleksu-ukrainy-110240013.html",
+    "https://www.kommersant.ru/doc/9167032",
+    "https://tvzvezda.ru/news/20261292121-WHWIC.html",
+    "https://iz.ru/2216429/2026-12-09/frantciia-peredala-ukraine-dopolnitelnye-istrebiteli-mirage",
+    "https://vpk.name/news/1178303_turciya_poluchila_ot_ssha_pozitivnyi_otvet_po_zakupke_f-35.html",
+    "https://am.sputniknews.ru/20261208/glava-minoborony-turtsiya-poluchila-pozitivnyy-otvet-ssha-po-zakupke-f-35-110224123.html",
+    "https://report.az/ru/drugie-strany/ssha-planiruyut-ispytat-kosmicheskij-perehvatchik-raket-v-2027-godu",
+    "https://tass.ru/kosmos/28401085",
+    "https://vpk.name/news/1178225_kontrakt_o_sluzhbe_v_vs_rossii_zaklyuchili_v_2026_godu_bolee_392_tysyach_chelovek.html",
+    "https://vpk.name/news/1178141_indiya_zayavila_o_planah_uvelichit_ezhegodnyi_eksport_oruzhiya_do_538_mlrd_doll_k_2029_godu.html",
+    "https://www.ng.ru/news/852578.html",
+    "https://www.kommersant.ru/doc/9166693",
+    "https://www.vedomosti.ru/politics/news/2026/12/09/1419169-nad-rossiei-unichtozhili",
+    "https://www.kommersant.ru/doc/9166649",
+    "https://defence-ua.com/army_and_war/danija_maje_44_leopard_2a7dk_i_bilshe_tanki_kupuvati_ne_bude_ale_chi_dostatno_prosto_pridbati_bpla_schob_vrahuvati_dosvid_zsu-24977.html",
+    "https://www.vedomosti.ru/politics/news/2026/12/09/1419291-gerasimov-armiya",
+    "https://www.kommersant.ru/doc/9167028",
+    "https://www.interfax.ru/world/1134547",
+    "https://interfax.com.ua/news/general/1249859.html",
+    "https://tass.ru/armiya-i-opk/28397735",
+    "https://www.rbc.ru/textonlines/18/04/2025/6216fb4d9a79474dc80e8821",
+    "https://tass.ru/armiya-i-opk/28401437",
+    "https://iz.ru/2216471/2026-12-10/gvardii-serzhant-dudarev-unichtozhil-fpv-dron-vsu-i-zashchitil-gruppu-snabzheniia-izi",
+    "https://report.az/ru/drugie-strany/avstriya-uvelichit-srok-obyazatelnoj-voennoj-sluzhby-do-devyati-mesyacev",
+    "https://rus.err.ee/1610219845/v-avstrii-srok-sluzhby-v-armii-uvelichat-s-shesti-do-devjati-mesjacev",
+    "https://vpk.name/news/1178670_kiev_planiruet_obognat_rossiyu_v_proizvodstve_dronov_i_perehvatit_iniciativu.html",
+    "https://topwar.ru/294948-kiev-planiruet-obognat-rossiju-v-proizvodstve-dronov-i-perehvatit-iniciativu.html",
+    "https://vpk.name/news/1178523_vms_ssha_i_yaponiya_zakazali_u_lockheed_martin_sonary_na_408_mln_dollarov.html",
+    "https://vpk.name/news/1178470_v_estonii_predupredili_chto_strany_nato_vyderzhat_rossiiskie_aviaudary_lish_nedelyu_financial_times_velikobritaniya.html",
+    "https://vpk.name/news/1178654_v_yaponii_spustili_na_vodu_prototip_vspomogatelnogo_mnogocelevogo_bezekipazhnogo_katera.html",
+    "https://tvzvezda.ru/news/20261210254-0X8Nk.html",
+    "https://vpk.name/news/1178606_elbit_systems_poluchila_zakazy_na_postavku_takticheskih_radiostancii_inozakazchikam.html",
+    "https://topwar.ru/294610-hercules-ostaetsja-v-stroju-pochemu-amerikanskaja-armija-otkazalas-ot-novoj-brjem.html",
+    "https://topwar.ru/294962-ot-netanjahu-potrebovali-osvobodit-svoj-kabinet-uzhe-segodnja.html",
+    "https://www.vedomosti.ru/politics/news/2026/12/10/1419580-bespilotnik-atakoval",
+    "https://topwar.ru/294971-dron-atakoval-vertolet-prezidenta-kolumbii-est-pogibshie.html",
+    "https://tvzvezda.ru/news/20261210453-dgVu2.html",
+    "https://belta.by/world/view/prezident-kolumbii-zajavil-o-popytke-pokushenija-na-ego-zhizn-s-pomoschjju-bpla-814814-2026/",
+    "https://ru.sputnik.kz/20261210/prezident-kolumbii-zayavil-o-popytke-pokusheniya-na-nego-69236596.html",
+    "https://www.kommersant.ru/doc/9167588",
+    "https://topwar.ru/294977-germanija-zakazala-okolo-400-raket-patriot-no-kievu-dostanetsja-tolko-chast.html",
+    "https://www.rbc.ua/ukr/news/nimechchina-ostanniy-moment-zamovila-400-1796852227.html",
+    "https://www.ng.ru/news/852667.html",
+    "https://www.kommersant.ru/doc/9167885",
+    "https://www.rbc.ru/politics/10/12/2026/6b1a6ffdd9d916cd556e025c",
+    "https://www.vedomosti.ru/politics/news/2026/12/10/1419660-putin-poruchil",
+    "https://tass.ru/politika/28402975",
+    "https://tvzvezda.ru/news/202612101224-mDG3G.html",
+    "https://sputnik.by/20261210/putin-otvetil-na-vopros-o-srokakh-zaversheniya-svo-1113583854.html",
+    "https://www.rbc.ru/politics/10/12/2026/6b1a76c021db9c84ba860079",
+    "https://www.kommersant.ru/doc/9167911",
+    "https://tj.sputniknews.ru/20261210/putin-glavnay-zadacha-svo-1083084359.html",
+    "https://tass.ru/politika/28403145",
+    "https://ru.sputnik.kg/20261210/russia-nato-yadernoe-oruzhie-putin-1105418735.html",
+    "https://sputnik.by/20261210/putin-rossiyskiy-arsenal-tyao-bolshe-sovokupnogo-potentsiala-vsekh-stran-nato-1113583710.html",
+    "https://www.interfax.ru/russia/1134665",
+    "https://www.rbc.ru/rbcfreenews/6b1a72be404aeadb0b63f479",
+    "https://tvzvezda.ru/news/202612101232-OqA3H.html",
+    "https://sputnik.by/20261210/vozmozhno-no-ne-seychas-putin-o-preobrazovanii-pvo-v-otdelnyy-rod-voysk-1113588562.html",
+    "https://www.interfax.ru/russia/1134700",
+    "https://www.vedomosti.ru/politics/news/2026/12/10/1419708-tselesoobraznim-preobrazovanie",
+    "https://iz.ru/2216855/2026-12-10/putin-dopustil-vydelenie-pvo-v-otdelnyi-rod-voisk",
+    "https://www.kommersant.ru/doc/9167983",
+    "https://tass.ru/armiya-i-opk/28403625",
+    "https://topwar.ru/295002-putin-rossija-predlagala-postavit-iranu-svoi-sistemy-pvo-no-tegeran-otkazalsja.html",
+    "https://www.ng.ru/news/852683.html",
+    "https://www.rbc.ru/politics/10/12/2026/6b1a95cc1ee289d3f0d8b53b",
+    "https://www.vedomosti.ru/politics/news/2026/12/10/1419755-iran-pvo",
+    "https://rus.err.ee/1610220769/reuters-pogibshie-v-sarove-uchenye-rabotali-nad-jeksperimentalnymi-sistemami-dlja-minoborony-rf",
+    "https://rus.delfi.lv/57862/v-mire/120146008/reuters-pogibshie-v-yadernom-centre-v-sarove-uchenye-rabotali-nad-sistemami-dlya-minoborony-rf",
+    "https://www.rbc.ua/ukr/news/sarovi-zaginuli-dvoe-rozrobnikiv-eksperimentalnih-1796902679.html",
+    "https://uz.sputniknews.ru/20261210/putin-glavnoy-zadachey-svo-ostaetsya-polnoe-osvobojdenie-dnr-62638175.html",
+    "https://ru.sputnik.kg/20261210/putin-svo-dnr-1105416321.html",
+    "https://www.kommersant.ru/doc/9167884",
+    "https://defence-ua.com/people_and_company/rf_kazhe_scho_iran_v_neji_nachebto_kupiv_12_vzhivanih_su_30_i_pershi_z_nih_uzhe_litajut_scho_tam_ne_tak-24984.html",
+    "https://www.kommersant.ru/doc/9168051",
+    "https://ru.sputnik.kg/20261210/russia-ukraine-prizyv-zhenshchiny-putin-1105421582.html",
+    "https://topwar.ru/295013-britanskij-jeks-komandujuschij-izrail-prinosit-ssha-trillion-dollarov-v-god.html",
+    "https://www.rbc.ru/politics/10/12/2026/6b1ac6c0a514fed618db2ae9",
+    "https://www.vedomosti.ru/politics/news/2026/12/10/1419833-tramp-vivod-amerikanskih",
+    "https://belta.by/world/view/sokraschenie-amerikanskih-vojsk-za-rubezhom-povysit-bezopasnost-ssha-tramp-814941-2026/",
+    "https://sputnik.by/20261210/tramp-vyvod-amerikanskikh-voysk-iz-evropy-mozhet-povysit-bezopasnost-ssha-1113605656.html",
+    "https://theaviationist.com/2026/12/09/bae-systems-dual-mode-apkws-counter-drone-rockets/",
+    "https://www.airforce-technology.com/news/bae-systems-apkws-usaf/",
+    "https://www.twz.com/land/germany-revives-army-air-defense-force-to-counter-drone-threat",
+    "https://iz.ru/2217217/tramp-zaiavil-ob-ukreplenii-bezopasnosti-ssha-pri-vyvode-voisk-iz-drugikh-stran-izi",
+    "https://www.ng.ru/news/852645.html",
+    "https://www.rbc.ru/politics/10/12/2026/6b1acab6e902d8930c91a992",
+    "https://report.az/ru/drugie-strany/verhovnaya-rada-prinyala-byudzhet-ukrainy-na-2027-god-s-rekordnymi-rashodami-na-oboronu-v-108-5-mlrd",
+    "https://sputnik.by/20261210/chislo-zhertv-raketnoy-ataki-na-taganrog-vozroslo-do-14-1113608609.html",
+    "https://www.rbc.ru/politics/10/12/2026/6b1ad0763b517e48943ef74d",
+    "https://tass.ru/mezhdunarodnaya-panorama/28405635",
+    "https://belta.by/world/view/v-evrosojuze-soglasovali-pravila-voennogo-shengena-814959-2026/",
+    "https://sputnik.by/20261210/deputaty-evroparlamenta-soglasovali-novye-pravila-voennogo-shengena-1113575033.html",
+    "https://www.interfax.ru/world/1134812",
+    "https://belta.by/world/view/inostrannye-hakery-vzlomali-sistemy-kiberkomandovanija-vooruzhennyh-sil-ssha-smi-814967-2026/",
+    "https://www.kommersant.ru/doc/9168448",
+    "https://report.az/ru/drugie-strany/zelenskij-ukraina-porazila-zavod-rf-po-proizvodstvu-detalej-dlya-raket-iskander",
+    "https://www.c4isrnet.com/electronic-warfare/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/",
+    "https://www.defensenews.com/cyber/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/",
+    "https://sputnik.by/20261210/yaponiya-razmestila-raketnye-kompleksy-na-ostrove-khokkaydo-1113611524.html",
+    "https://www.kommersant.ru/doc/9168460",
+    "https://www.rbc.ru/politics/10/12/2026/6b1ae2eb1b6c4a175541f2e6",
+    "https://tass.ru/armiya-i-opk/28405925",
+    "https://tass.ru/mezhdunarodnaya-panorama/28405989",
+    "https://tass.ru/ekonomika/28405871",
+    "https://ukdefencejournal.org.uk/anduril-uk-picked-to-build-apache-loyal-wingman-drones/",
+    "https://breakingdefense.com/2026/12/uk-selects-anduril-for-apache-drone-wingman-project/",
+    "https://report.az/ru/drugie-strany/v-polshe-proveli-pervye-ispytaniya-sistemy-pvo-san",
+    "https://vpk.name/news/1178731_turnir_novogodnii_draiv_v_pinco_kazino_250_000_000__v_glavnoi_zimnei_gonke.html",
+    "https://www.kommersant.ru/doc/9168514",
+    "https://tass.ru/proisshestviya/28406129",
+    "https://vpk.name/news/1178682_kalashnikov_otgruzil_zakazchiku_boevye_poyasa_ztms.html",
+    "https://topwar.ru/294994-su-30-nad-meshhedom-tegeran-mog-poluchit-rossijskie-istrebiteli-ranshe-sroka.html",
+    "https://defence-ua.com/army_and_war/chomu_zamist_znischenih_mig_29_ta_su_24_sirija_hoche_kupiti_v_kataru_mirage_2000_potribni_zsu_a_ne_novi_litaki_v_rf-24981.html",
+    "https://vpk.name/news/1178943_putin_rassvet_narastyat_v_2027_godu_no_sistema_effektivna_uzhe_seichas.html",
+    "https://topwar.ru/294999-putin-rassvet-narastjat-v-2027-godu-no-sistema-jeffektivna-uzhe-sejchas.html",
+    "https://vpk.name/news/1178781_rubio_ukraina_i_strany_blizhnego_vostoka_konkuriruyut_za_rakety-perehvatchiki.html",
+    "https://tass.ru/proisshestviya/28406315",
+    "https://www.kommersant.ru/doc/9167591",
+    "https://www.vedomosti.ru/politics/news/2026/12/11/1419939-obyavil-ssha",
+    "https://www.kommersant.ru/doc/9168559",
+    "https://ru.sputnik.kz/20261211/ssha-i-yuzhnuyu-koreyu-nazvali-potentsialnymi-tselyami-yadernykh-sil-kndr--69255609.html",
+    "https://www.interfax.ru/russia/1134894",
+    "https://www.kommersant.ru/doc/9168582",
+    "https://www.rbc.ru/politics/11/12/2026/6b1b79e90c3b9d5eb2c54aa6",
+    "https://tass.ru/proisshestviya/28407037",
+    "https://tass.ru/proisshestviya/28407009",
+    "https://tass.ru/proisshestviya/28406895",
+    "https://www.interfax.ru/russia/1134899",
+    "https://www.interfax.ru/russia/1134893",
+    "https://www.kommersant.ru/doc/9168553",
+    "https://www.kommersant.ru/doc/9168662",
+    "https://www.ng.ru/news/852741.html",
+    "https://www.vedomosti.ru/politics/news/2026/12/11/1419955-sistemi-pvo",
+    "https://uz.sputniknews.ru/20261211/rossiyskie-voennye-osvobodili-tixiy-bor-v-xarkovskoy-oblasti-62679093.html",
+    "https://sputnik.by/20261211/rossiyskaya-armiya-osvobodila-tikhiy-bor-v-kharkovskoy-oblasti-1113627842.html",
+    "https://tvzvezda.ru/news/20261211126-PFTSJ.html",
+    "https://topwar.ru/295036-vs-rf-osvobodili-tihij-bor-v-harkovskoj-oblasti-i-vyshli-k-bugaevke.html",
+    "https://tass.ru/proisshestviya/28408721",
+    "https://www.kommersant.ru/doc/9182564",
+    "https://www.rbc.ua/ukr/news/shche-pivtori-tisyachi-fpv-droniv-poyihali-1796991158.html",
+    "https://tvzvezda.ru/news/202612111344-0f6ig.html",
+    "https://sputnik.by/20261211/khrenin-chislo-ucheniy-nato-na-granitse-s-belarusyu-umenshilos-1113652934.html",
+    "https://www.ng.ru/news/852781.html",
+    "https://tass.ru/mezhdunarodnaya-panorama/28409455",
+    "https://www.interfax.ru/moscow/1135111",
+    "https://www.kommersant.ru/doc/9182946",
+    "https://tass.ru/proisshestviya/28409813",
+    "https://www.kommersant.ru/doc/9182835",
+    "https://www.kommersant.ru/doc/9182815",
+    "https://topwar.ru/295079-putin-i-tramp-dogovorilis-o-novogodnem-peremirii-po-vsej-linii-fronta.html",
+    "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles/",
+    "https://defence-blog.com/carnegie-robotics-wins-605-7m-deal-for-u-s-army-autonomous-convoy-trucks/",
+    "https://tass.ru/politika/28410233",
+    "https://www.rbc.ru/politics/12/12/2026/6b1c7c93a7f9f1800da2ffe3",
+    "https://tass.ru/mezhdunarodnaya-panorama/28410403",
+    "https://tvzvezda.ru/news/20261212121-iwkQJ.html",
+    "https://www.vedomosti.ru/politics/news/2026/12/12/1420262-iran-o-perehvate",
+    "https://tass.ru/mezhdunarodnaya-panorama/28410341",
+    "https://sputnik-georgia.ru/20261211/302174427.html",
+    "https://tj.sputniknews.ru/20261211/pobeda-putin-konets-svo-1083129682.html",
+    "https://www.kommersant.ru/doc/9183328",
+    "https://tass.ru/mezhdunarodnaya-panorama/28410465",
+    "https://tvzvezda.ru/news/20261212115-qd9nv.html",
+    "https://report.az/ru/drugie-strany/iz-za-moshnyh-vzryvov-na-oboronnom-predpriyatii-v-serbii-postradali-neskolko-chelovek",
+    "https://tengrinews.kz/europe/seriya-moschnyih-vzryivov-progremela-oboronnom-zavode-serbii-615139/",
+    "https://iz.ru/2218164/v-serbii-proizoshla-seriia-vzryvov-na-oboronnom-predpriiatii-izi",
+    "https://topwar.ru/295091-serija-vzryvov-progremela-na-voennom-zavode-v-serbskoj-stolice-belgrade.html",
+    "https://topwar.ru/295090-pervyj-pogibshij-general-vsu-za-chetyre-goda-chto-izvestno-o-vzryve-v-kieve.html",
+    "https://www.rbc.ru/photoslider/6b1d041abee36418a78193e1",
+    "https://www.rbc.ru/rbcfreenews/6b1d0211d5a2f515bf1334fa",
+    "https://tass.ru/proisshestviya/28411065",
+    "https://www.rbc.ru/society/12/12/2026/6b1cfe2a80595b5180102ccd",
+    "https://www.interfax.ru/world/1135166",
+    "https://www.interfax.ru/world/1135157",
+    "https://24.kg/article/moshnye-vzryvy-progremeli-na-oboronnom-zavode-pod-belgradom",
+    "https://www.kommersant.ru/doc/9183412",
+    "https://tass.ru/proisshestviya/28411161",
+    "https://www.interfax.ru/russia/1135165",
+    "https://tass.ru/proisshestviya/28411005",
+    "https://www.kommersant.ru/doc/9182799",
+    "https://tengrinews.kz/europe/na-esch-odnom-oboronnom-zavode-v-serbii-vspyihnul-pojar-615145/",
+    "https://www.kommersant.ru/doc/9183420",
+    "https://tass.ru/mezhdunarodnaya-panorama/28411205"
+  ],
+  "done": {
+    "poll": "2026-12-11",
+    "digest": "2026-12-10",
+    "events": "2026-12-09"
+  }
+}
