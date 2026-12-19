@@ -1,0 +1,3697 @@
+{
+  "posted": [
+    {
+      "t": 1797347295,
+      "tokens": [
+        "lenovo",
+        "legion",
+        "intel",
+        "arc",
+        "extreme",
+        "утечка",
+        "раскрывает",
+        "версию",
+        "серьёзным",
+        "приростом",
+        "мощности",
+        "thunderbolt",
+        "amd",
+        "больше",
+        "единственный",
+        "вариант",
+        "готовит",
+        "чипе"
+      ],
+      "ents": [
+        "legion",
+        "intel",
+        "arc",
+        "extreme",
+        "thunderbolt",
+        "lenovo"
+      ],
+      "title": "AMD больше не единственный вариант: Lenovo готовит Legion Go на чипе Intel Arc G3 Extreme",
+      "link": "https://3dnews.ru/1152656",
+      "msg_id": 160,
+      "score": 11.84,
+      "cat": "Игры",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "PlayGround.ru",
+        "3DNews"
+      ],
+      "sum": "Lenovo готовится выпустить портативную консоль Legion Go Gen 2 на процессоре Intel Arc G3 Extreme. Она получит 8,8-дюймовый OLED-дисплей PureSight, а также съёмные контроллеры TrueStrike с TMR-джойстиками. Цена и дата выпуска устройства пока неизвестны.",
+      "tags": "#Игры #КитайБудущего"
+    },
+    {
+      "t": 1797353047,
+      "tokens": [
+        "телевизоры",
+        "samsung",
+        "tcl",
+        "hisense",
+        "поймали",
+        "мухлеже",
+        "время",
+        "тестов",
+        "тестовых",
+        "картинках",
+        "изображение",
+        "лучше",
+        "чем",
+        "реальности",
+        "rtings",
+        "обнаружила",
+        "прошивках",
+        "телевизоров",
+        "механизмы",
+        "распознавания"
+      ],
+      "ents": [
+        "samsung",
+        "tcl",
+        "hisense"
+      ],
+      "title": "RTINGS обнаружила в прошивках телевизоров LG, Samsung, TCL и Hisense механизмы распознавания тестов",
+      "link": "https://www.playground.ru/misc/news/rtings_obnaruzhila_v_proshivkah_televizorov_lg_samsung_tcl_i_hisense_mehanizmy_raspoznavaniya_testov-1899777#utm_source=rss&utm_medium=referral&utm_campaign=news",
+      "msg_id": 161,
+      "score": 11.52,
+      "cat": "Бытовая техника",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "iXBT",
+        "PlayGround.ru"
+      ],
+      "sum": "Специалисты RTINGS, занимающиеся независимым тестированием телевизоров и мониторов, обнаружили в прошивках телевизоров нескольких крупных производителей механизмы, предназначенные для распознавания тестовых изображений.",
+      "tags": "#БытоваяТехника #КитайБудущего"
+    },
+    {
+      "t": 1797357889,
+      "tokens": [
+        "path",
+        "exile",
+        "drunken",
+        "goddess",
+        "reflux",
+        "лидеры",
+        "еженедельного",
+        "чарта",
+        "steam"
+      ],
+      "ents": [
+        "exile",
+        "drunken",
+        "goddess",
+        "reflux",
+        "steam"
+      ],
+      "title": "Path of Exile 2 и Drunken Goddess Reflux — лидеры еженедельного чарта Steam",
+      "link": "https://stopgame.ru/newsdata/73905/path_of_exile_2_i_drunken_goddess_reflux_lidery_ezhenedelnogo_charta_steam",
+      "msg_id": 162,
+      "score": 7.82,
+      "cat": "Игры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "StopGame"
+      ],
+      "sum": "Недолго у Warhammer 40,000: Dawn of War IV получилось побыть лидером еженедельного чарта Steam. В промежутке с 8-го по 15 декабря в общем перечне первое место заняла уже Path of Exile 2, которая вышла из раннего доступа.",
+      "tags": "#Игры #КитайБудущего"
+    },
+    {
+      "t": 1797362894,
+      "tokens": [
+        "cyberhero",
+        "showcases",
+        "engineai",
+        "humanoid",
+        "robot",
+        "teleoperation",
+        "shenzhen"
+      ],
+      "ents": [
+        "engineai",
+        "shenzhen"
+      ],
+      "title": "CyberHero демонстрирует дистанционное управление роботом-гуманоидом EngineAI в Шэньчжэне",
+      "link": "https://roboticsandautomationnews.com/2026/12/15/cyberhero-showcases-engineai-humanoid-robot-teleoperation-in-shenzhen/108743/",
+      "msg_id": 163,
+      "score": 9.49,
+      "cat": "Робототехника",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Robotics & Automation News"
+      ],
+      "sum": "Спортивная инициатива роботов CyberHero продемонстрировала роботов-гуманоидов, управляемых людьми, на мероприятии в Шэньчжэне, Китай, с участием стримера IShowSpeed.",
+      "tags": "#Робототехника #КитайБудущего #Роботы #Шэньчжэнь"
+    },
+    {
+      "t": 1797367447,
+      "tokens": [
+        "китайские",
+        "стримеры",
+        "остались",
+        "без",
+        "gta",
+        "крупнейшие",
+        "платформы",
+        "страны",
+        "заблокировали",
+        "трансляции",
+        "игры"
+      ],
+      "ents": [
+        "gta"
+      ],
+      "title": "Китайские стримеры остались без GTA VI: крупнейшие платформы страны заблокировали трансляции игры",
+      "link": "https://www.playground.ru/gta_6/news/kitajskie_strimery_ostalis_bez_gta_vi_krupnejshie_platformy_strany_zablokirovali_translyatsii_igry-1899975#utm_source=rss&utm_medium=referral&utm_campaign=news",
+      "msg_id": 164,
+      "score": 8.9,
+      "cat": "Игры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "PlayGround.ru"
+      ],
+      "sum": "Менее чем через месяц после релиза Grand Theft Auto VI крупнейшие китайские стриминговые платформы прекратили трансляции игры. Ограничения затронули Bilibili, Douyin (китайскую версию TikTok), Kuaishou, Xiaohongshu, Huya и Douyu.",
+      "tags": "#Игры #КитайБудущего"
+    },
+    {
+      "t": 1797371594,
+      "tokens": [
+        "раскрыты",
+        "характеристики",
+        "oneplus",
+        "16r",
+        "который",
+        "выйдет",
+        "2027",
+        "году",
+        "9000",
+        "мач",
+        "100",
+        "ip69",
+        "snapdragon",
+        "gen"
+      ],
+      "ents": [
+        "oneplus",
+        "ip69",
+        "snapdragon",
+        "gen"
+      ],
+      "title": "Раскрыты характеристики OnePlus 16R, который выйдет в 2027 году: 9000 мАч, 100 Вт, IP69 и Snapdragon 8 Gen 5",
+      "link": "https://www.ixbt.com/news/2026/12/15/raskryty-xarakteristiki-oneplus-16r-kotoryi-vyidet-v-2027-godu-9000-mac-100-vt-ip69-i-snapdragon-8-gen-5.html",
+      "msg_id": 165,
+      "score": 6.2,
+      "cat": "Телефоны и гаджеты",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "iXBT"
+      ],
+      "sum": "",
+      "tags": "#ТелефоныИГаджеты #КитайБудущего"
+    },
+    {
+      "t": 1797394564,
+      "tokens": [
+        "seoul",
+        "marks",
+        "tourism",
+        "day",
+        "2026",
+        "awards",
+        "honor",
+        "hospitality",
+        "dining",
+        "health",
+        "travel"
+      ],
+      "ents": [
+        "marks",
+        "tourism",
+        "awards",
+        "honor",
+        "hospitality",
+        "dining",
+        "health",
+        "travel"
+      ],
+      "title": "Сеул отмечает День туризма как награду 2026 года в сфере гостеприимства, питания и медицинского туризма",
+      "link": "https://www.travelandtourworld.com/news/article/seoul-tourism-day-2026-awards-hospitality-dining-health/",
+      "msg_id": 167,
+      "score": 11.37,
+      "cat": "Здоровье и медицина",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Travel And Tour World"
+      ],
+      "sum": "Около 250 лидеров отрасли, ученых и учреждений собрались на плавучем острове на реке Хан 16 декабря 2026 года на восьмой ежегодный День туризма в Сеуле.",
+      "tags": "#ЗдоровьеИМедицина #КитайБудущего"
+    },
+    {
+      "t": 1797397141,
+      "tokens": [
+        "представлены",
+        "смартфоны",
+        "redmi",
+        "note",
+        "pro",
+        "max",
+        "батарея",
+        "8888",
+        "камера",
+        "меняющая",
+        "цвет",
+        "задняя",
+        "панель",
+        "series",
+        "announced",
+        "model",
+        "line"
+      ],
+      "ents": [
+        "redmi",
+        "note",
+        "pro",
+        "max"
+      ],
+      "title": "Анонсирована серия Redmi Note 18 с первой моделью Pro Max в линейке",
+      "link": "https://www.gizmochina.com/2026/12/16/redmi-note-18-series-announced-with-first-pro-max-model-in-the-line/",
+      "msg_id": 168,
+      "score": 9.6,
+      "cat": "Китай",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "iXBT",
+        "Gizmochina"
+      ],
+      "sum": "Redmi возвращает название Pro Max в свою серию Note, но на этот раз оно будет частью китайской линейки.",
+      "tags": "#Китай #КитайБудущего #Xiaomi"
+    },
+    {
+      "t": 1797399470,
+      "tokens": [
+        "china",
+        "introduces",
+        "xiake",
+        "tourist",
+        "train",
+        "day",
+        "railway",
+        "tour"
+      ],
+      "ents": [
+        "introduces",
+        "xiake",
+        "tourist",
+        "train",
+        "railway",
+        "tour"
+      ],
+      "title": "Китай представляет туристический поезд Сяке для 10-дневного тура по железной дороге",
+      "link": "https://www.travelandtourworld.com/news/article/china-introduces-xiake-tourist-train-for-a-10-day-railway-tour/",
+      "msg_id": 169,
+      "score": 9.34,
+      "cat": "Курорты и путешествия",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Travel And Tour World"
+      ],
+      "sum": "Новый китайский туристический поезд Сяке завершил свой первый пробный рейс с железнодорожного вокзала Пекина Фэнтай перед запланированным дальним путешествием 22 декабря 2026 года.",
+      "tags": "#КурортыИПутешествия #КитайБудущего #Пекин"
+    },
+    {
+      "t": 1797401971,
+      "tokens": [
+        "byd",
+        "challenges",
+        "land",
+        "rover",
+        "defender",
+        "design",
+        "rights",
+        "sales",
+        "ban"
+      ],
+      "ents": [
+        "land",
+        "rover",
+        "defender"
+      ],
+      "title": "BYD оспаривает права на дизайн Land Rover Defender в Великобритании после запрета Ti 7 в ЕС",
+      "link": "https://carnewschina.com/2026/12/15/byd-challenges-land-rover-defender-design-rights-in-uk-after-ti7-eu-ban/",
+      "msg_id": 170,
+      "score": 8.5,
+      "cat": "Машины",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "CnEVPost",
+        "CarNewsChina"
+      ],
+      "sum": "BYD подала спор с Jaguar Land Rover в Высокий суд Великобритании, требуя признать недействительными права на дизайн Defender, поскольку Ti 7 готовится к запуску в Великобритании.",
+      "tags": "#Машины #КитайБудущего #BYD"
+    },
+    {
+      "t": 1797406011,
+      "tokens": [
+        "представлен",
+        "мощный",
+        "фонарь",
+        "xiaomi",
+        "который",
+        "светит",
+        "410",
+        "метров",
+        "работает",
+        "часов"
+      ],
+      "ents": [
+        "xiaomi"
+      ],
+      "title": "Представлен мощный фонарь Xiaomi, который светит на 410 метров и работает 30 часов",
+      "link": "https://www.ixbt.com/news/2026/12/16/predstavlen-moshhnyi-fonar-xiaomi-kotoryi-svetit-na-410-metrov-i-rabotaet-30-casov.html",
+      "msg_id": 171,
+      "score": 8.28,
+      "cat": "Города",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "iXBT"
+      ],
+      "sum": "",
+      "tags": "#Города #КитайБудущего #Xiaomi"
+    },
+    {
+      "t": 1797409246,
+      "tokens": [
+        "byd",
+        "brings",
+        "denza",
+        "z9gt",
+        "minute",
+        "flash",
+        "charging",
+        "australia",
+        "500",
+        "chargers",
+        "bring",
+        "five",
+        "drivers",
+        "teams",
+        "local",
+        "operator"
+      ],
+      "ents": [
+        "denza",
+        "z9gt",
+        "australia"
+      ],
+      "title": "BYD привозит Denza Z9GT с 5-минутной быстрой зарядкой в ​​Австралию",
+      "link": "https://cnevpost.com/2026/12/16/byd-brings-denza-z9gt-to-australia/",
+      "msg_id": 172,
+      "score": 8.94,
+      "cat": "Машины",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "CnEVPost",
+        "Interesting Engineering"
+      ],
+      "sum": "Цена Denza Z9GT в Австралии составляет 126 087 австралийских долларов (80 820 долларов США), что делает ее самой дорогой моделью, которую BYD Group предлагала там на сегодняшний день. Полную статью читайте на CnEVPost.",
+      "tags": "#Машины #КитайБудущего #BYD"
+    },
+    {
+      "t": 1797412762,
+      "tokens": [
+        "alibaba",
+        "upgrades",
+        "happyoyster",
+        "world",
+        "model",
+        "real",
+        "time",
+        "text",
+        "control",
+        "releases",
+        "720p",
+        "generation"
+      ],
+      "ents": [
+        "happyoyster",
+        "releases",
+        "world",
+        "model",
+        "real",
+        "time",
+        "text",
+        "control",
+        "generation"
+      ],
+      "title": "Alibaba обновляет мировую модель HappyOyster с помощью текстового управления в реальном времени",
+      "link": "https://technode.com/2026/12/16/alibaba-upgrades-happyoyster-world-model-with-real-time-text-control/",
+      "msg_id": 173,
+      "score": 8.7,
+      "cat": "Китай",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "TechNode",
+        "Pandaily"
+      ],
+      "sum": "Во вторник Alibaba выпустила HappyOyster 1.5, обновленную модель мира, которая позволяет пользователям изменять интерактивную среду с помощью текстовых инструкций во время ее изучения.",
+      "tags": "#Китай #КитайБудущего"
+    },
+    {
+      "t": 1797415880,
+      "tokens": [
+        "geely",
+        "begins",
+        "autonomous",
+        "public",
+        "road",
+        "tests",
+        "china",
+        "one",
+        "step",
+        "closer",
+        "self",
+        "driving",
+        "nio",
+        "es9",
+        "cleared",
+        "maximum",
+        "highway",
+        "speed",
+        "limit"
+      ],
+      "ents": [
+        "es9",
+        "china"
+      ],
+      "title": "Geely начинает автономные дорожные испытания в Китае, что на шаг ближе к «беспилотному вождению L4»",
+      "link": "https://carnewschina.com/2026/12/16/geely-begins-autonomous-public-road-tests-in-china-one-step-closer-to-l4-self-driving/",
+      "msg_id": 174,
+      "score": 8.77,
+      "cat": "Машины",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "CarNewsChina",
+        "CnEVPost"
+      ],
+      "sum": "Geely — одна из первых китайских фирм, начавших дорожные испытания «L4», однако компания на удивление туманно рассказывает о своих достижениях. Сообщение Geely начинает автономные общественные дорожные испытания в Китае, на шаг ближе к «беспилотному вождению L4», впервые появилось на CarNewsChina.com.",
+      "tags": "#Машины #КитайБудущего #Geely"
+    },
+    {
+      "t": 1797418649,
+      "tokens": [
+        "тонн",
+        "чистейшей",
+        "воды",
+        "сенсорный",
+        "кран",
+        "встроенным",
+        "экраном",
+        "xiaomi",
+        "выпустила",
+        "очиститель",
+        "фильтром",
+        "семь",
+        "лет",
+        "подаёт",
+        "почти",
+        "литра",
+        "минуту"
+      ],
+      "ents": [
+        "xiaomi"
+      ],
+      "title": "50 тонн чистейшей воды и сенсорный кран со встроенным экраном: Xiaomi выпустила очиститель воды с фильтром на семь лет — он подаёт почти 4,4 литра в минуту",
+      "link": "https://www.ixbt.com/news/2026/12/16/50-tonn-cisteisei-vody-i-sensornyi-kran-so-vstroennym-ekranom-xiaomi-vypustila-ocistitel-vody-s-filtrom-na-sem-let-on-podaet-pocti-44-litra-v-minutu.html",
+      "msg_id": 175,
+      "score": 8.74,
+      "cat": "Бытовая техника",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "iXBT"
+      ],
+      "sum": "",
+      "tags": "#БытоваяТехника #КитайБудущего #Xiaomi"
+    },
+    {
+      "t": 1797421159,
+      "tokens": [
+        "царица",
+        "уже",
+        "доступна",
+        "genshin",
+        "impact"
+      ],
+      "ents": [
+        "genshin",
+        "impact"
+      ],
+      "title": "Царица уже доступна в Genshin Impact!",
+      "link": "https://www.igromania.ru/news/170749/tsaritsa-uzhe-dostupna-v-genshin-impact/",
+      "msg_id": 176,
+      "score": 8.8,
+      "cat": "Игры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Игромания"
+      ],
+      "sum": "16 декабря в Genshin Impact выходит версия 7.3, а вместе с ней появится Анастасия — Царица Снежной и Крио Архонт.",
+      "tags": "#Игры #КитайБудущего #miHoYo"
+    },
+    {
+      "t": 1797423831,
+      "tokens": [
+        "hong",
+        "kong",
+        "improves",
+        "travel",
+        "access",
+        "near",
+        "tai",
+        "mtr",
+        "station",
+        "diagonal",
+        "crossing"
+      ],
+      "ents": [
+        "improves",
+        "travel",
+        "access",
+        "near",
+        "tai",
+        "mtr",
+        "station",
+        "diagonal",
+        "crossing"
+      ],
+      "title": "Гонконг улучшает транспортный доступ возле станции метро Tai Wo с помощью диагонального перехода",
+      "link": "https://www.travelandtourworld.com/news/article/hong-kong-improves-travel-access-near-tai-wo-mtr-station-with-diagonal-crossing/",
+      "msg_id": 177,
+      "score": 7.72,
+      "cat": "Курорты и путешествия",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Travel And Tour World"
+      ],
+      "sum": "Источник изображения: Правительство САР Гонконг Департамент транспорта Гонконга объявил в среду о вводе в эксплуатацию диагонального пешеходного перехода на пересечении улиц Тай По Тай Во и улицы Чуй Лок, что улучшит пешеходное сообщение возле станции метро Tai Wo…",
+      "tags": "#КурортыИПутешествия #КитайБудущего"
+    },
+    {
+      "t": 1797427645,
+      "tokens": [
+        "action",
+        "intelligence",
+        "launches",
+        "duet",
+        "human",
+        "robot",
+        "shared",
+        "deployment",
+        "system",
+        "tested",
+        "hotel"
+      ],
+      "ents": [
+        "intelligence",
+        "launches",
+        "duet",
+        "human",
+        "robot",
+        "shared",
+        "deployment",
+        "system",
+        "tested",
+        "hotel"
+      ],
+      "title": "Action Intelligence запускает Duet, систему совместного развертывания человека и робота, протестированную в отеле",
+      "link": "https://pandaily.com/action-intelligence-duet-human-robot-shared-deployment-system",
+      "msg_id": 179,
+      "score": 7.0,
+      "cat": "Робототехника",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Pandaily"
+      ],
+      "sum": "Компания Action Intelligence запустила Duet, систему совместного развертывания человека и робота, в которой удаленные операторы берут на себя управление при необходимости, протестированную на задачах отеля в Сучжоу.",
+      "tags": "#Робототехника #КитайБудущего"
+    },
+    {
+      "t": 1797433745,
+      "tokens": [
+        "chinese",
+        "humanoid",
+        "robot",
+        "braves",
+        "cold",
+        "heavy",
+        "rain",
+        "manage",
+        "crowds",
+        "direct",
+        "traffic"
+      ],
+      "ents": [
+
+      ],
+      "title": "Китайский робот-гуманоид выдерживает холод -4°F и проливной дождь, чтобы управлять толпой и направлять движение транспорта",
+      "link": "https://interestingengineering.com/ai-robotics/chinese-humanoid-robot-braves-cold-heavy-rain",
+      "msg_id": 180,
+      "score": 9.98,
+      "cat": "Робототехника",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Interesting Engineering"
+      ],
+      "sum": "Китайский робот-гуманоид выдержал температуру -20°C (-4°F), помогая управлять толпой и общаться с туристами...",
+      "tags": "#Робототехника #КитайБудущего #Роботы"
+    },
+    {
+      "t": 1797435992,
+      "tokens": [
+        "lenovo",
+        "legion",
+        "y700",
+        "gen",
+        "redmagic",
+        "astra",
+        "which",
+        "gaming",
+        "tablet",
+        "should",
+        "buy"
+      ],
+      "ents": [
+        "legion",
+        "y700",
+        "gen",
+        "redmagic",
+        "astra",
+        "which",
+        "gaming",
+        "tablet",
+        "should",
+        "buy"
+      ],
+      "title": "Lenovo Legion Y700 (5-е поколение) против RedMagic Astra 2: какой игровой планшет купить?",
+      "link": "https://www.gizmochina.com/2026/12/16/lenovo-legion-y700-gen-5-vs-redmagic-astra-2/",
+      "msg_id": 181,
+      "score": 6.99,
+      "cat": "Игры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Gizmochina"
+      ],
+      "sum": "Компактные игровые планшеты становятся достаточно мощными, чтобы бросить вызов гораздо более крупным устройствам, и Lenovo Legion Y700 (Gen 5) и RedMagic Astra 2 — два наиболее интересных примера.",
+      "tags": "#Игры #КитайБудущего"
+    },
+    {
+      "t": 1797437934,
+      "tokens": [
+        "winds",
+        "meet",
+        "показали",
+        "расширение",
+        "beyond",
+        "регионом",
+        "цзяннань"
+      ],
+      "ents": [
+        "winds",
+        "meet",
+        "beyond",
+        "цзяннань"
+      ],
+      "title": "В Where Winds Meet показали расширение Beyond с регионом Цзяннань",
+      "link": "https://www.playground.ru/where_winds_meet/news/v_where_winds_meet_pokazali_rasshirenie_beyond_s_regionom_tszyannan-1900281#utm_source=rss&utm_medium=referral&utm_campaign=news",
+      "msg_id": 182,
+      "score": 8.81,
+      "cat": "Игры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "PlayGround.ru"
+      ],
+      "sum": "Разработчики Where Winds Meet представили геймплей расширения Beyond, действие которого разворачивается в Цзяннане. Ролик демонстрирует туманные водоёмы, дождливые пейзажи, новые истории, встречи и испытания.",
+      "tags": "#Игры #КитайБудущего"
+    },
+    {
+      "t": 1797440514,
+      "tokens": [
+        "китайский",
+        "суперкомпьютер",
+        "без",
+        "иностранных",
+        "чипов",
+        "решил",
+        "задачу",
+        "квантовой",
+        "химии",
+        "нобелевского",
+        "уровня"
+      ],
+      "ents": [
+
+      ],
+      "title": "Китайский суперкомпьютер без иностранных чипов решил задачу по квантовой химии нобелевского уровня",
+      "link": "https://3dnews.ru/1152729",
+      "msg_id": 183,
+      "score": 6.33,
+      "cat": "Телефоны и гаджеты",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "3DNews"
+      ],
+      "sum": "Команда учёных из Китайского университета науки и технологий (University of Science and Technology of China), Хэфэйской национальной лаборатории (Hefei National Laboratory) и нескольких других научных организаций успешно использовала экзафлопсный…",
+      "tags": "#ТелефоныИГаджеты #КитайБудущего"
+    },
+    {
+      "t": 1797442468,
+      "tokens": [
+        "оказавшаяся",
+        "критической",
+        "ситуации",
+        "volvo",
+        "готовится",
+        "продать",
+        "свои",
+        "заводы",
+        "geely"
+      ],
+      "ents": [
+        "volvo",
+        "geely"
+      ],
+      "title": "Оказавшаяся в критической ситуации Volvo готовится продать свои заводы Geely",
+      "link": "https://motor.ru/news/okazavshayasya-v-kriticheskoi-situacii-volvo-gotovitsya-prodat-svoi-zavody-geely-16-12-2026.htm",
+      "msg_id": 185,
+      "score": 6.0,
+      "cat": "Машины",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Motor.ru"
+      ],
+      "sum": "Шведская газета Dagens Industri сообщает, что испытывающая финансовые трудности Volvo Cars планирует частично или полностью продать свои заводы в бельгийском Генте и китайском Чэнду компаниям, входящим в сферу влияния Geely.",
+      "tags": "#Машины #КитайБудущего #Geely"
+    },
+    {
+      "t": 1797444555,
+      "tokens": [
+        "inside",
+        "siemens",
+        "humanoid",
+        "robot",
+        "tests",
+        "pia",
+        "automation",
+        "agibot"
+      ],
+      "ents": [
+        "siemens’",
+        "pia",
+        "automation",
+        "agibot"
+      ],
+      "title": "Внутри испытаний гуманоидных роботов Siemens с помощью PIA Automation и AGIBOT",
+      "link": "https://www.therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and-agibot/",
+      "msg_id": 186,
+      "score": 6.92,
+      "cat": "Робототехника",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "The Robot Report"
+      ],
+      "sum": "В настоящее время AGIBOT и PIA Automation работают над уменьшением потенциальных источников ошибок для робота и дальнейшим повышением стабильности процесса. Сообщение «Внутри испытаний гуманоидных роботов Siemens с помощью PIA Automation и AGIBOT» впервые появилось в журнале The Robot Report.",
+      "tags": "#Робототехника #КитайБудущего #Роботы"
+    },
+    {
+      "t": 1797447066,
+      "tokens": [
+        "byd",
+        "launches",
+        "2027",
+        "qin",
+        "plus",
+        "china",
+        "rwd",
+        "505",
+        "cltc",
+        "range",
+        "000",
+        "usd",
+        "third",
+        "gen",
+        "starting",
+        "below"
+      ],
+      "ents": [
+        "qin",
+        "plus",
+        "rwd",
+        "cltc",
+        "usd"
+      ],
+      "title": "BYD запускает 2027 Qin Plus EV в Китае: задний привод, запас хода CLTC 505 км, от 15 000 долларов США",
+      "link": "https://carnewschina.com/2026/12/16/byd-launches-2027-qin-plus-ev-in-china-rwd-505-km-cltc-range-from-15000-usd/",
+      "msg_id": 187,
+      "score": 6.0,
+      "cat": "Машины",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "CarNewsChina",
+        "CnEVPost"
+      ],
+      "sum": "Сегодня BYD представила в Китае электромобиль Qin Plus 2027 года. Компактный электрический седан доступен в двух комплектациях по цене 99 900 юаней (15 000 долларов США) и 109 900 юаней (16 400 долларов США).",
+      "tags": "#Машины #КитайБудущего #BYD #Электромобили"
+    },
+    {
+      "t": 1797449226,
+      "tokens": [
+        "мордобой",
+        "про",
+        "город",
+        "крепость",
+        "гонконге",
+        "9th",
+        "dragon",
+        "стартует",
+        "января",
+        "2027"
+      ],
+      "ents": [
+        "гонконге",
+        "dragon"
+      ],
+      "title": "Мордобой про город-крепость в Гонконге The 9th Dragon стартует 28 января 2027-го",
+      "link": "https://stopgame.ru/newsdata/73928/mordoboy_pro_gorod_krepost_v_gonkonge_the_9th_dragon_startuet_28_yanvarya_2027_go",
+      "msg_id": 188,
+      "score": 8.03,
+      "cat": "Города",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "StopGame"
+      ],
+      "sum": "Трейлер с анонсом даты релиза The 9th Dragon.… […]",
+      "tags": "#Города #КитайБудущего"
+    },
+    {
+      "t": 1797451142,
+      "tokens": [
+        "китай",
+        "способен",
+        "выпускать",
+        "млн",
+        "передовых",
+        "чипов",
+        "год",
+        "это",
+        "проблема"
+      ],
+      "ents": [
+
+      ],
+      "title": "Китай способен выпускать 2,6 млн передовых чипов в год — и это проблема",
+      "link": "https://www.ixbt.com/news/2026/12/16/kitai-sposoben-vypuskat-26-mln-peredovyx-cipov-v-god-i-eto-problema.html",
+      "msg_id": 189,
+      "score": 6.48,
+      "cat": "Телефоны и гаджеты",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "iXBT"
+      ],
+      "sum": "",
+      "tags": "#ТелефоныИГаджеты #КитайБудущего"
+    },
+    {
+      "t": 1797453337,
+      "tokens": [
+        "сингапуре",
+        "сертифицировали",
+        "новый",
+        "смартфон",
+        "xiaomi",
+        "27011pc78g",
+        "это",
+        "может",
+        "быть",
+        "poco",
+        "pro",
+        "max",
+        "дюймовым",
+        "экраном",
+        "батареей",
+        "000",
+        "мач"
+      ],
+      "ents": [
+        "xiaomi",
+        "pc78g",
+        "это",
+        "poco",
+        "pro",
+        "max"
+      ],
+      "title": "В Сингапуре сертифицировали новый смартфон Xiaomi 27011PC78G. Это может быть Poco X9 Pro Max с 7-дюймовым экраном и батареей 11 000 мАч",
+      "link": "https://www.ixbt.com/news/2026/12/16/v-singapure-sertificirovali-novyi-smartfon-xiaomi-27011pc78g-eto-mozet-byt-poco-x9-pro-max-s-7-diuimovym-ekranom-i-batareei-11-000-mac.html",
+      "msg_id": 190,
+      "score": 6.86,
+      "cat": "Телефоны и гаджеты",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "iXBT"
+      ],
+      "sum": "",
+      "tags": "#ТелефоныИГаджеты #КитайБудущего #Xiaomi"
+    },
+    {
+      "t": 1797455855,
+      "tokens": [
+        "bytedance",
+        "launches",
+        "seedance",
+        "improved",
+        "editing",
+        "extension",
+        "volcano",
+        "engine",
+        "model",
+        "stronger"
+      ],
+      "ents": [
+        "seedance",
+        "volcano",
+        "engine",
+        "launches",
+        "model",
+        "stronger",
+        "editing",
+        "extension"
+      ],
+      "title": "ByteDance запускает Seedance 2.6 с улучшенным редактированием видео и расширениями",
+      "link": "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/",
+      "msg_id": 191,
+      "score": 6.0,
+      "cat": "Телефоны и гаджеты",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "TechNode",
+        "Pandaily"
+      ],
+      "sum": "ByteDance в среду представила Seedance 2.6 на конференции Volcano Engine FORCE в Шанхае, представив флагманскую и Flash-версии своей модели генерации видео. Компания планирует представить модели на этой неделе, после чего последует доступ к API.",
+      "tags": "#ТелефоныИГаджеты #КитайБудущего #Шанхай"
+    },
+    {
+      "t": 1797458208,
+      "tokens": [
+        "встречайте",
+        "долгожданную",
+        "царицу",
+        "нового",
+        "игрового",
+        "персонажа",
+        "genshin",
+        "impact"
+      ],
+      "ents": [
+        "царицу",
+        "genshin",
+        "impact"
+      ],
+      "title": "Встречайте долгожданную Царицу — нового игрового персонажа в Genshin Impact!",
+      "link": "https://kanobu.ru/news/vstrechajte-dolgozhdannuyu-tsaritsu-novogo-igrovogo-personazha-v-genshin-impact-516672/",
+      "msg_id": 192,
+      "score": 6.0,
+      "cat": "Игры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Канобу"
+      ],
+      "sum": "Обложка: Genshin Impact 16 декабря вместе с обновлением 7.3 в Genshin Impact появится Анастасия — пятизвездочная Крио лучница, известная как Царица Снежной.",
+      "tags": "#Игры #КитайБудущего #miHoYo"
+    },
+    {
+      "t": 1797481708,
+      "tokens": [
+        "byd",
+        "denza",
+        "reaches",
+        "400",
+        "000",
+        "production",
+        "units",
+        "competition",
+        "grows",
+        "china",
+        "hits"
+      ],
+      "ents": [
+        "denza"
+      ],
+      "title": "Производство Denza D9 от BYD достигает 400 000 единиц, поскольку конкуренция в Китае растет",
+      "link": "https://carnewschina.com/2026/12/17/byds-denza-d9-reaches-400000-production-units-as-competition-grows-in-china/",
+      "msg_id": 193,
+      "score": 8.64,
+      "cat": "Машины",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "CarNewsChina",
+        "CnEVPost"
+      ],
+      "sum": "Производство Denza D9 от BYD достигло 400 000 единиц, в то время как спрос на охлаждение и ужесточение конкуренции оказывают давление на MPV премиум-класса в Китае.",
+      "tags": "#Машины #КитайБудущего #BYD"
+    },
+    {
+      "t": 1797484469,
+      "tokens": [
+        "senate",
+        "passes",
+        "chinese",
+        "car",
+        "ban",
+        "bill",
+        "raising",
+        "ownership",
+        "limits",
+        "house",
+        "vote",
+        "next",
+        "cars",
+        "least",
+        "until",
+        "2042"
+      ],
+      "ents": [
+
+      ],
+      "title": "Сенат США одобрил запрет на автомобили в Китае как минимум до 2042 года",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3378388/us-senate-passes-chinese-car-ban-through-least-2042",
+      "msg_id": 194,
+      "score": 11.79,
+      "cat": "Машины",
+      "sources": 3,
+      "breaking": false,
+      "srcs": [
+        "CarNewsChina",
+        "CnEVPost",
+        "SCMP China"
+      ],
+      "sum": "Через несколько часов после того, как президент Китая Си Цзиньпин покинул Соединенные Штаты и провел долгий ужин с президентом Дональдом Трампом, Сенат США в среду представил предварительный обзор предстоящих трудных времен, когда он единогласно принял закон, запрещающий китайские автомобили в США до тех пор, пока...",
+      "tags": "#Машины #КитайБудущего"
+    },
+    {
+      "t": 1797487007,
+      "tokens": [
+        "scaling",
+        "crown",
+        "jewel",
+        "china",
+        "pushes",
+        "cruise",
+        "ship",
+        "serial",
+        "production",
+        "shanghai",
+        "base"
+      ],
+      "ents": [
+
+      ],
+      "title": "Масштабирование «жемчужины короны»: Китай продвигает серийное производство круизных лайнеров на базе в Шанхае",
+      "link": "https://www.scmp.com/economy/china-economy/article/3378303/scaling-crown-jewel-china-pushes-cruise-ship-serial-production-shanghai-base",
+      "msg_id": 195,
+      "score": 7.03,
+      "cat": "Курорты и путешествия",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "SCMP Tech"
+      ],
+      "sum": "Завершив строительство двух больших круизных лайнеров отечественной постройки, Китай продвигает серийное производство, строя многомиллиардную производственную базу в Шанхае, что является ключевым шагом в его усилиях по развитию конкурентоспособного на мировом рынке круизного судостроения…",
+      "tags": "#КурортыИПутешествия #КитайБудущего #Шанхай"
+    },
+    {
+      "t": 1797489500,
+      "tokens": [
+        "игрок",
+        "потратил",
+        "часа",
+        "прокачку",
+        "персонажа",
+        "path",
+        "exile",
+        "добровольно",
+        "удалил",
+        "его",
+        "ради",
+        "всех",
+        "остальных"
+      ],
+      "ents": [
+        "path",
+        "exile"
+      ],
+      "title": "Игрок потратил 92 часа на прокачку персонажа в Path of Exile 2 и добровольно удалил его ради всех остальных",
+      "link": "https://www.playground.ru/path_of_exile_2/news/igrok_potratil_92_chasa_na_prokachku_personazha_v_path_of_exile_2_i_dobrovolno_udalil_ego_radi_vseh_ostalnyh-1900431#utm_source=rss&utm_medium=referral&utm_campaign=news",
+      "msg_id": 196,
+      "score": 8.83,
+      "cat": "Игры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "PlayGround.ru"
+      ],
+      "sum": "После полноценного релиза Path of Exile 2 среди игроков развернулась необычная гонка за достижение максимального уровня.",
+      "tags": "#Игры #КитайБудущего"
+    },
+    {
+      "t": 1797493305,
+      "tokens": [
+        "игроки",
+        "откатываются",
+        "драйверы",
+        "nvidia",
+        "почти",
+        "годичной",
+        "давности",
+        "чтобы",
+        "избавиться",
+        "фризов",
+        "arknights",
+        "endfield"
+      ],
+      "ents": [
+        "nvidia",
+        "arknights",
+        "endfield"
+      ],
+      "title": "Игроки откатываются на драйверы NVIDIA почти годичной давности, чтобы избавиться от фризов в Arknights: Endfield",
+      "link": "https://www.playground.ru/arknights_endfield/news/igroki_otkatyvayutsya_na_drajvery_nvidia_pochti_godichnoj_davnosti_chtoby_izbavitsya_ot_frizov_v_arknights_endfield-1900467#utm_source=rss&utm_medium=referral&utm_campaign=news",
+      "msg_id": 197,
+      "score": 8.92,
+      "cat": "Игры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "PlayGround.ru"
+      ],
+      "sum": "Пользователи видеокарт NVIDIA продолжают жаловаться на проблемы с производительностью в Arknights: Endfield.",
+      "tags": "#Игры #КитайБудущего"
+    },
+    {
+      "t": 1797496241,
+      "tokens": [
+        "hoyoverse",
+        "признала",
+        "что",
+        "genshin",
+        "impact",
+        "становится",
+        "всё",
+        "сложнее",
+        "удивлять",
+        "идеи",
+        "для",
+        "нового",
+        "геймплея",
+        "уже",
+        "заканчиваются"
+      ],
+      "ents": [
+        "genshin",
+        "impact"
+      ],
+      "title": "HoYoverse признала, что Genshin Impact становится всё сложнее удивлять - идеи для нового геймплея уже заканчиваются",
+      "link": "https://www.playground.ru/genshin_impact/news/hoyoverse_priznala_chto_genshin_impact_stanovitsya_vsyo_slozhnee_udivlyat_idei_dlya_novogo_gejmpleya_uzhe_zakanchivayutsya-1900462#utm_source=rss&utm_medium=referral&utm_campaign=news",
+      "msg_id": 198,
+      "score": 8.42,
+      "cat": "Игры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "PlayGround.ru"
+      ],
+      "sum": "HoYoverse назвала постепенное исчерпание идей для интересного игрового процесса одной из главных проблем дальнейшего развития Genshin Impact.",
+      "tags": "#Игры #КитайБудущего #miHoYo"
+    },
+    {
+      "t": 1797499382,
+      "tokens": [
+        "byd",
+        "denza",
+        "beats",
+        "taycan",
+        "turbo",
+        "become",
+        "world",
+        "fastest",
+        "production",
+        "nürburgring",
+        "reclaims",
+        "lap",
+        "record",
+        "porsche"
+      ],
+      "ents": [
+        "denza",
+        "taycan",
+        "turbo",
+        "nürburgring",
+        "porsche"
+      ],
+      "title": "Denza Z от BYD обогнал Taycan Turbo GT и стал самым быстрым серийным электромобилем в мире на Нюрбургринге",
+      "link": "https://carnewschina.com/2026/12/17/byds-denza-z-beats-taycan-turbo-gt-to-become-worlds-fastest-production-ev-at-the-nurburgring/",
+      "msg_id": 199,
+      "score": 8.97,
+      "cat": "Машины",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "CarNewsChina",
+        "CnEVPost"
+      ],
+      "sum": "Denza Z штурмует Нюрбургринг: электрический суперкар BYD устанавливает рекорд круга для серийного электромобиля — 6:50,964. Сообщение Denza Z от BYD обыграло Taycan Turbo GT и стало самым быстрым серийным электромобилем в мире на Нюрбургринге впервые появилось на CarNewsChina.com.",
+      "tags": "#Машины #КитайБудущего #BYD #Электромобили"
+    },
+    {
+      "t": 1797502845,
+      "tokens": [
+        "china",
+        "tightens",
+        "general",
+        "aviation",
+        "flight",
+        "approval",
+        "rules",
+        "beijing",
+        "fly",
+        "zone"
+      ],
+      "ents": [
+
+      ],
+      "title": "Китай ужесточает правила одобрения полетов авиации общего назначения в бесполетной зоне Пекина",
+      "link": "https://www.scmp.com/news/china/military/article/3378488/china-tightens-general-aviation-flight-approval-rules-beijing-no-fly-zone",
+      "msg_id": 201,
+      "score": 7.87,
+      "cat": "Курорты и путешествия",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "SCMP China"
+      ],
+      "sum": "Пекин ужесточил правила одобрения гражданских неавиационных рейсов, известных как авиация общего назначения, в пределах своей бесполетной зоны, приостановив большинство заявок и распространив ограничения на несколько юрисдикций, находящихся в подчинении Центрального управления Народно-освободительной армии…",
+      "tags": "#КурортыИПутешествия #КитайБудущего #Пекин"
+    },
+    {
+      "t": 1797506660,
+      "tokens": [
+        "seres",
+        "robotics",
+        "brand",
+        "airob",
+        "unveils",
+        "consumer",
+        "product",
+        "brio",
+        "all",
+        "around",
+        "physical",
+        "assistant"
+      ],
+      "ents": [
+        "airob",
+        "brio"
+      ],
+      "title": "Бренд робототехники Seres AIROB представляет первый потребительский продукт Brio как «универсальный физический помощник с искусственным интеллектом»",
+      "link": "https://cnevpost.com/2026/12/17/seres-robotics-brand-airob-unveils-brio/",
+      "msg_id": 202,
+      "score": 7.07,
+      "cat": "Робототехника",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "CnEVPost"
+      ],
+      "sum": "Brio имеет конструкцию с колесными ногами и был разработан совместно AIROB и Volcano Engine компании ByteDance. Полную статью читайте на CnEVPost.",
+      "tags": "#Робототехника #КитайБудущего"
+    },
+    {
+      "t": 1797508768,
+      "tokens": [
+        "цифровое",
+        "рабство",
+        "китайские",
+        "компании",
+        "нанимают",
+        "африканцев",
+        "для",
+        "фарма",
+        "ресурсов",
+        "delta",
+        "force",
+        "154",
+        "месяц"
+      ],
+      "ents": [
+        "delta",
+        "force"
+      ],
+      "title": "\"Цифровое рабство\": китайские компании нанимают африканцев для фарма ресурсов в Delta Force за $154 в месяц",
+      "link": "https://www.playground.ru/misc/news/tsifrovoe_rabstvo_kitajskie_kompanii_nanimayut_afrikantsev_dlya_farma_resursov_v_delta_force_za_154_v_mesyats-1900553#utm_source=rss&utm_medium=referral&utm_campaign=news",
+      "msg_id": 203,
+      "score": 8.77,
+      "cat": "Игры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "PlayGround.ru"
+      ],
+      "sum": "BBC опубликовала расследование о стремительно развивающемся бизнесе китайских предпринимателей в Африке. Журналисты обнаружили не менее 30 компаний в десяти и более африканских странах, нанимающих местных жителей для фарма ресурсов в онлайн-играх.",
+      "tags": "#Игры #КитайБудущего"
+    },
+    {
+      "t": 1797511464,
+      "tokens": [
+        "9000",
+        "100",
+        "200",
+        "snapdragon",
+        "gen",
+        "вентилятор",
+        "который",
+        "можно",
+        "снять",
+        "представлен",
+        "oneplus",
+        "turbo",
+        "pro"
+      ],
+      "ents": [
+        "snapdragon",
+        "gen",
+        "представлен",
+        "oneplus",
+        "turbo",
+        "pro"
+      ],
+      "title": "9000 мА·ч, 100 Вт, 200 Мп и Snapdragon 8 Gen 5 и вентилятор, который можно снять. Представлен OnePlus Turbo 7 Pro",
+      "link": "https://www.ixbt.com/news/2026/12/17/9000-mac-100-vt-200-mp-i-snapdragon-8-gen-5-i-ventiliator-kotoryi-mozno-sniat-predstavlen-oneplus-turbo-7-pro.html",
+      "msg_id": 204,
+      "score": 6.66,
+      "cat": "Телефоны и гаджеты",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "iXBT"
+      ],
+      "sum": "",
+      "tags": "#ТелефоныИГаджеты #КитайБудущего"
+    },
+    {
+      "t": 1797514968,
+      "tokens": [
+        "lenovo",
+        "готовит",
+        "legion",
+        "первый",
+        "геймерский",
+        "ноутбук",
+        "arm",
+        "процессоре",
+        "nvidia",
+        "rtx",
+        "spark"
+      ],
+      "ents": [
+        "legion",
+        "arm",
+        "nvidia",
+        "rtx",
+        "spark"
+      ],
+      "title": "Lenovo готовит Legion 7n — первый геймерский ноутбук на Arm-процессоре Nvidia RTX Spark",
+      "link": "https://3dnews.ru/1152771",
+      "msg_id": 206,
+      "score": 8.53,
+      "cat": "Игры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "3DNews"
+      ],
+      "sum": "Lenovo готовится выпустить игровой ноутбук серии Legion на платформе Nvidia RTX Spark. Компьютер получил клавиатуру с подсветкой, решётки динамиков в области шарнира и вентиляционные отверстия в задней части корпуса.",
+      "tags": "#Игры #КитайБудущего"
+    },
+    {
+      "t": 1797517753,
+      "tokens": [
+        "bytedance",
+        "unveils",
+        "seed",
+        "world",
+        "model",
+        "interactive",
+        "virtual",
+        "environments",
+        "doubao",
+        "preview",
+        "building",
+        "scenes"
+      ],
+      "ents": [
+        "seed",
+        "world",
+        "unveils",
+        "doubao",
+        "model",
+        "preview",
+        "building",
+        "interactive",
+        "scenes"
+      ],
+      "title": "ByteDance представляет модель Seed-World для интерактивных виртуальных сред",
+      "link": "https://technode.com/2026/12/16/bytedance-unveils-seed-world-model-for-interactive-virtual-environments/",
+      "msg_id": 207,
+      "score": 6.0,
+      "cat": "Китай",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "TechNode",
+        "Pandaily"
+      ],
+      "sum": "ByteDance в среду представила Seed-World 1.0 Preview, свою первую официально анонсированную мировую модель Doubao, на конференции Volcano Engine FORCE.",
+      "tags": "#Китай #КитайБудущего"
+    },
+    {
+      "t": 1797520530,
+      "tokens": [
+        "русскоязычный",
+        "стример",
+        "после",
+        "часов",
+        "гринда",
+        "принёс",
+        "жертву",
+        "персонажа",
+        "100",
+        "уровня",
+        "чтобы",
+        "стать",
+        "первым",
+        "мучеником",
+        "path",
+        "exile"
+      ],
+      "ents": [
+        "path",
+        "exile"
+      ],
+      "title": "Русскоязычный стример после 92 часов гринда принёс в жертву персонажа 100 уровня, чтобы стать первым мучеником Path of Exile 2",
+      "link": "https://3dnews.ru/1152775",
+      "msg_id": 208,
+      "score": 8.84,
+      "cat": "Игры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "3DNews"
+      ],
+      "sum": "Не успела версия 1.0 амбициозного фэнтезийного ролевого экшена Path of Exile 2 от новозеландской студии Grinding Gear Games выйти в релиз, как уже получила первого мученика. Официального. Источник изображений: Grinding Gear Games",
+      "tags": "#Игры #КитайБудущего"
+    },
+    {
+      "t": 1797522877,
+      "tokens": [
+        "oneplus",
+        "turbo",
+        "company",
+        "000mah",
+        "battery",
+        "smartphone",
+        "pro",
+        "launches",
+        "snap",
+        "cooling",
+        "fan",
+        "185hz",
+        "display"
+      ],
+      "ents": [
+        "turbo",
+        "pro"
+      ],
+      "title": "OnePlus Turbo 7 — первый смартфон компании с аккумулятором емкостью 10 000 мАч.",
+      "link": "https://www.gizmochina.com/2026/12/17/oneplus-turbo-7-is-companys-first-10000mah-battery-smartphone/",
+      "msg_id": 209,
+      "score": 7.05,
+      "cat": "Игры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Gizmochina"
+      ],
+      "sum": "OnePlus анонсировала Turbo 7 Pro с пристегивающимся охлаждающим вентилятором, но если вам нужна не только игра, но и батарея, то вам нужен стандартный Turbo 7. Это первый телефон OnePlus с аккумулятором емкостью 10 000 мАч, его цена начинается от 2999 юаней (~ 447 долларов США).",
+      "tags": "#Игры #КитайБудущего"
+    },
+    {
+      "t": 1797524959,
+      "tokens": [
+        "china",
+        "hybrid",
+        "robot",
+        "climbs",
+        "steps",
+        "carries",
+        "154",
+        "pounds",
+        "across",
+        "challenging",
+        "terrain"
+      ],
+      "ents": [
+        "hybrid"
+      ],
+      "title": "Китай: Гибридный робот поднимается по ступенькам высотой 25 см и переносит 154 фунта по сложной местности",
+      "link": "https://interestingengineering.com/ai-robotics/china-robot-climbs-steps-carries-weight",
+      "msg_id": 210,
+      "score": 8.0,
+      "cat": "Робототехника",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Interesting Engineering"
+      ],
+      "sum": "Китайская компания DEEP Robotics выпустила нового первоклассного робота, который использует как колеса, так и ноги...",
+      "tags": "#Робототехника #КитайБудущего"
+    },
+    {
+      "t": 1797527578,
+      "tokens": [
+        "oneplus",
+        "140w",
+        "charger",
+        "lets",
+        "fast",
+        "charge",
+        "any",
+        "three",
+        "ports"
+      ],
+      "ents": [
+
+      ],
+      "title": "Новое зарядное устройство OnePlus мощностью 140 Вт позволяет быстро заряжать его от любого из трех портов.",
+      "link": "https://www.gizmochina.com/2026/12/17/oneplus-140w-three-port-supervooc-charger-launch-specs-price/",
+      "msg_id": 211,
+      "score": 5.81,
+      "cat": "Телефоны и гаджеты",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Gizmochina"
+      ],
+      "sum": "У OnePlus сегодня были не только телефоны. Наряду с OnePlus Turbo 7 Pro и OnePlus Turbo 7 емкостью 10 000 мАч компания также анонсировала в Китае новое трехпортовое зарядное устройство SuperVOOC OnePlus мощностью 140 Вт.",
+      "tags": "#ТелефоныИГаджеты #КитайБудущего"
+    },
+    {
+      "t": 1797529599,
+      "tokens": [
+        "china",
+        "000",
+        "ton",
+        "liaoning",
+        "carrier",
+        "breaks",
+        "deployment",
+        "record",
+        "two",
+        "months",
+        "sea"
+      ],
+      "ents": [
+        "liaoning"
+      ],
+      "title": "Китайский авианосец «Ляонин» водоизмещением 66 000 тонн побил рекорд развертывания, проведя в море более двух месяцев",
+      "link": "https://interestingengineering.com/military/liaoning-carrier-group-sets-record",
+      "msg_id": 213,
+      "score": 5.31,
+      "cat": "Китай",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Interesting Engineering"
+      ],
+      "sum": "Первый китайский авианосец «Ляонин» провел в дальнем море более двух месяцев.",
+      "tags": "#Китай #КитайБудущего"
+    },
+    {
+      "t": 1797531470,
+      "tokens": [
+        "china",
+        "impose",
+        "export",
+        "controls",
+        "certain",
+        "legged",
+        "robot",
+        "items"
+      ],
+      "ents": [
+
+      ],
+      "title": "Китай введет экспортный контроль на некоторые виды роботов на ногах",
+      "link": "https://roboticsandautomationnews.com/2026/12/17/china-to-impose-export-controls-on-certain-legged-robot-items/108840/",
+      "msg_id": 214,
+      "score": 7.89,
+      "cat": "Робототехника",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Robotics & Automation News"
+      ],
+      "sum": "Новые правила Китая распространяются на определенных роботов с ногами и связанные с ними компоненты, программное обеспечение и технологии; они не налагают полный запрет на роботов-гуманоидов.",
+      "tags": "#Робототехника #КитайБудущего #Роботы"
+    },
+    {
+      "t": 1797534387,
+      "tokens": [
+        "samsung",
+        "китайскую",
+        "тюрьму",
+        "экс",
+        "инженера",
+        "осудили",
+        "кражу",
+        "секретов",
+        "cxmt",
+        "для",
+        "южной",
+        "кореи"
+      ],
+      "ents": [
+        "samsung",
+        "cxmt",
+        "южной",
+        "кореи"
+      ],
+      "title": "Из Samsung — в китайскую тюрьму: экс-инженера осудили за кражу секретов CXMT для Южной Кореи",
+      "link": "https://3dnews.ru/1152786",
+      "msg_id": 215,
+      "score": 6.86,
+      "cat": "Китай",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "3DNews"
+      ],
+      "sum": "Китайский суд приговорил бывшего инженера Samsung Electronics к восьми годам лишения свободы по обвинению в шпионаже в пользу Южной Кореи, сообщила Reuters дочь специалиста.",
+      "tags": "#Китай #КитайБудущего"
+    },
+    {
+      "t": 1797536647,
+      "tokens": [
+        "honor",
+        "arri",
+        "открыли",
+        "совместную",
+        "лабораторию",
+        "мобильной",
+        "съёмки",
+        "займутся",
+        "светом",
+        "цветом",
+        "портретами"
+      ],
+      "ents": [
+        "arri"
+      ],
+      "title": "Honor и ARRI открыли совместную лабораторию мобильной съёмки: займутся светом, цветом и портретами",
+      "link": "https://www.ixbt.com/news/2026/12/17/honor-i-arri-otkryli-sovmestnuiu-laboratoriiu-mobilnoi-sieemki-zaimutsia-svetom-cvetom-i-portretami.html",
+      "msg_id": 216,
+      "score": 6.04,
+      "cat": "Китай",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "iXBT"
+      ],
+      "sum": "",
+      "tags": "#Китай #КитайБудущего"
+    },
+    {
+      "t": 1797538715,
+      "tokens": [
+        "грузовой",
+        "корабль",
+        "скоростью",
+        "7350",
+        "китайский",
+        "стартап",
+        "хочет",
+        "пересекать",
+        "тихий",
+        "океан",
+        "минут"
+      ],
+      "ents": [
+        "тихий"
+      ],
+      "title": "Грузовой корабль со скоростью 7350 км/ч: китайский стартап хочет пересекать Тихий океан за 90 минут",
+      "link": "https://www.ixbt.com/news/2026/12/17/gruzovoi-korabl-so-skorostiu-7350-kmc-kitaiskii-startap-xocet-peresekat-tixii-okean-za-90-minut.html",
+      "msg_id": 217,
+      "score": 6.92,
+      "cat": "Китай",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "iXBT"
+      ],
+      "sum": "",
+      "tags": "#Китай #КитайБудущего"
+    },
+    {
+      "t": 1797541082,
+      "tokens": [
+        "шифрование",
+        "опять",
+        "под",
+        "ударом",
+        "китайский",
+        "математик",
+        "нашёл",
+        "новый",
+        "способ",
+        "атаки",
+        "алгоритмы",
+        "биткоина",
+        "интернета",
+        "помощью",
+        "gpt",
+        "astra"
+      ],
+      "ents": [
+        "gpt",
+        "astra"
+      ],
+      "title": "Шифрование опять под ударом — китайский математик нашёл новый способ атаки на алгоритмы биткоина и интернета с помощью GPT-6.3 Astra",
+      "link": "https://3dnews.ru/1152792",
+      "msg_id": 218,
+      "score": 6.87,
+      "cat": "Китай",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "3DNews"
+      ],
+      "sum": "Китайский математик Кайи Чжан (Kaiyi Zhang) из Университета Цинхуа использовал новейшую модель OpenAI GPT-6.3 Astra для разработки нового алгоритма атаки на эллиптическую криптографию (ECC).",
+      "tags": "#Китай #КитайБудущего"
+    },
+    {
+      "t": 1797542954,
+      "tokens": [
+        "бывшего",
+        "инженера",
+        "samsung",
+        "посадили",
+        "китае",
+        "хотел",
+        "сдать",
+        "китайцев",
+        "южнокорейской",
+        "разведке",
+        "получил",
+        "восемь",
+        "лет",
+        "тюрьмы"
+      ],
+      "ents": [
+        "samsung",
+        "китае"
+      ],
+      "title": "Бывшего инженера Samsung посадили в Китае: хотел сдать китайцев южнокорейской разведке — и получил восемь лет тюрьмы",
+      "link": "https://www.ixbt.com/news/2026/12/17/byvsego-inzenera-samsung-posadili-v-kitae-xotel-sdat-kitaicev-iuznokoreiskoi-razvedke-i-polucil-vosem-let-tiurmy.html",
+      "msg_id": 219,
+      "score": 6.56,
+      "cat": "Китай",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "iXBT"
+      ],
+      "sum": "",
+      "tags": "#Китай #КитайБудущего"
+    },
+    {
+      "t": 1797566529,
+      "tokens": [
+        "nio",
+        "reveals",
+        "next",
+        "gen",
+        "et5",
+        "touring",
+        "050",
+        "wheelbase",
+        "900v",
+        "architecture",
+        "deliveries",
+        "april",
+        "2027",
+        "debut",
+        "steering",
+        "tech",
+        "et5t",
+        "longer",
+        "tighter",
+        "turning",
+        "radius"
+      ],
+      "ents": [
+        "et5",
+        "touring",
+        "april",
+        "et5t"
+      ],
+      "title": "Nio представляет ET5 Touring следующего поколения: колесная база 3050 мм, архитектура 900 В, поставки с апреля 2027 года.",
+      "link": "https://carnewschina.com/2026/12/18/nio-reveals-the-next-gen-et5-touring-3050-mm-wheelbase-900v-architecture-deliveries-from-april-2027/",
+      "msg_id": 220,
+      "score": 9.9,
+      "cat": "Машины",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "CarNewsChina",
+        "CnEVPost"
+      ],
+      "sum": "Nio делает ставку на более крупный универсал, чтобы оживить продажи, поскольку совершенно новый ET5T выходит из тени. Сообщение Nio раскрывает ET5 Touring следующего поколения: колесная база 3050 мм, архитектура 900 В, поставки с апреля 2027 года впервые появились на CarNewsChina.com.",
+      "tags": "#Машины #КитайБудущего"
+    },
+    {
+      "t": 1797569239,
+      "tokens": [
+        "china",
+        "brain",
+        "computer",
+        "interface",
+        "gains",
+        "put",
+        "ahead",
+        "tech",
+        "race"
+      ],
+      "ents": [
+
+      ],
+      "title": "Развитие интерфейса «мозг-компьютер» вывело Китай вперед в технологической гонке",
+      "link": "https://www.scmp.com/plus/news/china/science/article/3378543/chinas-brain-computer-interface-gains-put-it-ahead-tech-race",
+      "msg_id": 221,
+      "score": 10.73,
+      "cat": "Здоровье и медицина",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "SCMP China",
+        "SCMP Tech"
+      ],
+      "sum": "Разработки в области интерфейсов «мозг-компьютер» в этом году улучшили жизнь в Китае и укрепили его лидерство в новых технологиях. Пациенты начали получать NEO, первый в мире мозговой имплантат, одобренный для коммерческого использования.",
+      "tags": "#ЗдоровьеИМедицина #КитайБудущего"
+    },
+    {
+      "t": 1797573947,
+      "tokens": [
+        "byd",
+        "overseas",
+        "tech",
+        "partnership",
+        "battery",
+        "plant",
+        "begins",
+        "operations",
+        "vietnam",
+        "blade",
+        "gets",
+        "factory",
+        "outside",
+        "china",
+        "130m",
+        "usd",
+        "vietnamese"
+      ],
+      "ents": [
+        "vietnam",
+        "blade",
+        "battery",
+        "usd",
+        "vietnamese"
+      ],
+      "title": "Технология BYD Blade Battery открывает свой первый завод за пределами Китая, на вьетнамском заводе стоимостью 130 миллионов долларов США.",
+      "link": "https://carnewschina.com/2026/12/18/byds-blade-battery-tech-gets-its-first-factory-outside-china-at-a-130m-usd-vietnamese-plant/",
+      "msg_id": 222,
+      "score": 8.78,
+      "cat": "Машины",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "CnEVPost",
+        "CarNewsChina"
+      ],
+      "sum": "Первый завод по производству аккумуляторов BYD, построенный партнером за пределами Китая, открывается во Вьетнаме, но он не производит Blade 2.0. Сообщение Технология BYD Blade Battery открывает свой первый завод за пределами Китая, на вьетнамском заводе стоимостью 130 миллионов долларов США, впервые появился на CarNewsChina.com.",
+      "tags": "#Машины #КитайБудущего #BYD"
+    },
+    {
+      "t": 1797577158,
+      "tokens": [
+        "horizon",
+        "robotics",
+        "unveils",
+        "journey",
+        "autonomous",
+        "driving",
+        "chip",
+        "bpu",
+        "riemann",
+        "architecture"
+      ],
+      "ents": [
+        "robotics",
+        "unveils",
+        "journey",
+        "autonomous",
+        "driving",
+        "chip",
+        "bpu",
+        "riemann",
+        "architecture"
+      ],
+      "title": "Horizon Robotics представляет чип автономного вождения Journey 7P и BPU Riemann Architecture",
+      "link": "https://pandaily.com/horizon-robotics-journey-7p-autonomous-driving-chip-bpu-riemann",
+      "msg_id": 223,
+      "score": 9.42,
+      "cat": "Робототехника",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Pandaily"
+      ],
+      "sum": "Horizon Robotics представила свой чип Journey 7P, ориентированный на уровень 4, архитектуру BPU Riemann, собственный CV ISP и модель HSD Next Version, планируя выход на рынок в 2027 году.",
+      "tags": "#Робототехника #КитайБудущего"
+    },
+    {
+      "t": 1797580689,
+      "tokens": [
+        "winds",
+        "meet",
+        "получит",
+        "трассировку",
+        "лучей",
+        "для",
+        "теней",
+        "отражений",
+        "освещения",
+        "декабря"
+      ],
+      "ents": [
+        "winds",
+        "meet"
+      ],
+      "title": "Where Winds Meet получит трассировку лучей для теней, отражений и освещения 25 декабря",
+      "link": "https://www.playground.ru/where_winds_meet/news/where_winds_meet_poluchit_trassirovku_luchej_dlya_tenej_otrazhenij_i_osvescheniya_25_dekabrya-1900823#utm_source=rss&utm_medium=referral&utm_campaign=news",
+      "msg_id": 224,
+      "score": 8.58,
+      "cat": "Игры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "PlayGround.ru"
+      ],
+      "sum": "NetEase Games объявила, что 25 декабря в Where Winds Meet появится поддержка трассировки лучей для теней, отражений и освещения.",
+      "tags": "#Игры #КитайБудущего #NetEase"
+    },
+    {
+      "t": 1797583295,
+      "tokens": [
+        "авторы",
+        "aniimo",
+        "исправили",
+        "проблемы",
+        "запуском",
+        "android",
+        "huawei",
+        "загрузка",
+        "длинных",
+        "сцен",
+        "ускорилась",
+        "вдвое"
+      ],
+      "ents": [
+        "aniimo",
+        "android",
+        "huawei"
+      ],
+      "title": "Авторы Aniimo исправили проблемы с запуском на Android 9 и Huawei - загрузка длинных сцен ускорилась вдвое",
+      "link": "https://www.playground.ru/aniimo/news/avtory_aniimo_ispravili_problemy_s_zapuskom_na_android_9_i_huawei_zagruzka_dlinnyh_stsen_uskorilas_vdvoe-1900851#utm_source=rss&utm_medium=referral&utm_campaign=news",
+      "msg_id": 225,
+      "score": 8.66,
+      "cat": "Игры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "PlayGround.ru"
+      ],
+      "sum": "Разработчики Aniimo сообщили об исправлениях технических проблем, из-за которых на некоторых мобильных устройствах возникали чёрные экраны, зависания и сбои при запуске игры.",
+      "tags": "#Игры #КитайБудущего #Huawei"
+    },
+    {
+      "t": 1797586065,
+      "tokens": [
+        "path",
+        "exile",
+        "усилят",
+        "класс",
+        "тень",
+        "ловушки",
+        "яды",
+        "должны",
+        "наконец",
+        "справляться",
+        "толпами",
+        "врагов"
+      ],
+      "ents": [
+        "exile",
+        "тень"
+      ],
+      "title": "В Path of Exile 2 усилят класс Тень - ловушки и яды должны наконец справляться с толпами врагов",
+      "link": "https://www.playground.ru/path_of_exile_2/news/v_path_of_exile_2_usilyat_klass_ten_lovushki_i_yady_dolzhny_nakonets_spravlyatsya_s_tolpami_vragov-1900845#utm_source=rss&utm_medium=referral&utm_campaign=news",
+      "msg_id": 226,
+      "score": 8.24,
+      "cat": "Игры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "PlayGround.ru"
+      ],
+      "sum": "Grinding Gear Games готовит масштабную переработку умений Тени в Path of Exile 2. Разработчики признают, что класс хорошо показывает себя против одиночных противников, но заметно уступает другим специализациям при зачистке больших групп врагов в эндгейме.",
+      "tags": "#Игры #КитайБудущего"
+    },
+    {
+      "t": 1797588792,
+      "tokens": [
+        "гаджеты",
+        "новому",
+        "году",
+        "дюймовый",
+        "планшет",
+        "infinix",
+        "xpad",
+        "pro",
+        "киберспортивным",
+        "режимом"
+      ],
+      "ents": [
+        "новому",
+        "infinix",
+        "xpad",
+        "pro"
+      ],
+      "title": "Гаджеты к Новому году: 11-дюймовый планшет Infinix XPAD 30 Pro с ИИ и киберспортивным режимом",
+      "link": "https://3dnews.ru/1152635",
+      "msg_id": 227,
+      "score": 7.63,
+      "cat": "Игры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "3DNews"
+      ],
+      "sum": "Infinix XPAD 30 Pro — универсальный планшет для учебы, работы, творчества и развлечений.",
+      "tags": "#Игры #КитайБудущего"
+    },
+    {
+      "t": 1797591242,
+      "tokens": [
+        "hoyoverse",
+        "собирается",
+        "напрямую",
+        "усиливать",
+        "старых",
+        "героев",
+        "genshin",
+        "impact"
+      ],
+      "ents": [
+        "genshin",
+        "impact"
+      ],
+      "title": "HoYoverse не собирается напрямую усиливать старых героев Genshin Impact",
+      "link": "https://www.playground.ru/genshin_impact/news/hoyoverse_ne_sobiraetsya_napryamuyu_usilivat_staryh_geroev_genshin_impact-1900821#utm_source=rss&utm_medium=referral&utm_campaign=news",
+      "msg_id": 228,
+      "score": 7.08,
+      "cat": "Игры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "PlayGround.ru"
+      ],
+      "sum": "С выходом новых персонажей разница между их возможностями и характеристиками более старых героев Genshin Impact становится всё заметнее.",
+      "tags": "#Игры #КитайБудущего #miHoYo"
+    },
+    {
+      "t": 1797593245,
+      "tokens": [
+        "byd",
+        "legal",
+        "battle",
+        "jaguar",
+        "land",
+        "rover",
+        "escalates",
+        "australia",
+        "threatening",
+        "ti7",
+        "launch",
+        "faces",
+        "fight",
+        "defender",
+        "like"
+      ],
+      "ents": [
+        "jaguar",
+        "land",
+        "rover",
+        "australia",
+        "ti7",
+        "defender"
+      ],
+      "title": "BYD предстоит новый бой Jaguar Land Rover в Австралии из-за Defender-подобного Ti 7",
+      "link": "https://carnewschina.com/2026/12/18/jaguar-land-rover-takes-byd-to-court-in-australia-to-block-ti-7-launch/",
+      "msg_id": 229,
+      "score": 6.72,
+      "cat": "Машины",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "CnEVPost",
+        "CarNewsChina"
+      ],
+      "sum": "Компания Jaguar Land Rover (JLR) обратилась в Федеральный суд Австралии с просьбой запретить гибридному внедорожнику BYD Ti 7 попасть в местные автосалоны, утверждая, что он похож на Land Rover Defender.",
+      "tags": "#Машины #КитайБудущего #BYD"
+    },
+    {
+      "t": 1797598322,
+      "tokens": [
+        "gwm",
+        "launched",
+        "bev",
+        "variants",
+        "wey",
+        "v9x",
+        "v8x",
+        "semi",
+        "solid",
+        "state",
+        "batteries",
+        "launches",
+        "electric",
+        "suvs",
+        "230",
+        "hybrid",
+        "liquid"
+      ],
+      "ents": [
+        "bev",
+        "wey",
+        "v9x",
+        "v8x",
+        "suvs"
+      ],
+      "title": "GWM выпустила BEV-варианты Wey V9X и V8X с полутвердотельными батареями",
+      "link": "https://carnewschina.com/2026/12/18/gwm-launched-bev-variants-of-the-wey-v9x-and-v8x-with-semi-solid-state-batteries/",
+      "msg_id": 230,
+      "score": 8.7,
+      "cat": "Машины",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "CarNewsChina",
+        "CnEVPost"
+      ],
+      "sum": "Компания GWM запустила в Китае варианты BEV кроссоверов Wey V9X и V8X с полутвердотельными (жидко-твердотельными) батареями. Сообщение GWM о запуске BEV-вариантов Wey V9X и V8X с полутвердотельными батареями впервые появилось на CarNewsChina.com.",
+      "tags": "#Машины #КитайБудущего"
+    },
+    {
+      "t": 1797601213,
+      "tokens": [
+        "geely",
+        "takes",
+        "volvo",
+        "belgian",
+        "plant",
+        "get",
+        "around",
+        "europe",
+        "china",
+        "duties",
+        "sell",
+        "chengdu",
+        "stake",
+        "ghent",
+        "talks",
+        "share",
+        "production",
+        "capacity"
+      ],
+      "ents": [
+        "volvo",
+        "belgian",
+        "europe",
+        "chengdu",
+        "ghent",
+        "geely"
+      ],
+      "title": "Volvo продаст завод в Чэнду и 75% акций бельгийского завода в Генте компании Geely",
+      "link": "https://cnevpost.com/2026/12/18/volvo-sell-chengdu-plant-ghent-stake-geely/",
+      "msg_id": 232,
+      "score": 8.65,
+      "cat": "Машины",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "CarNewsChina",
+        "CnEVPost"
+      ],
+      "sum": "Geely Holding, Geely Auto и Volvo Cars создадут совместное предприятие для управления заводом в Генте, при этом Volvo планирует продать 75% акций за 343 миллиона евро (367 миллионов долларов). Полную статью читайте на CnEVPost.",
+      "tags": "#Машины #КитайБудущего #Geely"
+    },
+    {
+      "t": 1797604151,
+      "tokens": [
+        "xpeng",
+        "reportedly",
+        "spinning",
+        "turing",
+        "chip",
+        "business",
+        "seek",
+        "outside",
+        "funding",
+        "unit",
+        "following",
+        "nio",
+        "auto",
+        "seeking",
+        "external"
+      ],
+      "ents": [
+        "turing",
+        "nio",
+        "auto"
+      ],
+      "title": "Сообщается, что Xpeng выделяет бизнес по производству чипов Turing AI в поисках внешнего финансирования",
+      "link": "https://technode.com/2026/12/18/xpeng-reportedly-spinning-off-turing-ai-chip-business-to-seek-outside-funding/",
+      "msg_id": 233,
+      "score": 8.61,
+      "cat": "Машины",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "TechNode",
+        "CnEVPost"
+      ],
+      "sum": "Сообщается, что Xpeng выделяет собственный бизнес по производству чипов Turing AI и планирует привлечь внешних инвесторов.",
+      "tags": "#Машины #КитайБудущего #Шанхай #Электромобили"
+    },
+    {
+      "t": 1797606726,
+      "tokens": [
+        "meet",
+        "winners",
+        "huawei",
+        "appgallery",
+        "editors",
+        "choice",
+        "awards",
+        "2026"
+      ],
+      "ents": [
+        "huawei",
+        "appgallery",
+        "editors’",
+        "choice",
+        "awards"
+      ],
+      "title": "Встречайте победителей премии HUAWEI AppGallery Editors’ Choice Awards 2026.",
+      "link": "https://www.pocketgamer.biz/meet-the-winners-of-the-huawei-appgallery-editors-choice-awards-2026/",
+      "msg_id": 234,
+      "score": 7.4,
+      "cat": "Игры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "PocketGamer.biz"
+      ],
+      "sum": "Компания Huawei объявила победителей премии AppGallery Editors' Choice Awards 2026, отмечая седьмой ежегодный выпуск своей флагманской программы, отмечающей выдающиеся мобильные игры, приложения и коммерческих партнеров по всей Европе.",
+      "tags": "#Игры #КитайБудущего #Huawei"
+    },
+    {
+      "t": 1797608805,
+      "tokens": [
+        "ant",
+        "disney",
+        "team",
+        "bring",
+        "alipay",
+        "tap",
+        "pay",
+        "feature",
+        "shanghai",
+        "resort"
+      ],
+      "ents": [
+        "disney",
+        "alipay"
+      ],
+      "title": "Ant и Disney объединяются, чтобы внедрить функцию оплаты через кран Alipay на курорте в Шанхае",
+      "link": "https://www.scmp.com/tech/big-tech/article/3378666/ant-and-disney-team-bring-alipay-tap-and-pay-feature-shanghai-resort",
+      "msg_id": 236,
+      "score": 7.05,
+      "cat": "Телефоны и гаджеты",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "SCMP Tech"
+      ],
+      "sum": "Китайский финтех-гигант Ant Group заключил многолетнее партнерство с Disney для развертывания своих платежных терминалов на территории Шанхайского Диснейленда, что является последним признаком того, что компания ускоряет развертывание популярной платформы мобильных платежей Alipay…",
+      "tags": "#ТелефоныИГаджеты #КитайБудущего #Шанхай"
+    },
+    {
+      "t": 1797610942,
+      "tokens": [
+        "genshin",
+        "impact",
+        "developer",
+        "mihoyo",
+        "registers",
+        "website",
+        "house",
+        "model",
+        "wuyong"
+      ],
+      "ents": [
+        "impact",
+        "wuyong"
+      ],
+      "title": "Разработчик Genshin Impact miHoYo регистрирует веб-сайт для собственной модели искусственного интеллекта Wuyong",
+      "link": "https://technode.com/2026/12/18/genshin-impact-developer-mihoyo-registers-website-for-in-house-ai-model-wuyong/",
+      "msg_id": 237,
+      "score": 6.68,
+      "cat": "Игры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "TechNode"
+      ],
+      "sum": "Согласно отчетам Министерства промышленности и информационных технологий Китая, разработчик Genshin Impact miHoYo завершил подачу нормативной документации для wuyong.com, веб-сайта своей собственной модели искусственного интеллекта Wuyong.",
+      "tags": "#Игры #КитайБудущего #miHoYo"
+    },
+    {
+      "t": 1797613096,
+      "tokens": [
+        "china",
+        "opens",
+        "deep",
+        "sea",
+        "robotics",
+        "institute",
+        "model",
+        "covering",
+        "underwater",
+        "tasks"
+      ],
+      "ents": [
+
+      ],
+      "title": "Китай открывает институт глубоководной робототехники с моделью, решающей 12 подводных задач",
+      "link": "https://interestingengineering.com/ai-robotics/robotics-institute-china-seahi-ceorion",
+      "msg_id": 238,
+      "score": 6.26,
+      "cat": "Робототехника",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Interesting Engineering"
+      ],
+      "sum": "Харбинский инженерный университет и робототехническая компания Seahi открыли в Китае институт глубоководной робототехники.",
+      "tags": "#Робототехника #КитайБудущего"
+    },
+    {
+      "t": 1797614945,
+      "tokens": [
+        "redmi",
+        "note",
+        "pro",
+        "max",
+        "gets",
+        "080mah",
+        "battery",
+        "xiaomi",
+        "largest",
+        "jinshajiang",
+        "cell",
+        "yet",
+        "батарея",
+        "080",
+        "1600",
+        "циклов",
+        "летней",
+        "гарантией",
+        "которую",
+        "два",
+        "раза",
+        "заменят",
+        "бесплатно",
+        "раскрыла",
+        "бонусы",
+        "для",
+        "покупателей"
+      ],
+      "ents": [
+        "note",
+        "pro",
+        "max",
+        "xiaomi",
+        "jinshajiang",
+        "redmi"
+      ],
+      "title": "Redmi Note 18 Pro Max получил батарею емкостью 10 080 мАч, самую большую батарею Jinshajiang от Xiaomi на данный момент.",
+      "link": "https://www.gizmochina.com/2026/12/18/redmi-note-18-pro-max-gets-a-10080mah-battery-xiaomis-largest-jinshajiang-cell-yet/",
+      "msg_id": 239,
+      "score": 9.99,
+      "cat": "Машины",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Gizmochina",
+        "iXBT"
+      ],
+      "sum": "Xiaomi поделилась подробностями об аккумуляторе Redmi Note 18 Pro Max перед запуском на следующей неделе. Ранее на этой неделе Xiaomi подтвердила, что серия Redmi Note 18 будет запущена в Китае 22 декабря.",
+      "tags": "#Машины #КитайБудущего #Xiaomi"
+    },
+    {
+      "t": 1797616773,
+      "tokens": [
+        "deep",
+        "robotics",
+        "launches",
+        "heavy",
+        "duty",
+        "wheeled",
+        "legged",
+        "robot"
+      ],
+      "ents": [
+        "robotics"
+      ],
+      "title": "Deep Robotics запускает сверхмощного робота на колесных ногах",
+      "link": "https://roboticsandautomationnews.com/2026/12/18/deep-robotics-launches-heavy-duty-wheeled-legged-robot/108907/",
+      "msg_id": 241,
+      "score": 9.93,
+      "cat": "Робототехника",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Robotics & Automation News"
+      ],
+      "sum": "Компания Deep Robotics выпустила Lynx P50, сверхмощный четырехногий колесный автомобиль, предназначенный для перевозки оборудования и материалов по местности, до которой трудно добраться обычным транспортным средствам.",
+      "tags": "#Робототехника #КитайБудущего"
+    },
+    {
+      "t": 1797619216,
+      "tokens": [
+        "для",
+        "dragonsword",
+        "awakening",
+        "вышли",
+        "английская",
+        "китайская",
+        "озвучки",
+        "составе",
+        "обновления"
+      ],
+      "ents": [
+        "dragonsword",
+        "awakening"
+      ],
+      "title": "Для DragonSword: Awakening вышли английская и китайская озвучки в составе обновления 1.2",
+      "link": "https://www.playground.ru/dragonsword_awakening/news/dlya_dragonsword_awakening_vyshli_anglijskaya_i_kitajskaya_ozvuchki_v_sostave_obnovleniya_1_2-1901050#utm_source=rss&utm_medium=referral&utm_campaign=news",
+      "msg_id": 242,
+      "score": 8.81,
+      "cat": "Игры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "PlayGround.ru"
+      ],
+      "sum": "Корейская студия Hound13 выпустила официальный трейлер новых локализаций для аниме-экшена DragonSword: Awakening и объявила о появлении английской и китайской озвучек. Голоса добавили в игру вместе со свежим бесплатным обновлением 1.2.",
+      "tags": "#Игры #КитайБудущего"
+    },
+    {
+      "t": 1797621973,
+      "tokens": [
+        "huawei",
+        "собралась",
+        "удвоить",
+        "поставки",
+        "чипов",
+        "просит",
+        "покупателей",
+        "приносить",
+        "свою",
+        "память",
+        "хочет",
+        "упирается",
+        "дефицит",
+        "памяти"
+      ],
+      "ents": [
+
+      ],
+      "title": "Huawei собралась удвоить поставки ИИ-чипов — но просит покупателей приносить свою память",
+      "link": "https://3dnews.ru/1152837",
+      "msg_id": 243,
+      "score": 9.85,
+      "cat": "Телефоны и гаджеты",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "3DNews",
+        "iXBT"
+      ],
+      "sum": "Huawei намерена поставить более 2 млн ИИ-чипов в 2027 году, что примерно вдвое превышает объём текущего года, и рассчитывает воспользоваться ограничениями США, мешающими Nvidia полноценно работать на китайском рынке.",
+      "tags": "#ТелефоныИГаджеты #КитайБудущего #Huawei"
+    },
+    {
+      "t": 1797624237,
+      "tokens": [
+        "китайские",
+        "геймеры",
+        "настолько",
+        "обленились",
+        "что",
+        "отдали",
+        "игровой",
+        "фарм",
+        "аутсорс",
+        "африку"
+      ],
+      "ents": [
+        "африку"
+      ],
+      "title": "Китайские геймеры настолько обленились, что отдали игровой фарм на аутсорс в Африку",
+      "link": "https://3dnews.ru/1152829",
+      "msg_id": 244,
+      "score": 7.52,
+      "cat": "Игры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "3DNews"
+      ],
+      "sum": "В последние годы популярность онлайн-игр в Африке стремительно растёт. Многие молодые африканцы превратили своё увлечение в источник дохода.",
+      "tags": "#Игры #КитайБудущего"
+    },
+    {
+      "t": 1797626355,
+      "tokens": [
+        "china",
+        "pollination",
+        "robot",
+        "transfers",
+        "pollen",
+        "seconds",
+        "success"
+      ],
+      "ents": [
+
+      ],
+      "title": "Китайский робот-опылитель переносит пыльцу за 10 секунд с успехом более 70%.",
+      "link": "https://interestingengineering.com/ai-robotics/geair-pollination-gene-edited-flowers",
+      "msg_id": 245,
+      "score": 7.91,
+      "cat": "Робототехника",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Interesting Engineering"
+      ],
+      "sum": "Китайские ученые создали процесс автоматизации перекрестного опыления с помощью редактирования генов и искусственного интеллекта....",
+      "tags": "#Робототехника #КитайБудущего"
+    },
+    {
+      "t": 1797630476,
+      "tokens": [
+        "key",
+        "moments",
+        "chinese",
+        "subway",
+        "attack",
+        "victim",
+        "jacky",
+        "liang",
+        "york",
+        "funeral"
+      ],
+      "ents": [
+        "jacky",
+        "liang",
+        "york"
+      ],
+      "title": "5 ключевых моментов с похорон жертвы нападения в китайском метро Джеки Ляна в Нью-Йорке",
+      "link": "https://www.scmp.com/news/us/article/3378680/5-key-moments-chinese-subway-attack-victim-jacky-liangs-new-york-funeral",
+      "msg_id": 246,
+      "score": 6.59,
+      "cat": "Города",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "SCMP China"
+      ],
+      "sum": "Скорбящие, члены сообщества и политические лидеры собрались в пятницу в Нью-Йорке на панихиду по Джеки Лян Цзецаю, чтобы выразить свое последнее почтение 42-летнему шеф-повару, погибшему в результате жестокого нападения в метро.",
+      "tags": "#Города #КитайБудущего"
+    },
+    {
+      "t": 1797654993,
+      "tokens": [
+        "china",
+        "launches",
+        "taijing",
+        "satellite",
+        "world",
+        "largest",
+        "umbrella",
+        "antenna",
+        "sent",
+        "biggest",
+        "multifold",
+        "space",
+        "warn",
+        "landslides"
+      ],
+      "ents": [
+        "taijing"
+      ],
+      "title": "Китай отправил в космос самую большую в мире многостворчатую зонтическую антенну, чтобы предупредить об оползнях",
+      "link": "https://www.scmp.com/news/china/science/article/3378571/china-sent-worlds-biggest-multifold-umbrella-antenna-space-warn-landslides",
+      "msg_id": 247,
+      "score": 7.96,
+      "cat": "Технологии будущего",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "Interesting Engineering",
+        "SCMP China"
+      ],
+      "sum": "Китайская компания развернула самую большую в мире многостворчатую зонтическую антенну в космосе, дав небольшому спутнику возможность обнаруживать сдвиги поверхности Земли всего на несколько миллиметров и помогать предупреждать о оползнях.",
+      "tags": "#ТехнологииБудущего #КитайБудущего #Пекин"
+    },
+    {
+      "t": 1797657123,
+      "tokens": [
+        "nepal",
+        "seeks",
+        "attract",
+        "chinese",
+        "tourists",
+        "through",
+        "pokhara",
+        "international",
+        "sports",
+        "events"
+      ],
+      "ents": [
+        "seeks",
+        "attract",
+        "tourists",
+        "through",
+        "pokhara",
+        "international",
+        "sports",
+        "events"
+      ],
+      "title": "Непал стремится привлечь больше китайских туристов посредством международных спортивных мероприятий в Покхаре",
+      "link": "https://www.travelandtourworld.com/news/article/nepal-seeks-to-attract-more-chinese-tourists-through-pokharas-international-sports-events/",
+      "msg_id": 248,
+      "score": 7.26,
+      "cat": "Курорты и путешествия",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Travel And Tour World"
+      ],
+      "sum": "Непал продвигает культурный и спортивный опыт, чтобы повысить свою привлекательность среди китайских путешественников.",
+      "tags": "#КурортыИПутешествия #КитайБудущего"
+    },
+    {
+      "t": 1797659140,
+      "tokens": [
+        "unitree",
+        "open",
+        "sources",
+        "300",
+        "hour",
+        "unifolm",
+        "wbt",
+        "dataset",
+        "humanoid",
+        "manipulation"
+      ],
+      "ents": [
+        "open",
+        "sources",
+        "hour",
+        "unifolm",
+        "wbt",
+        "dataset",
+        "humanoid",
+        "manipulation"
+      ],
+      "title": "Unitree с открытым исходным кодом, 300-часовой набор данных UnifoLM-WBT V3.0 для манипуляций с гуманоидами",
+      "link": "https://pandaily.com/unitree-open-sources-unifolm-wbt-dataset-v3-humanoid-manipulation",
+      "msg_id": 249,
+      "score": 6.17,
+      "cat": "Робототехника",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Pandaily"
+      ],
+      "sum": "Unitree выпустила набор данных UnifoLM-WBT-Dataset V3.0 для Hugging Face с более чем 300 часами работы и 25 760 эпизодами телеоперации G1 для выполнения 213 задач в формате LeRobot v3.0.",
+      "tags": "#Робототехника #КитайБудущего #Роботы #Unitree"
+    },
+    {
+      "t": 1797661082,
+      "tokens": [
+        "trump",
+        "private",
+        "dinner",
+        "g20",
+        "chinese",
+        "student",
+        "solve",
+        "claim",
+        "scmp",
+        "highlights"
+      ],
+      "ents": [
+        "g20",
+        "scmp"
+      ],
+      "title": "частный ужин Си Цзиньпина и Трампа в рамках G20; Заявление китайского студента о решении проблемы искусственного интеллекта: 7 основных моментов SCMP",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3378541/xi-trump-private-dinner-g20-chinese-students-ai-solve-claim-scmps-7-highlights",
+      "msg_id": 250,
+      "score": 6.0,
+      "cat": "Телефоны и гаджеты",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "SCMP Tech",
+        "SCMP China"
+      ],
+      "sum": "Мы выбрали семь историй из новостей этой недели в Гонконге, материковом Китае, азиатском регионе и за его пределами, которые нашли отклик у наших читателей и пролили свет на актуальные проблемы.",
+      "tags": "#ТелефоныИГаджеты #КитайБудущего #Пекин"
+    },
+    {
+      "t": 1797664479,
+      "tokens": [
+        "china",
+        "extends",
+        "visa",
+        "fingerprint",
+        "exemptions",
+        "stays",
+        "180",
+        "days",
+        "through",
+        "2027"
+      ],
+      "ents": [
+        "extends",
+        "visa",
+        "fingerprint",
+        "exemptions",
+        "stays",
+        "days",
+        "through"
+      ],
+      "title": "Китай продлевает освобождение от отпечатков пальцев при пребывании на срок до 180 дней до 2027 года",
+      "link": "https://www.travelandtourworld.com/news/article/china-visa-fingerprint-exemption-2027/",
+      "msg_id": 251,
+      "score": 7.08,
+      "cat": "Курорты и путешествия",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Travel And Tour World"
+      ],
+      "sum": "Освобождение от отпечатков пальцев в китайской визе будет действовать до 31 декабря 2027 года для соответствующих критериям путешественников, подающих заявление на получение краткосрочной визы в Китай. Эта мера распространяется на пребывание до 180 дней за одно посещение.",
+      "tags": "#КурортыИПутешествия #КитайБудущего"
+    },
+    {
+      "t": 1797666990,
+      "tokens": [
+        "huawei",
+        "partner",
+        "jac",
+        "recalls",
+        "000",
+        "maextro",
+        "vehicles",
+        "probe",
+        "confirms",
+        "brake",
+        "pedal",
+        "design",
+        "flaw",
+        "regulators",
+        "find",
+        "backed",
+        "v800",
+        "321",
+        "recalled"
+      ],
+      "ents": [
+        "jac",
+        "maextro",
+        "huawei",
+        "v800"
+      ],
+      "title": "Регуляторы обнаружили конструктивный недостаток в тормозной педали Maextro V800, поддерживаемой Huawei, отозван 25 321 автомобиль",
+      "link": "https://carnewschina.com/2026/12/19/regulators-find-design-flaw-in-huawei-backed-maextro-v800-brake-pedal-25321-vehicles-are-recalled/",
+      "msg_id": 252,
+      "score": 8.67,
+      "cat": "Машины",
+      "sources": 2,
+      "breaking": false,
+      "srcs": [
+        "CnEVPost",
+        "CarNewsChina"
+      ],
+      "sum": "Китай обвиняет дефекты конструкции в отказе педали тормоза Maextro V800, JAC отзывает более 25 000 автомобилей. Сообщение Регуляторы обнаружили конструктивный недостаток в педали тормоза Maextro V800, поддерживаемой Huawei, и отозвано 25 321 автомобиль, впервые появилось на CarNewsChina.com.",
+      "tags": "#Машины #КитайБудущего #Huawei"
+    },
+    {
+      "t": 1797669012,
+      "tokens": [
+        "xiaomi",
+        "представила",
+        "необычный",
+        "проектор",
+        "redmi",
+        "projector",
+        "pro",
+        "двумя",
+        "матрицами",
+        "2lcd",
+        "1000",
+        "люмен",
+        "120",
+        "звук"
+      ],
+      "ents": [
+        "redmi",
+        "projector",
+        "pro",
+        "lcd"
+      ],
+      "title": "Xiaomi представила необычный проектор Redmi Projector 5 Pro с двумя матрицами: 2LCD, 1000 люмен, 120 Гц и звук 20 Вт",
+      "link": "https://www.ixbt.com/news/2026/12/19/xiaomi-predstavila-neobycnyi-proektor-redmi-projector-5-pro-s-dvumia-matricami-2lcd-1000-liumen-120-gc-i-zvuk-20-vt.html",
+      "msg_id": 253,
+      "score": 8.72,
+      "cat": "Бытовая техника",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "iXBT"
+      ],
+      "sum": "",
+      "tags": "#БытоваяТехника #КитайБудущего #Xiaomi"
+    },
+    {
+      "t": 1797671277,
+      "tokens": [
+        "humanoid",
+        "unveils",
+        "wheeled",
+        "robot",
+        "industrial",
+        "work",
+        "three",
+        "core",
+        "embodied",
+        "models"
+      ],
+      "ents": [
+        "unveils",
+        "wheeled",
+        "humanoid",
+        "robot",
+        "industrial",
+        "work",
+        "three",
+        "core",
+        "embodied",
+        "models"
+      ],
+      "title": "X-Humanoid представляет колесного робота-гуманоида для промышленных работ и трехъядерные модели с искусственным интеллектом",
+      "link": "https://pandaily.com/x-humanoid-unveils-wheeled-humanoid-robot-embodied-ai-stack",
+      "msg_id": 254,
+      "score": 6.8,
+      "cat": "Робототехника",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Pandaily"
+      ],
+      "sum": "Компания X-Humanoid представила в Пекине своего массового колесного робота-гуманоида третьего поколения для промышленных работ наряду с Pelican-VL 3.0, TG-WGI и Pelican-Unify 2.0.",
+      "tags": "#Робототехника #КитайБудущего #Роботы #Пекин"
+    },
+    {
+      "t": 1797673305,
+      "tokens": [
+        "фанат",
+        "genshin",
+        "impact",
+        "шесть",
+        "лет",
+        "копил",
+        "примогемы",
+        "без",
+        "круток",
+        "ради",
+        "крио",
+        "архонта",
+        "анастасии"
+      ],
+      "ents": [
+        "genshin",
+        "impact",
+        "крио",
+        "архонта",
+        "анастасии"
+      ],
+      "title": "Фанат Genshin Impact шесть лет копил примогемы без круток ради Крио Архонта Анастасии",
+      "link": "https://www.playground.ru/genshin_impact/news/fanat_genshin_impact_shest_let_kopil_primogemy_bez_krutok_radi_krio_arhonta_anastasii-1901104#utm_source=rss&utm_medium=referral&utm_campaign=news",
+      "msg_id": 255,
+      "score": 6.0,
+      "cat": "Игры",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "PlayGround.ru"
+      ],
+      "sum": "Поклонник Genshin Impact под ником xSaberFaye, который играл с самого релиза в 2020 году и принципиально не пользовался гача-системой, решил потратить все свои сбережения. За шесть лет терпеливого сбора ресурсов энтузиаст накопил 737 373 Камня...",
+      "tags": "#Игры #КитайБудущего #miHoYo"
+    },
+    {
+      "t": 1797675226,
+      "tokens": [
+        "менее",
+        "тонны",
+        "орбиту",
+        "китай",
+        "успешно",
+        "запустил",
+        "спутник",
+        "yaogan",
+        "ракете",
+        "чанчжэн"
+      ],
+      "ents": [
+        "китай",
+        "yaogan",
+        "чанчжэн"
+      ],
+      "title": "Не менее 6,5 тонны на орбиту: Китай успешно запустил спутник Yaogan-50 05 на ракете «Чанчжэн-6А»",
+      "link": "https://www.ixbt.com/news/2026/12/19/ne-menee-65-tonny-na-orbitu-kitai-uspesno-zapustil-sputnik-yaogan-50-05-na-rakete-canczen-6a.html",
+      "msg_id": 256,
+      "score": 6.89,
+      "cat": "Технологии будущего",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "iXBT"
+      ],
+      "sum": "",
+      "tags": "#ТехнологииБудущего #КитайБудущего"
+    },
+    {
+      "t": 1797677060,
+      "tokens": [
+        "только",
+        "500",
+        "мач",
+        "еще",
+        "необычный",
+        "экран",
+        "инсайдер",
+        "раскрыл",
+        "интересные",
+        "подробности",
+        "honor",
+        "x90",
+        "pro",
+        "max",
+        "который",
+        "скоро",
+        "выйдет"
+      ],
+      "ents": [
+        "инсайдер",
+        "honor",
+        "x90",
+        "pro",
+        "max"
+      ],
+      "title": "Не только 13 500 мАч, но еще и необычный экран. Инсайдер раскрыл интересные подробности о Honor X90 Pro Max, который скоро выйдет",
+      "link": "https://www.ixbt.com/news/2026/12/19/ne-tolko-13-500-mac-no-eshhe-i-neobycnyi-ekran-insaide-raskryl-interesnye-podrobnosti-o-honor-x90-pro-max-kotoryi-skoro-vyidet.html",
+      "msg_id": 257,
+      "score": 6.42,
+      "cat": "Китай",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "iXBT"
+      ],
+      "sum": "",
+      "tags": "#Китай #КитайБудущего"
+    },
+    {
+      "t": 1797678756,
+      "tokens": [
+        "world",
+        "mass",
+        "produced",
+        "right",
+        "hand",
+        "drive",
+        "robotaxi",
+        "rolls",
+        "factory",
+        "line",
+        "china"
+      ],
+      "ents": [
+
+      ],
+      "title": "Первое в мире серийное роботакси с правым рулем сходит с конвейера завода в Китае",
+      "link": "https://interestingengineering.com/transportation/worlds-first-right-hand-robotaxi-china",
+      "msg_id": 258,
+      "score": 5.96,
+      "cat": "Машины",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Interesting Engineering"
+      ],
+      "sum": "WeRide заявила, что ее первое серийное роботакси с правым рулем (RHD), Robotaxi GXR, вышло в прокат...",
+      "tags": "#Машины #КитайБудущего"
+    },
+    {
+      "t": 1797680563,
+      "tokens": [
+        "китай",
+        "развернул",
+        "орбите",
+        "крупнейшую",
+        "мире",
+        "зонтичную",
+        "радарную",
+        "антенну"
+      ],
+      "ents": [
+
+      ],
+      "title": "Китай развернул на орбите крупнейшую в мире зонтичную радарную антенну",
+      "link": "https://www.ixbt.com/news/2026/12/19/kitai-razvernul-na-orbite-krupneisuiu-v-mire-zonticnuiu-radarnuiu-antennu.html",
+      "msg_id": 259,
+      "score": 6.84,
+      "cat": "Китай",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "iXBT"
+      ],
+      "sum": "",
+      "tags": "#Китай #КитайБудущего"
+    },
+    {
+      "t": 1797682456,
+      "tokens": [
+        "beijing",
+        "healing",
+        "valley",
+        "bathhouse",
+        "features",
+        "white",
+        "salt",
+        "cave",
+        "therapy",
+        "travellers"
+      ],
+      "ents": [
+        "healing",
+        "valley",
+        "bathhouse",
+        "features",
+        "salt",
+        "cave",
+        "therapy",
+        "travellers"
+      ],
+      "title": "В бане «Исцеляющая долина Пекина» предлагается терапия в белой соляной пещере для путешественников",
+      "link": "https://www.travelandtourworld.com/news/article/beijing-healing-valley-bathhouse-features-white-salt-cave-therapy-for-travellers/",
+      "msg_id": 260,
+      "score": 9.4,
+      "cat": "Курорты и путешествия",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Travel And Tour World"
+      ],
+      "sum": "На первый взгляд ярко-белый пол и мягко освещенные стены в Пекинской Целительной Долине напоминают тихий участок прибрежного песка.",
+      "tags": "#КурортыИПутешествия #КитайБудущего #Пекин"
+    },
+    {
+      "t": 1797684997,
+      "tokens": [
+        "китайский",
+        "автопроизводитель",
+        "leapmotor",
+        "выйдет",
+        "российский",
+        "рынок"
+      ],
+      "ents": [
+        "leapmotor"
+      ],
+      "title": "Китайский автопроизводитель Leapmotor выйдет на российский рынок",
+      "link": "https://motor.ru/news/kitaiskii-avtoproizvoditel-leapmotor-vyidet-na-rossiiskii-rynok-19-12-2026.htm",
+      "msg_id": 262,
+      "score": 7.94,
+      "cat": "Машины",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Motor.ru"
+      ],
+      "sum": "В России стартует формирование сервисной сети для автомобилей Leapmotor, сообщают «Известия» со ссылкой на автопроизводителя. На первом этапе компания откроет 51 центр в крупных городах страны.",
+      "tags": "#Машины #КитайБудущего"
+    },
+    {
+      "t": 1797687115,
+      "tokens": [
+        "china",
+        "lose",
+        "lead",
+        "humanoid",
+        "robot",
+        "race",
+        "against",
+        "industry",
+        "experts",
+        "warn"
+      ],
+      "ents": [
+
+      ],
+      "title": "Китай может потерять лидерство в гонке роботов-гуманоидов против США, предупреждают эксперты отрасли",
+      "link": "https://www.scmp.com/news/china/science/article/3378553/china-could-lose-lead-humanoid-robot-race-against-us-industry-experts-warn",
+      "msg_id": 263,
+      "score": 7.23,
+      "cat": "Робототехника",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "SCMP China"
+      ],
+      "sum": "Соединенные Штаты лидируют в гонке ИИ. Китай доминирует в мировых поставках гуманоидов. До недавнего времени это казалось в значительной степени отдельными соревнованиями, позволяющими обеим державам претендовать на преимущество. Это различие начинает стираться.",
+      "tags": "#Робототехника #КитайБудущего #Роботы"
+    },
+    {
+      "t": 1797689105,
+      "tokens": [
+        "планшетофоны",
+        "возвращаются",
+        "декабря",
+        "раскрыта",
+        "дата",
+        "премьеры",
+        "honor",
+        "x10",
+        "note",
+        "экран",
+        "дюйма",
+        "9000",
+        "мач",
+        "тонкий",
+        "корпус",
+        "snapdragon",
+        "gen",
+        "батарея",
+        "камера",
+        "раскрыла",
+        "характеристики"
+      ],
+      "ents": [
+        "раскрыта",
+        "honor",
+        "x10",
+        "note",
+        "snapdragon",
+        "gen"
+      ],
+      "title": "Планшетофоны возвращаются 25 декабря. Раскрыта дата премьеры Honor X10 Note: экран 7,5 дюйма, 9000 мАч, тонкий корпус и Snapdragon 4 Gen 4",
+      "link": "https://www.ixbt.com/news/2026/12/19/plansetofony-vozvrashhaiutsia-25-dekabria-raskryta-data-premery-honor-x10-note-ekran-75-diuima-9000-mac-tonkii-korpus-i-snapdragon-4-gen-4.html",
+      "msg_id": 264,
+      "score": 6.67,
+      "cat": "Телефоны и гаджеты",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "iXBT"
+      ],
+      "sum": "",
+      "tags": "#ТелефоныИГаджеты #КитайБудущего"
+    },
+    {
+      "t": 1797691074,
+      "tokens": [
+        "wang",
+        "calls",
+        "joint",
+        "guard",
+        "rails",
+        "china",
+        "led",
+        "body",
+        "holds",
+        "plenary",
+        "session"
+      ],
+      "ents": [
+
+      ],
+      "title": "Ван И призывает к созданию совместных ограждений для искусственного интеллекта, поскольку орган под руководством Китая проводит первое пленарное заседание",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3378722/wang-yi-calls-joint-ai-guard-rails-china-led-body-holds-first-plenary-session",
+      "msg_id": 265,
+      "score": 5.6,
+      "cat": "Телефоны и гаджеты",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "SCMP China"
+      ],
+      "sum": "Министр иностранных дел Китая Ван И призвал к совместным усилиям, чтобы избежать безудержного развития искусственного интеллекта, поскольку Всемирная организация сотрудничества в области искусственного интеллекта (Waico) провела свое первое заседание совета в Шанхае в субботу.",
+      "tags": "#ТелефоныИГаджеты #КитайБудущего #Шанхай #Пекин"
+    },
+    {
+      "t": 1797692727,
+      "tokens": [
+        "chery",
+        "показала",
+        "пикап",
+        "rely",
+        "дизельным",
+        "гибридом",
+        "469",
+        "быстрым",
+        "разгоном"
+      ],
+      "ents": [
+        "rely"
+      ],
+      "title": "Chery показала пикап Rely с дизельным гибридом на 469 л.с. и быстрым разгоном",
+      "link": "https://motor.ru/news/chery-pokazala-pikap-rely-s-dizelnym-gibridom-na-469-l-s-i-bystrym-razgonom-19-12-2026.htm",
+      "msg_id": 266,
+      "score": 6.82,
+      "cat": "Машины",
+      "sources": 1,
+      "breaking": false,
+      "srcs": [
+        "Motor.ru"
+      ],
+      "sum": "Chery продемонстрировала пикап с дизельным подключаемым гибридом Rely Hi800, который запустят в первом квартале 2027 года в Китае, сообщает CarNewsChina.",
+      "tags": "#Машины #КитайБудущего"
+    }
+  ],
+  "seen_links": [
+    "https://cnevpost.com/2026/12/09/geely-galaxy-launches-m8-suv/",
+    "https://carnewschina.com/2026/12/09/geely-galaxy-m8-plug-in-hybrid-suv-launches-in-china-with-348-km-of-real-world-ev-range/",
+    "https://www.ixbt.com/news/2026/12/09/predstavlen-televizor-redmi-tv-a-pro-20274-3-diuima-4k-i-165-gc-za-200-dollarov.html",
+    "https://technode.com/2026/12/09/li-auto-reportedly-considers-spinning-off-ai-glasses-business-for-independent-fundraising/",
+    "https://cnevpost.com/2026/12/09/li-auto-weighs-ai-glasses-business-independent-funding-early-2027/",
+    "https://www.scmp.com/news/asia/southeast-asia/article/3377486/nvidia-scandal-megaspeed-denies-authorising-chinese-businessman-act-its-behalf",
+    "https://www.playground.ru/marvel_rivals/news/razrabotchiki_marvel_rivals_opublikoval_dorozhnuyu_kartu_vtoroj_poloviny_11_sezona-1898047#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://www.gematsu.com/2026/12/neverness-to-everness-version-1-6-update-crimson-vows-and-final-bows-launches-december-23",
+    "https://motor.ru/news/chery-obyasnila-pochemu-u-ee-avtomobilya-vo-vremya-dvizheniya-otvalilos-koleso-09-12-2026.htm",
+    "https://www.huaweicentral.com/huawei-introduces-new-agentic-ai-solutions-at-gitex-global-2026/",
+    "https://www.huaweicentral.com/huawei-widen-the-wow-launch-event-these-devices-launching-tomorrow/",
+    "https://www.travelandtourworld.com/news/article/france-ushers-in-new-era-of-china-travel-with-expanded-air-france-shanghai-services/",
+    "https://interestingengineering.com/transportation/china-unveils-futuristic-mini-ekranoplan",
+    "https://www.huaweicentral.com/huawei-freeclip-2-color-play-earbuds-global-debut-set-for-tomorrow/",
+    "https://technode.com/2026/12/09/synsense-raises-hundreds-of-millions-of-yuan-for-neuromorphic-chips-and-brain-computer-interfaces/",
+    "https://www.pocketgamer.biz/infinity-nikki-nears-70m-in-player-spending-in-two-years-on-mobile/",
+    "https://www.ixbt.com/news/2026/12/09/ne-tolko-akb-na-10-000-mac-oneplus-turbo-7-pro-polucit-unikalnuiu-funkciiu-kotoraia-vyvedet-proizvoditelnost-smartfona-na-uroven-igrovyx-flagmanov.html",
+    "https://www.gizmochina.com/2026/12/08/xiaomi-redmi-smart-tv-2027-lineup-listed-in-china/",
+    "https://pandaily.com/neuroxess-triple-f-speech-bci-gcp-registrational-trial",
+    "https://www.siliconera.com/ananta-offline-playtest-and-new-gameplay-trailer-appear/",
+    "https://www.playground.ru/neverness_to_everness/news/neverness_to_everness_poluchit_obnovlenie_1_6_s_dvumya_novymi_geroyami_i_podderzhkoj_fsr_4-1897981#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://www.playground.ru/misc/news/tencent_investiruet_eschyo_okolo_500_mln_v_ubisoft_i_uvelichit_dolyu_v_vantage_studios_do_29_56-1898120#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://www.ixbt.com/news/2026/12/10/ekran-etogo-noutbuka-mozno-budet-povernut-na-90-gradusov-pricem-ne-povoracivaia-krysku-takim-budet-lenovo-thinkbook-14-vertiflex.html",
+    "https://roboticsandautomationnews.com/2026/12/09/pudu-robotics-unveils-upgraded-d9-humanoid-and-multi-robot-smart-mall-at-gitex/108342/",
+    "https://www.ixbt.com/news/2026/12/10/kitaiskii-konkurent-boeing-737-max-i-airbus-a320neo-stal-xitom-comac-polucila-210-zakazov-na-svoi-avialainer-comac-c919-za-odin-den.html",
+    "https://www.scmp.com/news/china/military/article/3377538/china-releases-rare-footage-high-risk-y-20-heavy-transport-aircraft-test-flights",
+    "https://technode.com/2026/12/10/horizon-robotics-unveils-hwm-0-world-model-trained-largely-on-human-video/",
+    "https://pandaily.com/horizon-robotics-hwm-0-embodied-world-model",
+    "https://www.ixbt.com/news/2026/12/10/teplovoi-nasos-12-kg-stirki-9-kg-suski-i-polnyi-cikl-za-40-minut-stiralno-susilnaia-masina-xiaomi-postupaet-v-prodazu-v-kitae.html",
+    "https://www.travelandtourworld.com/news/article/macau-sees-historic-visitor-surge-as-cultural-travel-reshapes-its-global-appeal/",
+    "https://3dnews.ru/1152442",
+    "https://3dnews.ru/1152447",
+    "https://www.ixbt.com/news/2026/12/10/filtr-na-7-let-sensornyi-kran-6-kamernyi-nasos-i-cainik-v-podarok-xiaomi-predstavila-novyi-filtr-dlia-vody-mijia-water-purifier-3-1600.html",
+    "https://www.playground.ru/marvel_rivals/news/kingdom_hearts_4_i_marvel_rivals_mogut_poluchit_novye_trejlery_na_the_game_awards_2026-1898268#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://www.ixbt.com/news/2026/12/10/konkurent-samsung-galaxy-z-fold-8-i-iphone-duo-ot-huawei-vysel-globalnyi-huawei-pura-x-max-s-ekranami-54-i-77-diuima-novinku-pokazali-na-zivyx-foto.html",
+    "https://www.huaweicentral.com/huawei-pura-x-max-launched-globally-rivaling-iphone-duo-in-wide-fold-race/",
+    "https://www.ixbt.com/news/2026/12/10/wi-fi-7-i-3570-mbits-v-neobycnom-korpuse-router-kniga-huawei-wifi-mesh-x2-pro-vyxodit-na-globalnyi-rynok.html",
+    "https://www.gizmochina.com/2026/12/10/huawei-pura-x-max-global-launch/",
+    "https://www.ixbt.com/news/2026/12/10/na-mirovoi-rynok-vysel-router-v-forme-knigi-huawei-wifi-mesh-x2-pro.html",
+    "https://www.huaweicentral.com/huawei-matepad-air-z-is-now-global/",
+    "https://www.gizmochina.com/2026/12/10/huawei-matepad-air-z-wifi-mesh-x2-pro-global/",
+    "https://www.gizmochina.com/2026/12/10/huawei-watch-air-global-freebuds-7-freeclip-2/",
+    "https://3dnews.ru/1152460",
+    "https://www.ixbt.com/news/2026/12/10/kamera-leica-200-mp-7250-mac-kompaktnyi-korpus-s-ekranom-64-diuima-ip69-snapdragon-8-elite-gen-6-sputnikovaia-sviaz-za-825-predstavlen-xiaomi-18.html",
+    "https://www.ixbt.com/news/2026/12/10/64-diuima-batareia-7250-mac-i-dve-kamery-po-200-mp-vse-xarakteristiki-xiaomi-18-raskryli-za-paru-casov-do-anonsa.html",
+    "https://kanobu.ru/news/wuthering-waves-pretenduet-na-vtoruyu-pobedu-v-players-voice-516623/",
+    "https://carnewschina.com/2026/12/10/nio-reaches-10000-charging-and-swapping-locations-in-china/",
+    "https://cnevpost.com/2026/12/10/nio-reaches-10000-power-stations-china-4346-swap-sites/",
+    "https://cnevpost.com/2026/12/10/xpeng-establishes-hk-rd-center-robotics-physical-ai/",
+    "https://www.playground.ru/misc/news/gigabyte_budet_proveryat_klientov_do_i_posle_postavok_serverov_posle_intsidenta_s_chipami_nvidia_blackwell_v_shanhae-1898302#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://www.playground.ru/misc/news/huawei_predstavit_v_stambule_vosem_novyh_ustrojstv_dlya_mezhdunarodnogo_rynka-1898300#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://3dnews.ru/1152430",
+    "https://www.playground.ru/genshin_impact/news/genshin_impact_pokazala_pervuyu_vstrechu_pero_i_tsaritsy_posle_padeniya_kaenriah-1898197#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://carnewschina.com/2026/12/10/renault-to-sell-geely-cars-in-argentina-and-south-korea-add-zeekr-and-lynk-co-in-brazil/",
+    "https://www.huaweicentral.com/huawei-freebuds-7-unveiled-on-global-stage/",
+    "https://www.gizmochina.com/2026/12/10/xiaomi-watch-6-launched-specs-price/",
+    "https://www.gizmochina.com/2026/12/10/xiaomi-smart-speaker-2-pro-launches-with-30w-sound-a-circular-display-and-smart-home-controls/",
+    "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+    "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china",
+    "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china",
+    "https://www.playground.ru/wuthering_waves/news/wuthering_waves_vstretila_russkoyazychnyh_igrokov_borschom_i_samovarom_fanaty_uvideli_v_etom_namek_na_lokalizatsiyu-1898321#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://www.ixbt.com/news/2026/12/10/gorazdo-tonse-apple-watch-i-rabotaiut-s-razy-dolse-huawei-predstavila-tonkie-casy-na-mirovom-rynke.html",
+    "https://carnewschina.com/2026/12/10/geely-e5-electric-suvs-arrive-in-vancouver-ahead-of-2027-canadian-launch/",
+    "https://technode.com/2026/12/10/tencent-launches-polygen-3-0-to-turn-images-and-detailed-models-into-game-assets/",
+    "https://www.scmp.com/news/china/diplomacy/article/3377499/us-lawmakers-experts-warn-china-holds-lead-physical-ai-robotics-arms-race",
+    "https://www.ixbt.com/news/2026/12/10/ocistitel-vozduxa-klassa-ultra-xiaomi-mijia-all-effect-air-purifier-2-ultra-obeshhaet-pobedit-formaldegid-zapaxi-i-daze-virusy.html",
+    "https://www.siliconera.com/astralop-vita-joins-honkai-impact-3rd-in-9-2/",
+    "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/",
+    "https://interestingengineering.com/military/china-ai-powered-military-platoon",
+    "https://www.gizmochina.com/2026/12/10/honor-x10-notes-new-images-show-off-a-dedicated-case-featuring-a-built-in-kickstand/",
+    "https://3dnews.ru/1152466",
+    "https://www.globaltimes.cn/page/202612/1375961.shtml",
+    "https://pandaily.com/hyperhands-pin-free-tendon-driven-hands-last-centimeter-embodied-ai",
+    "https://www.huaweicentral.com/huawei-watch-ultimate-2-white-edition-announced-in-global-market/",
+    "https://motor.ru/news/v-rossiyu-pridyot-novyi-krossover-geely-kotoryi-bolshe-chem-monjaro-09-12-2026.htm",
+    "https://www.igromania.ru/news/170583/tencent-volyot-eschyo-bolshe-deneg-v-ubisoft-i-eyo-dochku-kuriruyuschuyu-far-cry-i-assassins-creed/",
+    "https://motor.ru/news/avtomobili-seres-vernutsya-v-rossiyu-pod-brendom-aito-09-12-2026.htm",
+    "https://www.ixbt.com/news/2026/12/10/interesnyi-dizain-diskretnaia-grafika-14-iadernyi-core-i9-13900hk-i-zidkostnoe-oxlazdenie-v-korpuse-obieemom-vsego-635-litra-predstavlen-pk-tecno-taurus.html",
+    "https://motor.ru/news/xpeng-gx-preodolel-6-km-vysoty-i-popal-v-knigu-ginnessa-09-12-2026.htm",
+    "https://www.ixbt.com/news/2026/12/10/titanovyi-korpus-sapfirovoe-steklo-21-den-na-odnoi-zariadke-registraciia-ekg-bolee-150-rezimov-trenirovok-predstavleny-flagmanskie-umnye-casy-xiaomi-watch-6.html",
+    "https://www.ixbt.com/news/2026/12/10/bu-andersson-lada-azimut-mozet-sostavit-konkurenciiu-liubym-modeliam-v-tom-cisle-i-kitaiskim.html",
+    "https://www.ixbt.com/news/2026/12/10/predstavlena-globalnaia-versiia-smartfona-huawei-pura-x-max-kotoryi-uze-stal-xitom-v-kitae.html",
+    "https://www.scmp.com/news/china/diplomacy/article/3377652/china-biotech-curbs-could-hurt-us-patients-republican-lawmaker-warns",
+    "https://www.ixbt.com/news/2026/12/10/ocen-bolsoi-smartfon-ot-honor-honor-x10-note-s-ekranom-75-diuima-batareei-8800-mac-i-cenoi-okolo-300-dollarov-pokazali-na-foto.html",
+    "https://3dnews.ru/1152394",
+    "https://pandaily.com/galbot-astrabrain-embodied-stack-next-gen-humanoid",
+    "https://www.gizmochina.com/2026/12/10/xiaomi-smart-band-11-genshin-impact-edition-launched-specs-price/",
+    "https://motor.ru/news/v-kitae-poyavilsya-400-silnyi-krossover-geely-za-2-1-mln-rublei-09-12-2026.htm",
+    "https://technode.com/2026/12/11/xiaomi-launches-ai-glasses-pro-with-50mp-camera-4k-video-and-eye-tracking/",
+    "https://www.gizmochina.com/2026/12/10/xiaomi-ai-glasses-pro-launches-with-4k-recording-and-eye-tracking/",
+    "https://www.playground.ru/marvel_rivals/news/netease_pokazala_trejler_doktora_duma_dlya_marvel_rivals_pered_vyhodom_12_go_sezona-1898536#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://www.scmp.com/business/china-evs/article/3377672/can-sodium-ion-batteries-recharge-catl-first-storage-deliveries-begin",
+    "https://cnevpost.com/2026/12/10/catl-begins-batch-production-sodium-energy-storage-systems/",
+    "https://technode.com/2026/12/11/dji-expands-into-smart-irrigation-alongside-new-t120-agricultural-drone/",
+    "https://pandaily.com/dji-agriculture-t120-smart-supply-station-sv-smart-irrigation",
+    "https://www.playground.ru/path_of_exile_2/news/razrabotchiki_path_of_exile_2_obyavili_vremya_polnogo_reliza_igra_stanet_besplatnoj_11_dekabrya_v_22_00_po_msk-1898576#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://www.travelandtourworld.com/news/article/ihg-accelerates-atwell-expansion-across-china-with-new-lifestyle-hotel-openings/",
+    "https://www.playground.ru/wuthering_waves/news/wuthering_waves_ofitsialno_poluchit_russkuyu_lokalizatsiyu_s_versii_4_1-1898651#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://www.ixbt.com/news/2026/12/11/4k-krupnyi-sensor-ii-stabilizaciia-i-avtonomnost-16-casov-predstavleny-umnye-ocki-xiaomi-ai-glasses-pro.html",
+    "https://3dnews.ru/1152463",
+    "https://www.playground.ru/misc/news/intel_vypustila_drajver_arc_101_9261_whql_podderzhka_path_of_exile_2_i_silver_palace_ispravleniya_dlya_wow_i_stalzone-1898670#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://www.playground.ru/wuthering_waves/news/v_wuthering_waves_projdyot_povtornaya_kollaboratsiya_s_cyberpunk_edgerunners-1898688#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://www.playground.ru/path_of_exile_2/news/path_of_exile_2_vyshla_iz_rannego_dostupa_versiya_1_0_dobavila_dva_klassa_novye_glavy_kampanii_i_masshtabnyj_endgejm-1898750#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://www.playground.ru/wuthering_waves/news/wuthering_waves_otpravitsya_pokoryat_novyj_federativnyj_soyuz_obnovlenie_4_0_dobavit_mehkostyum_podvodnyj_mir_i_geroin-1898739#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://www.gematsu.com/2026/12/honkai-star-rail-version-4-8-update-traveler-from-the-film-reel-launches-december-23",
+    "https://3dnews.ru/1152536",
+    "https://pandaily.com/unitree-robotskills-open-source-robot-skill-library",
+    "https://www.ixbt.com/news/2026/12/12/8000-mac-90-vt-kamera-sony-s-opticeskim-zumom-ip68-i-dovolno-moshhnaia-snapdragon-8s-gen-4-vse-xarakteristiki-vivo-s70-flagship-edition-raskryty-do-premery.html",
+    "https://www.ixbt.com/news/2026/12/11/kamery-sony-8000-mac-90-vt-i-snapdragon-8s-gen-4-xarakteristiki-vivo-s70-flagship-edition-raskryty-za-3-dnia-do-premery.html",
+    "https://www.ixbt.com/news/2026/12/12/13-kg-stirki-9-kg-suski-teplovoi-nasos-i-harmonyos-predstavlena-stiralno-susilnaia-masina-skyworth.html",
+    "https://pandaily.com/cas-space-lihong-2-robotphoenix-reagent-handling-robot-2027",
+    "https://www.igromania.ru/news/170661/obnovlenie-honkai-star-rail-avtorov-genshin-impact-s-geroyami-zenless-zone-zero-vyijdet-23-dekabrya/",
+    "https://www.scmp.com/tech/big-tech/article/3377834/ant-group-boost-frontier-ai-investments-hong-kong-city-hosts-robotics-challenge",
+    "https://www.gizmochina.com/2026/12/12/xiaomi-begins-crowdfunding-for-its-new-mijia-suitcase-with-custom-dual-bearing-wheels/",
+    "https://motor.ru/news/nadyozhnost-avtomobilei-toyota-teper-budet-derzhatsya-na-kitaiskikh-komplektuyushikh-12-12-2026.htm",
+    "https://www.ixbt.com/news/2026/12/12/legendarnaia-iaponskaia-nadeznost-teper-budet-derzatsia-na-kitaiskix-komplektuiushhix-byd-stala-postavshhikom-na-konveier-toyota.html",
+    "https://www.ixbt.com/news/2026/12/12/kitai-zapustil-sputnik-gaofen-7-02-s-eksperimentalnym-odnofotonnym-lazernym-dalnomerom.html",
+    "https://www.playground.ru/path_of_exile_2/news/ne_hvatilo_vsego_5_tysyach_igrokov_path_of_exile_2_edva_ne_pobila_rekord_pikovogo_onlajna_v_steam_dvuhletnej_davnosti-1898839#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://www.scmp.com/tech/tech-trends/article/3377772/openai-sets-first-mainland-china-subsidiary-focused-hardware-and-supply-chains",
+    "https://technode.com/2026/12/11/openai-establishes-first-china-subsidiary-in-shanghai-for-supply-chain-and-hardware-business/",
+    "https://www.gizmochina.com/2026/12/12/xiaomi-band-11-genshin-impact-edition-price-features/",
+    "https://motor.ru/news/v-top-10-samykh-prodavaemykh-avtomobilei-v-knr-ostalsya-tolko-odin-benzinovyi-12-12-2026.htm",
+    "https://www.playground.ru/misc/news/kitajskij_noutbuk_reklamiruemyj_s_ryzen_7_7730u_na_dele_osnaschen_drevnim_protsessorom_amd-1899006#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://stopgame.ru/newsdata/73881/path_of_exile_2_vyshla_v_polnocennyy_reliz_i_stala_besplatnoy",
+    "https://www.travelandtourworld.com/news/article/china-makes-travel-easier-for-foreign-visitors-with-new-digital-and-rail-innovations/",
+    "https://kanobu.ru/news/russkij-yazyik-v-wuthering-waves-lokalizatsiyu-ofitsialno-podtverdili-516638/",
+    "https://www.igromania.ru/news/170657/v-wuthering-waves-dobavyat-russkij-yazyik-ofitsialnyij-anons-so-strima-razrabotchikov/",
+    "https://www.travelandtourworld.com/news/article/hainan-showcases-six-new-travel-routes-and-visa-free-access-for-several-countries/",
+    "https://pandaily.com/peking-university-dagroup-pyrua-coder-1-0-robot-use-agent",
+    "https://www.playground.ru/misc/news/videokarta_rtx_4090_unichtozhila_razem_spustya_pochti_chetyre_goda_ispolzovaniya_pri_pervom_zapuske_black_myth_wukong-1899142#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://www.ixbt.com/news/2026/12/13/kolesa-s-amortizatorami-72-km-ispytanii-i-korpus-iz-polikarbonata-xiaomi-otkryla-predzakazy-na-cemodan-mijia-travel-suitcase-pro.html",
+    "https://www.ixbt.com/news/2026/12/13/kitaicy-otkazyvaiutsia-ot-nemeckogo-premiuma-audi-a6l-prodaiut-v-knr-so-skidkoi-35-20-tys-dollarov-a-skidki-na-nekotorye-drugie-modeli-audi-doxodiat-do-24-tys-dollarov.html",
+    "https://www.ixbt.com/news/2026/12/13/huawei-gotova-polnostiu-rassekretit-sobstvennuiu-pamiat-hbm-s-4096-bitnoi-sinoi-vse-podrobnosti-raskroiut-v-fevrale-2027-goda.html",
+    "https://www.travelandtourworld.com/news/article/china-expands-visa-free-travel-through-2028-with-five-entry-options-by-land-sea-and-air/",
+    "https://www.ixbt.com/news/2026/12/13/gibridnyi-geely-monjaro-em-i-polucil-piat-zvezd-za-bezopasnost-v-evropeiskix-kras-testax.html",
+    "https://www.travelandtourworld.com/news/article/hong-kong-winterfest-2026-2027-links-central-tsim-sha-tsui-and-causeway-bay-for-holidays/",
+    "https://www.ixbt.com/news/2026/12/13/inzener-baidu-slucaino-raskryl-sushhestvovanie-klastera-iz-6144-potencialno-zapreshhennyx-k-postavke-v-kitai-gpu-nvidia-b300.html",
+    "https://www.playground.ru/path_of_exile_2/news/path_of_exile_2_poluchila_zagadochnyj_yaschik_conquerors_of_wraeclast_s_60_kosmeticheskimi_predmetami-1899284#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://www.ixbt.com/news/2026/12/13/zte-vypustila-karmannyi-router-za-75-vesom-56-grammov-s-wi-fi-6-on-podderzivaet-podkliucenie-16-ustroistv.html",
+    "https://www.gizmochina.com/2026/12/13/lenovo-l24-4r-monitor-launched-specs-price/",
+    "https://www.playground.ru/path_of_exile_2/news/path_of_exile_2_obnovila_rekord_onlajna_i_oboshla_neskolko_krupnyh_igr_v_steam-1899256#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://3dnews.ru/1152565",
+    "https://dtf.ru/games/5472263-path-of-exile-2-dostig-bolshogo-onlaina?from=rss",
+    "https://technode.com/2026/12/14/nio-reveals-next-generation-et5t-electric-wagon-ahead-of-december-19-debut/",
+    "https://carnewschina.com/2026/12/14/nio-releases-first-official-images-of-all-new-et5t-ahead-of-debut/",
+    "https://cnevpost.com/2026/12/14/nio-releases-official-images-all-new-et5-touring/",
+    "https://cnevpost.com/2026/12/14/nio-releases-preview-video-all-new-et5-touring/",
+    "https://interestingengineering.com/energy/chinas-typhoon-resistant-offshore-solar-plant",
+    "https://www.playground.ru/misc/news/realme_predstavila_dizajn_flagmanskogo_smartfona_17_ultra-1899473#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://3dnews.ru/1152587",
+    "https://www.pocketgamer.biz/hot-five-playrix-reportedly-cutting-staff-infinity-nikkis-second-anniversary-and-uk-social-media-ban-excludes-games/",
+    "https://www.travelandtourworld.com/news/article/britain-looks-to-unlock-regional-tourism-potential-through-indian-and-chinese-markets/",
+    "https://www.ixbt.com/news/2026/12/14/8000-mac-90-vt-ip68ip69-i-platformy-mediatek-ili-qualcomm-na-vybor-predstavleny-vivo-s70-i-s70-flagship-edition.html",
+    "https://www.gizmochina.com/2026/12/14/vivo-s70-flagship-edition-launches-with-64mp-periscope-camera-and-8000mah-battery/",
+    "https://www.playground.ru/genshin_impact/news/rassvet_dlya_tsaritsy_hoyoverse_predstavila_trejler_anastasii_fyodorovny_snezhnoj_dlya_genshin_impact-1899552#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://roboticsandautomationnews.com/2026/12/14/teradyne-files-new-european-patent-case-against-dobot-and-distributors/108632/",
+    "https://3dnews.ru/1152612",
+    "https://www.travelandtourworld.com/news/article/hungary-strengthens-tourism-links-with-china-as-visa-free-entry-extends-until-2028/",
+    "https://www.scmp.com/news/china/politics/article/3378101/freezing-blizzards-shut-down-central-china-830-plus-flights-cancelled-storm",
+    "https://cnevpost.com/2026/12/15/seres-launches-airob-robotics-brand/",
+    "https://pandaily.com/seres-airob-physical-ai-brand-consumer-quadruped-robot",
+    "https://3dnews.ru/1152654",
+    "https://www.ixbt.com/news/2026/12/15/nvidia-ostanovila-postavki-videokart-v-kitai-xotia-zapreta-net-v-kompanii-ne-raskryvaiut-priciny.html",
+    "https://www.scmp.com/news/china/diplomacy/article/3378189/mexican-presidents-frugal-g20-travel-wins-praise-chinese-social-media",
+    "https://www.playground.ru/misc/news/sozdatel_black_myth_nazval_ii_pugayuschim_i_otmetil_chto_ego_glavnoe_vliyanie_eschyo_vperedi-1899819#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://www.playground.ru/misc/news/lenovo_legion_go_2_na_intel_arc_g3_extreme_utechka_raskryvaet_versiyu_s_seryoznym_prirostom_moschnosti_i_thunderbolt_5-1899853#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://3dnews.ru/1152656",
+    "https://www.ixbt.com/news/2026/12/15/televizory-lg-samsung-tcl-i-hisense-poimali-na-muxleze-vo-vremia-testov-na-testovyx-kartinkax-izobrazenie-lucse-cem-v-realnosti.html",
+    "https://www.playground.ru/misc/news/rtings_obnaruzhila_v_proshivkah_televizorov_lg_samsung_tcl_i_hisense_mehanizmy_raspoznavaniya_testov-1899777#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://stopgame.ru/newsdata/73905/path_of_exile_2_i_drunken_goddess_reflux_lidery_ezhenedelnogo_charta_steam",
+    "https://roboticsandautomationnews.com/2026/12/15/cyberhero-showcases-engineai-humanoid-robot-teleoperation-in-shenzhen/108743/",
+    "https://www.playground.ru/gta_6/news/kitajskie_strimery_ostalis_bez_gta_vi_krupnejshie_platformy_strany_zablokirovali_translyatsii_igry-1899975#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://www.ixbt.com/news/2026/12/15/raskryty-xarakteristiki-oneplus-16r-kotoryi-vyidet-v-2027-godu-9000-mac-100-vt-ip69-i-snapdragon-8-gen-5.html",
+    "https://www.travelandtourworld.com/news/article/seoul-tourism-day-2026-awards-hospitality-dining-health/",
+    "https://www.ixbt.com/news/2026/12/16/predstavleny-smartfony-redmi-note-18-i-redmi-note-18-pro-max-batareia-8888-mac-kamera-50-mp-i-meniaiushhaia-cvet-zadniaia-panel.html",
+    "https://www.gizmochina.com/2026/12/16/redmi-note-18-series-announced-with-first-pro-max-model-in-the-line/",
+    "https://www.travelandtourworld.com/news/article/china-introduces-xiake-tourist-train-for-a-10-day-railway-tour/",
+    "https://cnevpost.com/2026/12/16/byd-challenges-land-rover-defender-design-rights-uk/",
+    "https://carnewschina.com/2026/12/15/byd-challenges-land-rover-defender-design-rights-in-uk-after-ti7-eu-ban/",
+    "https://www.ixbt.com/news/2026/12/16/predstavlen-moshhnyi-fonar-xiaomi-kotoryi-svetit-na-410-metrov-i-rabotaet-30-casov.html",
+    "https://cnevpost.com/2026/12/16/byd-brings-denza-z9gt-to-australia/",
+    "https://interestingengineering.com/energy/byd-flash-ev-chargers-uk-five-minute-charging",
+    "https://cnevpost.com/2026/12/15/byd-brings-1500-kw-flash-chargers-to-uk/",
+    "https://technode.com/2026/12/16/alibaba-upgrades-happyoyster-world-model-with-real-time-text-control/",
+    "https://pandaily.com/alibaba-happyoyster-1-5-world-model-real-time-text-control",
+    "https://carnewschina.com/2026/12/16/geely-begins-autonomous-public-road-tests-in-china-one-step-closer-to-l4-self-driving/",
+    "https://cnevpost.com/2026/12/15/nio-es9-cleared-l3-tests-maximum-highway-speed-limit/",
+    "https://www.ixbt.com/news/2026/12/16/50-tonn-cisteisei-vody-i-sensornyi-kran-so-vstroennym-ekranom-xiaomi-vypustila-ocistitel-vody-s-filtrom-na-sem-let-on-podaet-pocti-44-litra-v-minutu.html",
+    "https://www.igromania.ru/news/170749/tsaritsa-uzhe-dostupna-v-genshin-impact/",
+    "https://www.travelandtourworld.com/news/article/hong-kong-improves-travel-access-near-tai-wo-mtr-station-with-diagonal-crossing/",
+    "https://pandaily.com/action-intelligence-duet-human-robot-shared-deployment-system",
+    "https://interestingengineering.com/ai-robotics/chinese-humanoid-robot-braves-cold-heavy-rain",
+    "https://www.gizmochina.com/2026/12/16/lenovo-legion-y700-gen-5-vs-redmagic-astra-2/",
+    "https://www.playground.ru/where_winds_meet/news/v_where_winds_meet_pokazali_rasshirenie_beyond_s_regionom_tszyannan-1900281#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://3dnews.ru/1152729",
+    "https://motor.ru/news/okazavshayasya-v-kriticheskoi-situacii-volvo-gotovitsya-prodat-svoi-zavody-geely-16-12-2026.htm",
+    "https://www.therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and-agibot/",
+    "https://carnewschina.com/2026/12/16/byd-launches-2027-qin-plus-ev-in-china-rwd-505-km-cltc-range-from-15000-usd/",
+    "https://cnevpost.com/2026/12/16/byd-launches-third-gen-qin-plus-ev-china/",
+    "https://stopgame.ru/newsdata/73928/mordoboy_pro_gorod_krepost_v_gonkonge_the_9th_dragon_startuet_28_yanvarya_2027_go",
+    "https://www.ixbt.com/news/2026/12/16/kitai-sposoben-vypuskat-26-mln-peredovyx-cipov-v-god-i-eto-problema.html",
+    "https://www.ixbt.com/news/2026/12/16/v-singapure-sertificirovali-novyi-smartfon-xiaomi-27011pc78g-eto-mozet-byt-poco-x9-pro-max-s-7-diuimovym-ekranom-i-batareei-11-000-mac.html",
+    "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/",
+    "https://pandaily.com/bytedance-volcano-engine-seedance-2-6-video-model-editing-extension",
+    "https://kanobu.ru/news/vstrechajte-dolgozhdannuyu-tsaritsu-novogo-igrovogo-personazha-v-genshin-impact-516672/",
+    "https://carnewschina.com/2026/12/17/byds-denza-d9-reaches-400000-production-units-as-competition-grows-in-china/",
+    "https://cnevpost.com/2026/12/17/byd-denza-d9-production-hits-400000/",
+    "https://carnewschina.com/2026/12/17/us-senate-passes-amended-chinese-car-ban-bill-raising-ownership-limits-to-25-house-vote-next/",
+    "https://cnevpost.com/2026/12/17/us-senate-passes-chinese-car-ban/",
+    "https://www.scmp.com/news/china/diplomacy/article/3378388/us-senate-passes-chinese-car-ban-through-least-2042",
+    "https://www.scmp.com/economy/china-economy/article/3378303/scaling-crown-jewel-china-pushes-cruise-ship-serial-production-shanghai-base",
+    "https://www.playground.ru/path_of_exile_2/news/igrok_potratil_92_chasa_na_prokachku_personazha_v_path_of_exile_2_i_dobrovolno_udalil_ego_radi_vseh_ostalnyh-1900431#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://www.playground.ru/arknights_endfield/news/igroki_otkatyvayutsya_na_drajvery_nvidia_pochti_godichnoj_davnosti_chtoby_izbavitsya_ot_frizov_v_arknights_endfield-1900467#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://www.playground.ru/genshin_impact/news/hoyoverse_priznala_chto_genshin_impact_stanovitsya_vsyo_slozhnee_udivlyat_idei_dlya_novogo_gejmpleya_uzhe_zakanchivayutsya-1900462#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://carnewschina.com/2026/12/17/byds-denza-z-beats-taycan-turbo-gt-to-become-worlds-fastest-production-ev-at-the-nurburgring/",
+    "https://cnevpost.com/2026/12/17/byd-reclaims-nurburgring-production-ev-lap-record-denza-z/",
+    "https://www.scmp.com/news/china/military/article/3378488/china-tightens-general-aviation-flight-approval-rules-beijing-no-fly-zone",
+    "https://cnevpost.com/2026/12/17/seres-robotics-brand-airob-unveils-brio/",
+    "https://www.playground.ru/misc/news/tsifrovoe_rabstvo_kitajskie_kompanii_nanimayut_afrikantsev_dlya_farma_resursov_v_delta_force_za_154_v_mesyats-1900553#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://www.ixbt.com/news/2026/12/17/9000-mac-100-vt-200-mp-i-snapdragon-8-gen-5-i-ventiliator-kotoryi-mozno-sniat-predstavlen-oneplus-turbo-7-pro.html",
+    "https://3dnews.ru/1152771",
+    "https://technode.com/2026/12/16/bytedance-unveils-seed-world-model-for-interactive-virtual-environments/",
+    "https://pandaily.com/bytedance-doubao-world-model-seed-world-1-0-preview-interactive-scenes",
+    "https://3dnews.ru/1152775",
+    "https://www.gizmochina.com/2026/12/17/oneplus-turbo-7-is-companys-first-10000mah-battery-smartphone/",
+    "https://www.gizmochina.com/2026/12/17/oneplus-turbo-7-pro-launches-with-a-snap-on-cooling-fan-185hz-display-and-9000mah-battery/",
+    "https://interestingengineering.com/ai-robotics/china-robot-climbs-steps-carries-weight",
+    "https://www.gizmochina.com/2026/12/17/oneplus-140w-three-port-supervooc-charger-launch-specs-price/",
+    "https://interestingengineering.com/military/liaoning-carrier-group-sets-record",
+    "https://roboticsandautomationnews.com/2026/12/17/china-to-impose-export-controls-on-certain-legged-robot-items/108840/",
+    "https://3dnews.ru/1152786",
+    "https://www.ixbt.com/news/2026/12/17/honor-i-arri-otkryli-sovmestnuiu-laboratoriiu-mobilnoi-sieemki-zaimutsia-svetom-cvetom-i-portretami.html",
+    "https://www.ixbt.com/news/2026/12/17/gruzovoi-korabl-so-skorostiu-7350-kmc-kitaiskii-startap-xocet-peresekat-tixii-okean-za-90-minut.html",
+    "https://3dnews.ru/1152792",
+    "https://www.ixbt.com/news/2026/12/17/byvsego-inzenera-samsung-posadili-v-kitae-xotel-sdat-kitaicev-iuznokoreiskoi-razvedke-i-polucil-vosem-let-tiurmy.html",
+    "https://carnewschina.com/2026/12/18/nio-reveals-the-next-gen-et5-touring-3050-mm-wheelbase-900v-architecture-deliveries-from-april-2027/",
+    "https://cnevpost.com/2026/12/17/nio-to-debut-new-steering-tech-next-gen-et5t/",
+    "https://www.scmp.com/plus/news/china/science/article/3378543/chinas-brain-computer-interface-gains-put-it-ahead-tech-race",
+    "https://www.scmp.com/plus/news/china/science/article/3378543/chinas-brain-computer-interface-gains-put-it-ahead-tech-race",
+    "https://cnevpost.com/2026/12/18/byd-1st-overseas-battery-plant-begins-operations-vietnam/",
+    "https://carnewschina.com/2026/12/18/byds-blade-battery-tech-gets-its-first-factory-outside-china-at-a-130m-usd-vietnamese-plant/",
+    "https://pandaily.com/horizon-robotics-journey-7p-autonomous-driving-chip-bpu-riemann",
+    "https://www.playground.ru/where_winds_meet/news/where_winds_meet_poluchit_trassirovku_luchej_dlya_tenej_otrazhenij_i_osvescheniya_25_dekabrya-1900823#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://www.playground.ru/aniimo/news/avtory_aniimo_ispravili_problemy_s_zapuskom_na_android_9_i_huawei_zagruzka_dlinnyh_stsen_uskorilas_vdvoe-1900851#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://www.playground.ru/path_of_exile_2/news/v_path_of_exile_2_usilyat_klass_ten_lovushki_i_yady_dolzhny_nakonets_spravlyatsya_s_tolpami_vragov-1900845#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://3dnews.ru/1152635",
+    "https://www.playground.ru/genshin_impact/news/hoyoverse_ne_sobiraetsya_napryamuyu_usilivat_staryh_geroev_genshin_impact-1900821#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://cnevpost.com/2026/12/18/byd-legal-battle-jlr-australia-ti7/",
+    "https://carnewschina.com/2026/12/18/jaguar-land-rover-takes-byd-to-court-in-australia-to-block-ti-7-launch/",
+    "https://carnewschina.com/2026/12/18/gwm-launched-bev-variants-of-the-wey-v9x-and-v8x-with-semi-solid-state-batteries/",
+    "https://cnevpost.com/2026/12/18/gwm-launches-wey-v8x-v9x-electric-suvs/",
+    "https://carnewschina.com/2026/12/18/geely-takes-75-of-volvos-belgian-plant-to-get-around-europes-china-ev-duties/",
+    "https://cnevpost.com/2026/12/18/volvo-sell-chengdu-plant-ghent-stake-geely/",
+    "https://cnevpost.com/2026/12/17/geely-volvo-talks-share-production-capacity-china-europe/",
+    "https://technode.com/2026/12/18/xpeng-reportedly-spinning-off-turing-ai-chip-business-to-seek-outside-funding/",
+    "https://cnevpost.com/2026/12/18/xpeng-spinning-off-turing-chip-unit-external-funding/",
+    "https://www.pocketgamer.biz/meet-the-winners-of-the-huawei-appgallery-editors-choice-awards-2026/",
+    "https://www.scmp.com/tech/big-tech/article/3378666/ant-and-disney-team-bring-alipay-tap-and-pay-feature-shanghai-resort",
+    "https://technode.com/2026/12/18/genshin-impact-developer-mihoyo-registers-website-for-in-house-ai-model-wuyong/",
+    "https://interestingengineering.com/ai-robotics/robotics-institute-china-seahi-ceorion",
+    "https://www.gizmochina.com/2026/12/18/redmi-note-18-pro-max-gets-a-10080mah-battery-xiaomis-largest-jinshajiang-cell-yet/",
+    "https://www.ixbt.com/news/2026/12/18/batareia-na-10-080-mac-na-1600-ciklov-s-5-letnei-garantiei-kotoruiu-dva-raza-zameniat-besplatno-xiaomi-raskryla-bonusy-dlia-pokupatelei-redmi-note-18-pro.html",
+    "https://roboticsandautomationnews.com/2026/12/18/deep-robotics-launches-heavy-duty-wheeled-legged-robot/108907/",
+    "https://www.playground.ru/dragonsword_awakening/news/dlya_dragonsword_awakening_vyshli_anglijskaya_i_kitajskaya_ozvuchki_v_sostave_obnovleniya_1_2-1901050#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://3dnews.ru/1152837",
+    "https://www.ixbt.com/news/2026/12/18/huawei-xocet-udvoit-postavki-ii-cipov-no-upiraetsia-v-deficit-pamiati.html",
+    "https://3dnews.ru/1152829",
+    "https://interestingengineering.com/ai-robotics/geair-pollination-gene-edited-flowers",
+    "https://www.scmp.com/news/us/article/3378680/5-key-moments-chinese-subway-attack-victim-jacky-liangs-new-york-funeral",
+    "https://interestingengineering.com/space/china-taijing-6-satellite-30-sq-m-umbrella-radar-antenna",
+    "https://www.scmp.com/news/china/science/article/3378571/china-sent-worlds-biggest-multifold-umbrella-antenna-space-warn-landslides",
+    "https://www.travelandtourworld.com/news/article/nepal-seeks-to-attract-more-chinese-tourists-through-pokharas-international-sports-events/",
+    "https://pandaily.com/unitree-open-sources-unifolm-wbt-dataset-v3-humanoid-manipulation",
+    "https://www.scmp.com/news/china/diplomacy/article/3378541/xi-trump-private-dinner-g20-chinese-students-ai-solve-claim-scmps-7-highlights",
+    "https://www.scmp.com/news/china/diplomacy/article/3378541/xi-trump-private-dinner-g20-chinese-students-ai-solve-claim-scmps-7-highlights",
+    "https://www.travelandtourworld.com/news/article/china-visa-fingerprint-exemption-2027/",
+    "https://cnevpost.com/2026/12/19/jac-recalls-maextro-vehicles-probe-brake-pedal-design-flaw/",
+    "https://carnewschina.com/2026/12/19/regulators-find-design-flaw-in-huawei-backed-maextro-v800-brake-pedal-25321-vehicles-are-recalled/",
+    "https://www.ixbt.com/news/2026/12/19/xiaomi-predstavila-neobycnyi-proektor-redmi-projector-5-pro-s-dvumia-matricami-2lcd-1000-liumen-120-gc-i-zvuk-20-vt.html",
+    "https://pandaily.com/x-humanoid-unveils-wheeled-humanoid-robot-embodied-ai-stack",
+    "https://www.playground.ru/genshin_impact/news/fanat_genshin_impact_shest_let_kopil_primogemy_bez_krutok_radi_krio_arhonta_anastasii-1901104#utm_source=rss&utm_medium=referral&utm_campaign=news",
+    "https://www.ixbt.com/news/2026/12/19/ne-menee-65-tonny-na-orbitu-kitai-uspesno-zapustil-sputnik-yaogan-50-05-na-rakete-canczen-6a.html",
+    "https://www.ixbt.com/news/2026/12/19/ne-tolko-13-500-mac-no-eshhe-i-neobycnyi-ekran-insaide-raskryl-interesnye-podrobnosti-o-honor-x90-pro-max-kotoryi-skoro-vyidet.html",
+    "https://interestingengineering.com/transportation/worlds-first-right-hand-robotaxi-china",
+    "https://www.ixbt.com/news/2026/12/19/kitai-razvernul-na-orbite-krupneisuiu-v-mire-zonticnuiu-radarnuiu-antennu.html",
+    "https://www.travelandtourworld.com/news/article/beijing-healing-valley-bathhouse-features-white-salt-cave-therapy-for-travellers/",
+    "https://motor.ru/news/kitaiskii-avtoproizvoditel-leapmotor-vyidet-na-rossiiskii-rynok-19-12-2026.htm",
+    "https://www.scmp.com/news/china/science/article/3378553/china-could-lose-lead-humanoid-robot-race-against-us-industry-experts-warn",
+    "https://www.ixbt.com/news/2026/12/19/plansetofony-vozvrashhaiutsia-25-dekabria-raskryta-data-premery-honor-x10-note-ekran-75-diuima-9000-mac-tonkii-korpus-i-snapdragon-4-gen-4.html",
+    "https://www.ixbt.com/news/2026/12/19/ekran-75-diuima-batareia-9000-mac-i-kamera-50-mp-honor-raskryla-xarakteristiki-x10-note.html",
+    "https://www.scmp.com/news/china/diplomacy/article/3378722/wang-yi-calls-joint-ai-guard-rails-china-led-body-holds-first-plenary-session",
+    "https://motor.ru/news/chery-pokazala-pikap-rely-s-dizelnym-gibridom-na-469-l-s-i-bystrym-razgonom-19-12-2026.htm"
+  ],
+  "done": {
+    "digest": "2026-12-18",
+    "poll": "2026-12-19"
+  },
+  "articles": [
+    {
+      "t": 1796838554,
+      "title": "📈 АНАЛИТИКА · Робототехника",
+      "msg_id": 10
+    },
+    {
+      "t": 1796990884,
+      "title": "📈 АНАЛИТИКА · Игры",
+      "msg_id": 96
+    },
+    {
+      "t": 1797388010,
+      "title": "📈 АНАЛИТИКА · Машины",
+      "msg_id": 166
+    },
+    {
+      "t": 1797607581,
+      "title": "📈 АНАЛИТИКА · Курорты и путешествия",
+      "msg_id": 235
+    }
+  ]
+}
